@@ -1,1 +1,26 @@
-Welcome to the titanium_desktop wiki!
+# What is TideSDK
+
+TideSDK (formerly Titanium Desktop) is a remarkable project inherited from Appcelerator. The ability to deploy a Webkit-based desktop application across all three major desktop operating systems, with privileged access to native APIs, has empowered web developers to escape the browser and deliver rich, “always on” desktop apps. Users create applications using familiar HTML5, JavaScript and CSS technologies. The unique support for Python, PHP and Ruby extend the capabilities of TideSDK beyond the realm of any competitive framework. Further, capabilities exist to expand and extend TideSDK's for even better and more complex user experiences on the desktop as we move forward.
+
+TideSDK is the community driven initiative to see this great open source software survive and compete well into the future. TideSDK will continue to complement Appcelerator's Mobile SDK offering in its open source incarnation. Tide SDK is offered with an unencumbered Apache 2 license.
+
+## TideSDK Users
+* [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)
+
+
+## TideSDK Developers and Contributors
+
+* [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
+* [Road map](https://github.com/TideSDK/TideSDK/wiki/Road-Map)
+* [Communications strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
+* [Building TideSDK](https://github.com/TideSDK/TideSDK/wiki/Building-TideSDK)
+* [Drillbit Test Framework](https://github.com/TideSDK/TideSDK/wiki/Drillbit-Test-Framework)
+
+## Other Resources
+
+
+## Contact
+
+* Website: tidesdk.com
+* IRC on freenode: #tidesdk
+* Mailing list (General discussion): TBA

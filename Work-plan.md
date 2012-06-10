@@ -1,0 +1,13 @@
+# Immediate Work Plan
+
+1. Define a wiki keeping agreements. This could be done in the webpage/github.
+2. Identify the key resources owners (name and email):
+- Github repo owners.
+- Website repo owners.
+- JIRA Admins
+3. Identify the people and their emails from Appcelerator involved in the transition process. 
+- Josh Rosselin - Former TiDesktop dev.  jrosselin  (on gmail)
+- Kevin Whinnery - Financial contact (?)   kevin.whinnery (on gmail)
+- Nina - Lawyer in charge of defining the legal status of the projects (I'm not sure if we will have direct contact with her or through Kevin)
+4. Propose on the list the short term goals.
+5. Get the current doc hosted on the new website.

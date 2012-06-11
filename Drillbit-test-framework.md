@@ -144,3 +144,60 @@ Unresolved: ticodec 1.2.0
 Missing installer and application has additional modules that are needed.
 paco@ubuntu:~/TideSDK/titanium_desktop$ 
 ```
+
+* 2012-06-10 Unit test error (nazcasistemas)  
+* I was able to get rid from the "Missing installer and application has additional modules that are needed." when modifying the file `titanium_desktop/build/linux/Drillbit/manifest` to include:
+```
+#appname: Drillbit
+#appid: com.titaniumapp.unittest.driver
+#guid: D83B08F4-B43B-4909-9FEE-336CDB44750B
+#version: 1.0
+#image: default_app_logo.png
+#publisher: Appcelerator
+#url: titaniumapp.com
+runtime: 1.2.0.RC6e
+sdk: 1.2.0.RC6e
+tiapp: 1.2.0.RC6e
+tifilesystem: 1.2.0.RC6e
+tiplatform: 1.2.0.RC6e
+tiui: 1.2.0.RC6e
+python: 1.2.0.RC6e
+ruby: 1.2.0.RC6e
+php: 1.2.0.RC6e
+timedia: 1.2.0.RC6e
+timonkey: 1.2.0.RC6e
+tinetwork: 1.2.0.RC6e
+tiprocess: 1.2.0.RC6e
+tidatabase: 1.2.0.RC6e
+tiworker: 1.2.0.RC6e
+ticodec: 1.2.0.RC6e
+drillbit: 0.1.0
+```
+This was changed also on the file: titanium_desktop/build/linux/Drillbit/Resources/test_harness/manifest 
+
+The command line was: 
+```
+./Drillbit --platforms=linux --tests-dir=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/tests/ --results-dir=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/ --web-console
+````
+
+This was the result:
+```
+[23:51:54:346] [Titanium.Host] [Information] Loaded module = drillbit
+[23:51:54:504] [Titanium.JavaScript.KJSUtil] [Debug] Evaluating JavaScript file at: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiui/1.2.0.RC6e/ui.js
+[23:51:54:821] [Titanium.Proxy] [Debug] Looking up proxy information for: https://api.appcelerator.net/p/v1/app-track
+[23:51:54:822] [Titanium.Proxy] [Debug] Using direct connection.
+[23:52:03:557] [Titanium.File] [Debug] ToString: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/API-Types.prof
+[23:52:03:557] [Titanium.File] [Debug] ToString: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/API-Types.log
+[23:52:03:557] [Titanium.File] [Debug] ToString: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit
+[23:52:03:557] [Titanium.File] [Debug] ToString: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results
+running:  "/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_harness/test_harness"  "--profile="/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/API-Types.prof""  "--logpath="/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/API-Types.log""  "--bundled-component-override="/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit""  "--no-console-logging"  "--debug"  "--results-dir="/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results"" 
+[23:52:24:430] [Titanium.Database.DB] [Debug] DB Path = /home/paco/.titanium/Drillbit/Databases.db
+[23:52:24:431] [Titanium.Database.DB] [Debug] Creating table Origins
+[23:52:24:431] [Titanium.Database.DB] [Debug] Creating table Databases
+[23:52:24:432] [Titanium.Database.DB] [Debug] Execute called with create table if not exists last_check(time long)
+[23:52:24:432] [Titanium.Database.DB] [Debug] sql returned: 0 rows for result
+[23:52:24:432] [Titanium.Database.DB] [Debug] Execute called with select strftime('%s','now')-time from last_check
+[23:52:24:433] [Titanium.Database.DB] [Debug] sql returned: 1 rows for result
+** Message: console message: string @466: TypeError: 'undefined' is not an object (evaluating 'this.current_test.failed = true')
+```
+

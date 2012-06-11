@@ -1,11 +1,11 @@
 ## Legal Requests
-* Nina to report on progress of legal changes with impact on titanium_desktop and kroll
+* Kevin/Nina to report on progress of legal changes with impact on titanium_desktop and kroll
 * Set deadline for resolution
 
 ## Hard Cost Requests
 
-### Continuous Integration (CI) system:
-
+### Jenkins Continuous Integration (CI) system:
+* Linux CI Server / Monitoring Server (rackspace)
 * Linux Ubuntu (rackspace)
 * Linux Fedora (rackspace)
 * Windows 7/2008 (rackspace)

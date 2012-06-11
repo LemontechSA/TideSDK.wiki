@@ -1,3 +1,7 @@
+## Legal Requests
+* Nina to report on progress of legal changes with impact on titanium_desktop and kroll
+* Set deadline for resolution
+
 ## Hard Cost Requests
 
 ### Continuous Integration (CI) system:
@@ -8,6 +12,9 @@
 * MacOSX Snow Leopard (http://www.macminivault.com)
 * MacOSX Lion (http://www.macminivault.com)
 
+* DNS Service (dnsmadeeasy)
+* Domains
+
 ## Technical Requests
 
 ### Repository Transfer 
@@ -17,8 +24,9 @@
 ## Coordination Issues
 
 * TiStudio integration of TideSDK:
-  - Ensure tideSDK can be used within the IDE when installed on OS
+  - Ensure TideSDK can be recognized within the IDE when installed on the OS
 * TideSDK distribution:
-  - Determine a method to distribute TideSDK to ensure TiStudio may be aware of updates and download locations
+  - Determine a method to distribute TideSDK.
+  - Ensure TiStudio is aware of updates and download locations
 * Network builds:
-  -Use build servers to also offer a build service to provide network distributed builds
+  - Use build servers to also offer a build service for network distributed builds for multiple OSs

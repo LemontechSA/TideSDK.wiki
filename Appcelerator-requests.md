@@ -31,6 +31,6 @@
 * Network builds:
   - Use build servers to also offer a build service for network distributed builds for multiple OSs
 * Data and Statistics:
-  - What can appcelerator tell us about size of our user base
+  - What can Appcelerator tell us about our user base (size, etc)
   - Requests, analysis of Titanium Mobile and TideSDK (Titanium Desktop) improvements
 * Google summer of Code or Sponsorship to 

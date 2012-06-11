@@ -178,7 +178,7 @@ This was changed also on the file: titanium_desktop/build/linux/Drillbit/Resourc
 The command line was: 
 ```
 ./Drillbit --platforms=linux --tests-dir=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/tests/ --results-dir=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/ --web-console
-````
+```
 
 This was the result:
 ```

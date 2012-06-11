@@ -1,12 +1,12 @@
 ## Hard Cost Requests
 
-Continuous build system:
+### Continuous Integration (CI) system:
 
-Linux Ubuntu (rackspace)
-Linux Fedora (rackspace)
-Windows 7/2008 (rackspace)
-MacOSX Snow Leopard (http://www.macminivault.com)
-MacOSX Lion (http://www.macminivault.com)
+* Linux Ubuntu (rackspace)
+* Linux Fedora (rackspace)
+* Windows 7/2008 (rackspace)
+* MacOSX Snow Leopard (http://www.macminivault.com)
+* MacOSX Lion (http://www.macminivault.com)
 
 ## Technical Requests
 

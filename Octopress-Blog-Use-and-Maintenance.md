@@ -9,7 +9,14 @@
 
 ## Modifying the Configuration
 
-Configuration settings for the blog are contained in the _config.yml file. Please do not make changes in this configuration without consultation. Once the changes have been made, commit them to git. Then run the following commands:
+Configuration settings for the blog are contained in the _config.yml file. Please do not make changes in this configuration without consultation. Once the changes have been made, commit them to git and push changes.
+
+```
+git commit -m 'your commit message'
+git push
+```
+Then run the following commands:
+
 ```
 rake generate
 rake deploy

@@ -1,3 +1,7 @@
+# Summary
+This document describes how to build TideSDK (previously known as Titanium Desktop) on MacOS, Windows and Linux.  
+2012-06-11 - All platforms checked and document updated (nazcasistemas)
+
 # Requirements
 * scons 2.0.1 — build tool
 * git — version control

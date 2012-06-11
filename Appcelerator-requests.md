@@ -1,4 +1,3 @@
-
 ## Hard Cost Requests
 
 ### Continuous Integration (CI) system:
@@ -18,8 +17,8 @@
 ## Coordination Issues
 
 * TiStudio integration of TideSDK:
-  Ensure tideSDK can be used within the IDE when installed on OS
+  - Ensure tideSDK can be used within the IDE when installed on OS
 * TideSDK distribution:
-  Determine a method to distribute TideSDK to ensure TiStudio may be aware of updates and download locations
+  - Determine a method to distribute TideSDK to ensure TiStudio may be aware of updates and download locations
 * Network builds:
-  Use build servers to also offer a build service to provide network distributed builds
+  -Use build servers to also offer a build service to provide network distributed builds

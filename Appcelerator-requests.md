@@ -28,6 +28,8 @@
 * TideSDK distribution:
   - Determine a method to distribute TideSDK.
   - Ensure TiStudio is aware of updates and download locations
+* Documentation and videos
+  - Check if there is documentation/videos pending to be transferred to github from appcelerator.
 * Network builds:
   - Use build servers to also offer a build service for network distributed builds for multiple OSs
 * Data and Statistics:

@@ -14,3 +14,6 @@
 
 
 ## Viewing the Blog Locally
+
+
+## Upgrading Octopress

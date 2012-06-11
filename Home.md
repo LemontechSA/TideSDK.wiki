@@ -24,4 +24,4 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 * Website: tidesdk.com
 * IRC on freenode: #tidesdk
-* Mailing list (General discussion): TBA
+* Mailing list: https://groups.google.com/forum/#!forum/tidesdk

@@ -1,3 +1,4 @@
+Notice: As of 2012-06-11 this work plan as been completed. We are moving to the road map now. We will update this page with the new immediate goals.
 # Immediate Work Plan
 
 1. Define a wiki keeping agreements. This could be done in the webpage/github.

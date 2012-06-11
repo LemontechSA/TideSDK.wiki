@@ -1,7 +1,6 @@
 
 ## Hard Cost Requests
 
-
 ### Continuous Integration (CI) system:
 
 * Linux Ubuntu (rackspace)
@@ -12,7 +11,7 @@
 
 ## Technical Requests
 
-* Transfer 
+### Repository Transfer 
   * https://github.com/appcelerator/titanium_desktop
   * https://github.com/appcelerator/kroll
 

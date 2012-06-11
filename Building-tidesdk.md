@@ -233,3 +233,5 @@ Building distribution packages
 ```
 $ scons debug=1 dist
 ```
+####Notes
+2012-06-11 (nazcasistemas) - The testapp is not working, still trying to get drillbit (it is built but the tests are not working). sdkinstaller and dist are working fine.

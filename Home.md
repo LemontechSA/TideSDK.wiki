@@ -6,10 +6,15 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 ## TideSDK Users
 * [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)
-
+* [User API Documentation]()
+* [TideSDK Tutorials]()
+* [Getting Help]()
+* [How to File an Issue]()
+* [How to Help the Project]()
 
 ## TideSDK Developers and Contributors
-
+* [Developer Orientation]()
+* [Documentation or Translator Orientation]()
 * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
 * [Road map](https://github.com/TideSDK/TideSDK/wiki/Road-Map)
 * [Communications strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
@@ -18,7 +23,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 * [Blog Use and Maintenance](https://github.com/TideSDK/TideSDK/wiki/Octopress-Blog-Use-and-Maintenance)
 * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
 
-## Other Resources
+## External Resources
 
 
 ## Contact

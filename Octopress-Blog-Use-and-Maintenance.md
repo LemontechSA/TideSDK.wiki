@@ -3,6 +3,10 @@
 
 ## Getting Prerequisites Installed
 
+### OSX Snow Leopard
+
+### OSX Lion
+
 
 ## Checking out the Blog
 

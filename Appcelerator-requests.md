@@ -23,10 +23,14 @@
 
 ## Coordination Issues
 
-* TiStudio integration of TideSDK:
+* TiStudio / Aptana integration of TideSDK:
   - Ensure TideSDK can be recognized within the IDE when installed on the OS
 * TideSDK distribution:
   - Determine a method to distribute TideSDK.
   - Ensure TiStudio is aware of updates and download locations
 * Network builds:
   - Use build servers to also offer a build service for network distributed builds for multiple OSs
+* Data and Statistics:
+  - What can appcelerator tell us about size of our user base
+  - Requests, analysis of Titanium Mobile and TideSDK (Titanium Desktop) improvements
+* Google summer of Code or Sponsorship to 

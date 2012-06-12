@@ -89,9 +89,10 @@ The post will appear in the source/_posts folder with some default metadata. You
 Now you just write your post in markdown.
 
 Committing your post is just as easy:
-
+```
 git commit -m 'Adding new post'
 git push
+```
 
 Now we need to deploy the blog with the updated information:
 

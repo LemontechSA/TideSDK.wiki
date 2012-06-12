@@ -96,9 +96,9 @@ categories:
 ```
 If you are working on a draft and still want to commit, add `published: false` to the header. Make sure to add your name for attribution as this is multi-author blog. To do this add `author: Your Name`. Add appropriate categories. We may need to standardize on categories moving forward.
 
-Now you just write your post in markdown below the metadata.
+Now you just write your post in markdown below the metadata. Inserting a `<!-- more -->` comment into your post will prevent the post content below this mark from being displayed on the index page for the blog posts, a “Continue →” button links to the full post.
 
-Committing your post is just as easy:
+Committing your post is easy:
 ```
 git commit -m 'Adding new post'
 git push

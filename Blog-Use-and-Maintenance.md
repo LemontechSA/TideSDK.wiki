@@ -43,8 +43,7 @@ On Lion, /usr/bin/gcc is linked to /usr/bin/llvm-gcc-4.2. To build we need to en
 ```
 export CC=/usr/bin/gcc-4.2
 ```
-Now we build RVM to get our proper ruby version to use for the blog.
-
+Now we build RVM to get our proper ruby version to use for the blog. To do this follow the instructions for OSX Snow Leopard above.
 
 ### Windows
 

@@ -17,7 +17,8 @@
 
 Startup costs are $2104.00 with and ongoing monthly requirement of $797.00
 Details of this request is available in pdf form:
-[tidesdk-budget.pdf](https://github.com/downloads/TideSDK/TideSDK/tidesdk-budget.pdf)
+
+* [tidesdk-budget.pdf](https://github.com/downloads/TideSDK/TideSDK/tidesdk-budget.pdf)
 
 Status: On June 11, 2012 Kevin Whinnery advised the financial support for the request would not be granted and that a formal position on support to the project would be communicated in a formal public statement.
 

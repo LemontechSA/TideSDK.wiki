@@ -58,6 +58,11 @@ yari 1.9.2
 
 ## Checking out the Blog
 
+You must have read and write access to the blog to post to it. Just clone to your system as any other project:
+
+```
+git clone git@github.com:TideSDK/tidesdk.github.com.git
+```
 
 ## Modifying the Configuration
 

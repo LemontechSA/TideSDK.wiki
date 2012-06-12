@@ -4,7 +4,7 @@ The TideSDK blog is conveniently hosted on git using the awesome Octopress. This
 
 ## Getting Prerequisites Installed
 
-Getting the prerequisites for the blog on your system is the most difficult aspect of working with the blog. All will go well if you follow the following for your platform:
+Getting the prerequisites for the blog on your system is the most difficult aspect of working with the blog. Once you have what you need, posting is a snap. All will go well if you follow the following for your platform:
 
 ### OSX Snow Leopard
 

@@ -4,11 +4,33 @@ The TideSDK blog is conveniently hosted on git using the awesome Octopress. This
 
 ## Getting Prerequisites Installed
 
-Getting the prerequisites for the blog on your system is the most difficult aspect of working with the blog. Once you have what you need, posting is a snap. All will go well if you follow the following for your platform:
+Getting the prerequisites for the blog on your system is the most difficult aspect of working with the blog. Once you have what you need, posting is a snap. All will go well if you follow the following for your platform. Please follow these instructions, in minutes you will be able to get posting or modifying the blog.
 
 ### OSX Snow Leopard (10.6.8)
 
+1. Checkout the code to ~/.rbenv
+```
+$ cd
+$ git clone git://github.com/sstephenson/rbenv.git .rbenv
+```
+2. Add rbenv to your path
+```
+$ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
+```
+3. Add rbenv init to your shell.
+```
+$ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+```
+4. Close your terminal and open a new one, rbenv will now be in the environment
 
+5. Now we get the ruby installed at right version
+```
+$ ./configure --prefix=$HOME/.rbenv/versions/1.9.2-p290
+$ make
+$ make install
+$ rbenv install 1.9.2-p290
+$ rbenv rehash
+```
 
 ### OSX Lion (10.7.3)
 
@@ -16,8 +38,12 @@ The default compiler for OSX changed in lion to gcc llvm. This has caused issues
 
 [GCC-10.7-v2.pkg](https://github.com/kennethreitz/osx-gcc-installer/downloads)
 
-On Lion, /usr/bin/gcc is linked to /usr/bin/llvm-gcc-4.2. To build we need to ensure the right compiler is used. To do this:
+On Lion, /usr/bin/gcc is linked to /usr/bin/llvm-gcc-4.2. To build we need to ensure the right compiler is used. Once you have the gcc compiler install, do this:
 
+```
+export CC=/usr/bin/gcc-4.2
+```
+Now we build RVM to get our proper ruby version to use for the blog.
 
 
 ### Windows

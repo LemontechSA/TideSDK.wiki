@@ -80,6 +80,26 @@ rake deploy
 ```
 ## Creating a Post
 
+Creating posts is easy. Just navigate to the project that you checked out and issue a command with the title of the post. For example:
+```
+rake new_post["Our Great New TideSDK Feature"]
+```
+The post will appear in the source/_posts folder with some default metadata. You can change this as needed.
+
+Now you just write your post in markdown.
+
+Committing your post is just as easy:
+
+git commit -m 'Adding new post'
+git push
+
+Now we need to deploy the blog with the updated information:
+
+```
+rake generate
+rake deploy
+```
+Were done.
 
 ## Viewing the Blog Locally
 

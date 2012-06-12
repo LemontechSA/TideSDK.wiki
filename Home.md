@@ -13,8 +13,8 @@ TideSDK is the community driven initiative to see this great open source softwar
 * [How to Help the Project]()
 
 ## TideSDK Developers and Contributors
-* [Developer Orientation]()
-* [Documentation or Translator Orientation]()
+* [Orientation for Developers](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Developers)
+* [Orientation for Documentation or Translation Contributors](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Documentation-Translation-Contributors)
 * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
 * [Road map](https://github.com/TideSDK/TideSDK/wiki/Road-Map)
 * [Communications strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)

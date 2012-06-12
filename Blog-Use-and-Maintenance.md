@@ -84,9 +84,19 @@ Creating posts is easy. Just navigate to the project that you checked out and is
 ```
 rake new_post["Our Great New TideSDK Feature"]
 ```
-The post will appear in the source/_posts folder with some default metadata. You can change this as needed.
+The post will appear in the source/_posts folder with some default metadata. You can change this as needed. Edit the post with an available text editor. You will see a yml header is generated for the post:
+```
+---
+layout: post
+title: "Zombie Ninjas Attack: A survivor's retrospective"
+date: 2011-07-03 5:59
+comments: true
+categories:
+---
+```
+If you are working on a draft and still want to commit, add `published: false` to the header. Make sure to add your name for attribution as this is multi-author blog. To do this add `author: Your Name`.
 
-Now you just write your post in markdown.
+Now you just write your post in markdown below the metadata.
 
 Committing your post is just as easy:
 ```

@@ -16,6 +16,10 @@ On windows yari can be used as opposed to RVM for multiple versions of Ruby
 ```
 git clone git://github.com/scottmuc/yari.git yari
 ```
+Once complete, setup the required Ruby environment:
+```
+yari 1.9.2
+```
 
 ## Checking out the Blog
 
@@ -41,4 +45,3 @@ rake deploy
 
 
 ## Upgrading Octopress
-

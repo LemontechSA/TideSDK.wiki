@@ -1,6 +1,6 @@
 ## Overview
 
-The TideSDK blog is conveniently hosted on git using the awesome Octopress. This allows developers and contributors with access to the blog on git to post about their developments, while writing in simple markdown and committing their posts just as they would any other work. 
+The TideSDK blog is conveniently hosted on git using the awesome Octopress. This allows developers and contributors with access to the blog on git to post about their developments. It also keeps everything at the simplest level writing in markdown and committing posts just as they would any other work. 
 
 ## Getting Prerequisites Installed
 

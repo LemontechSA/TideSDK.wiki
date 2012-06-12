@@ -7,6 +7,12 @@
 
 ### OSX Lion
 
+### Windows
+
+On windows yari can be used as opposed to RVM for multiple versions of Ruby
+```
+git clone git://github.com/scottmuc/yari.git yari
+```
 
 ## Checking out the Blog
 
@@ -32,5 +38,4 @@ rake deploy
 
 
 ## Upgrading Octopress
-
 

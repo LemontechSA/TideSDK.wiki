@@ -23,6 +23,12 @@ TideSDK is the community driven initiative to see this great open source softwar
 * [Blog Use and Maintenance](https://github.com/TideSDK/TideSDK/wiki/Octopress-Blog-Use-and-Maintenance)
 * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
 
+## Progress Reports
+
+We will be making routine reports on progress:
+
+[Progress Reports](https://github.com/TideSDK/TideSDK/wiki/Progress-Reports)
+
 ## External Resources
 
 

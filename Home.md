@@ -20,7 +20,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 * [Communications strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
 * [Building TideSDK](https://github.com/TideSDK/TideSDK/wiki/Building-TideSDK)
 * [Drillbit Test Framework](https://github.com/TideSDK/TideSDK/wiki/Drillbit-Test-Framework)
-* [Blog Use and Maintenance](https://github.com/TideSDK/TideSDK/wiki/Octopress-Blog-Use-and-Maintenance)
+* [Blog Use and Maintenance](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
 * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
 
 ## Progress Reports

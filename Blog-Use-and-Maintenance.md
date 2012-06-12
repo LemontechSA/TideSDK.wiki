@@ -6,9 +6,19 @@ The TideSDK blog is conveniently hosted on git using the awesome Octopress. This
 
 Getting the prerequisites for the blog on your system is the most difficult aspect of working with the blog. Once you have what you need, posting is a snap. All will go well if you follow the following for your platform:
 
-### OSX Snow Leopard
+### OSX Snow Leopard (10.6.8)
 
-### OSX Lion
+
+
+### OSX Lion (10.7.3)
+
+The default compiler for OSX changed in lion to gcc llvm. This has caused issues with several builds of software. Octopress builds easily with the gcc toolchain, so we will install that first. Just run the package install available on link below:
+
+[GCC-10.7-v2.pkg](https://github.com/kennethreitz/osx-gcc-installer/downloads)
+
+On Lion, /usr/bin/gcc is linked to /usr/bin/llvm-gcc-4.2. To build we need to ensure the right compiler is used. To do this:
+
+
 
 ### Windows
 

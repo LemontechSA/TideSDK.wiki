@@ -82,19 +82,19 @@ rake deploy
 
 Creating posts is easy. Just navigate to the project that you checked out and issue a command with the title of the post. For example:
 ```
-rake new_post["Our Great New TideSDK Feature"]
+rake new_post["TideSDK Release Candiate 1.2.1.RC1 Available"]
 ```
 The post will appear in the source/_posts folder with some default metadata. You can change this as needed. Edit the post with an available text editor. You will see a yml header is generated for the post:
 ```
 ---
 layout: post
-title: "Zombie Ninjas Attack: A survivor's retrospective"
-date: 2011-07-03 5:59
+title: "TideSDK Release Candiate 1.2.1.RC1 Available"
+date: 2012-06-12 5:59
 comments: true
 categories:
 ---
 ```
-If you are working on a draft and still want to commit, add `published: false` to the header. Make sure to add your name for attribution as this is multi-author blog. To do this add `author: Your Name`.
+If you are working on a draft and still want to commit, add `published: false` to the header. Make sure to add your name for attribution as this is multi-author blog. To do this add `author: Your Name`. Add appropriate categories. We may need to standardize on categories moving forward.
 
 Now you just write your post in markdown below the metadata.
 

@@ -1,6 +1,6 @@
 The following is a representation of the structure of TideSDK. A brief description of the main folders, function and what they contain is given below to help you navigate the project
 
-
+```
 ├── CREDITS
 ├── LICENSE
 ├── README.md
@@ -71,3 +71,4 @@ The following is a representation of the structure of TideSDK. A brief descripti
     ├── drillbit
     ├── sandbox
     └── sdkinstaller
+```

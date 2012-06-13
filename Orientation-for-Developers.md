@@ -6,6 +6,7 @@
 
 ## Language Support
 
+* [Desktop Apps Using HTML, JS, Python and Ruby](http://www.slideshare.net/appcelerator/jsconf2009-090424191332phpapp02)
 * [Titanium Ruby the Good Stuff](http://www.slideshare.net/marshall_law/titanium-ruby-the-good-stuff)
 * [Building Titanium with PHP](http://benramsey.com/blog/2009/10/building-titanium-with-php)
 * [Desktop Apps with PHP and Titanium (Slideshare)](http://www.slideshare.net/benramsey/desktop-apps-with-php-and-titanium)

@@ -8,6 +8,8 @@ http://readthedocs.org/projects/tidesdk/
 
 # The Documentation Repository
 
+Our documentation repository ...
+
 
 # How Documentation is Generated
 

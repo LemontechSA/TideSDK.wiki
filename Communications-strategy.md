@@ -1,3 +1,5 @@
+## Critical components to communication
+
 1. Documentation
   * Transfer documentation to document repository
   * Repository allows committers on documentation team to enhance docs by writing simple markdown and commit to git

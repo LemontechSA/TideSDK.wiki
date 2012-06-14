@@ -8,6 +8,7 @@ This page identifies questions for Marshall Cullpepper, one of the original deve
 * Architecture
   * Slide's Diagram
   * Folder structure explanation
+  * Some graphics of how the various pieces are connected would be nice.
 * Current Issues
   * Drillbit
   * Dependency bundles (Amazon S3 hosted)
@@ -17,6 +18,7 @@ This page identifies questions for Marshall Cullpepper, one of the original deve
   * Language upgrades
     * Python2 -> Python3
 * Chrome Embedded
+  * Mozilla XULRunner
 * TiStudio/Aptana integration
 * NodeJS
 * Build and Test Processes

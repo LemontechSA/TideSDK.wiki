@@ -20,4 +20,4 @@ Our documentation repository ...
 #### Attribution and Copyright
 The following copyright and attribution applies to this document:
 
-* Copyright &copy; 2012 David Pratt. All rights reserved.
+* Copyright &copy; 2012 David Pratt (for TideSDK). All rights reserved.

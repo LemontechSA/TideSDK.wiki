@@ -18,6 +18,7 @@ This page identifies questions for Marshall Cullpepper, one of the original deve
     * Python2 -> Python3
 * Chrome Embedded
 * TiStudio/Aptana integration
+* NodeJS
 * Build and Test Processes
   * Continuous Integration
 * Strategy for New Developers

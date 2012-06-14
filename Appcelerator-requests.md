@@ -218,3 +218,11 @@ receiving an your pledges which is good will. many thanks
 * [5:58pm] fairwinds: kwhinnery: k, got to go. We talk some more
 * [5:58pm] fairwinds: cu
 * [5:58pm] kwhinner: sounds good - later
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:

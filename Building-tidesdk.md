@@ -241,8 +241,8 @@ $ scons debug=1 dist
 
 The following copyright and attribution applies to this document:
 
-Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
-Original sources of build documentation copyright (c) Appcelerator Inc.
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+* Original sources of build documentation copyright (c) Appcelerator Inc.
 
 CONTRIBUTORS:
 

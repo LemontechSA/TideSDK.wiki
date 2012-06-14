@@ -12,6 +12,7 @@ This page identifies questions for Marshall Cullpepper, original developer of Ti
   * Continuous Integration
 * Chrome Embedded
 * Strategy for New Developers
+* Insights on Funding Challenges
 
 ## Copyright and Attribution
 

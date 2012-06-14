@@ -17,6 +17,8 @@ This page identifies questions for Marshall Cullpepper, one of the original deve
 * Library Upgrade Path
   * Language upgrades
     * Python2 -> Python2.7/3
+  * Do you have some notes/walkthrough of upgrading webkit 
+    * (go here, grab this, do this, change this, this is the type of stuff that fails, this is what i normally do to fix the issue)
 * Chrome Embedded
   * Mozilla XULRunner
 * TiStudio/Aptana integration
@@ -34,3 +36,4 @@ The following copyright and attribution applies to this document:
 
 CONTRIBUTORS:
 Paco Zarate (blackorzar)
+Matthew Hershberger

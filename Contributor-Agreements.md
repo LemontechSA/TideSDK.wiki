@@ -22,3 +22,11 @@ Once we transition to non-profit status, the notices will bear the copyright of 
 ```
 Copyright (c) 2012 TideSDK Foundation. All rights reserved
 ```
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:

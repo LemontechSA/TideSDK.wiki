@@ -201,3 +201,13 @@ running:  "/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/te
 ** Message: console message: string @466: TypeError: 'undefined' is not an object (evaluating 'this.current_test.failed = true')
 ```
 
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+* Original sources of drillbit documentation copyright (c) Appcelerator Inc.
+
+CONTRIBUTORS:
+
+* Paco Zarate

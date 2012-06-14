@@ -4,7 +4,10 @@ This page identifies questions for Marshall Cullpepper, one of the original deve
 
 ### Preliminary Topics
 
+* Vision on TideSDK. Why this project should continue as a community effort?
 * Architecture
+  * Slide's Diagram
+  * Folder structure explanation
 * Current Issues
   * Drillbit
   * Dependency bundles (Amazon S3 hosted)
@@ -13,9 +16,10 @@ This page identifies questions for Marshall Cullpepper, one of the original deve
 * Library Upgrade Path
   * Language upgrades
     * Python2 -> Python3
+* Chrome Embedded
+* TiStudio/Aptana integration
 * Build and Test Processes
   * Continuous Integration
-* Chrome Embedded
 * Strategy for New Developers
 * Insights on Funding Challenges
 
@@ -26,3 +30,4 @@ The following copyright and attribution applies to this document:
 * Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
 
 CONTRIBUTORS:
+Paco Zarate (blackorzar)

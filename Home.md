@@ -39,3 +39,11 @@ We will be making routine reports on progress:
 * Website: tidesdk.com
 * IRC on freenode: #tidesdk
 * Mailing list: https://groups.google.com/forum/#!forum/tidesdk
+
+### Attribution and Copyright
+
+The following copyright and attribution applies to this document:
+
+Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:

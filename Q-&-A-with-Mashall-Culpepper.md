@@ -6,7 +6,7 @@ This page identifies questions for Marshall Cullpepper, original developer of Ti
 * Current Issues
   * Drillbit
   * Dependency bundles (Amazon S3 hosted)
-* Distribution & Release
+* Distribution & Release Processes
 * Remote Packaging
 * Library Upgrade Path
   * Language upgrades

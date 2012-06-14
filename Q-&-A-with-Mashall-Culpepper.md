@@ -16,7 +16,7 @@ This page identifies questions for Marshall Cullpepper, one of the original deve
 * Remote Packaging
 * Library Upgrade Path
   * Language upgrades
-    * Python2 -> Python3
+    * Python2 -> Python2.7/3
 * Chrome Embedded
   * Mozilla XULRunner
 * TiStudio/Aptana integration

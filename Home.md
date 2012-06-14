@@ -22,7 +22,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 * [Drillbit Test Framework](https://github.com/TideSDK/TideSDK/wiki/Drillbit-Test-Framework)
 * [Blog Use and Maintenance](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
 * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
-* [Q & A with Marshall Cullpepper June 15, 3PM EDT](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Mashall-Cullpepper)
+* [Q & A with Marshall Culpepper June 15, 3PM EDT](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Mashall-Cullpepper)
 
 ## Progress Reports
 

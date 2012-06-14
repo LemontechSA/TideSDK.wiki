@@ -12,3 +12,13 @@ Notice: As of 2012-06-11 this work plan as been completed. We are moving to the 
 - Nina - Lawyer in charge of defining the legal status of the projects (I'm not sure if we will have direct contact with her or through Kevin)
 4. Propose on the list the short term goals.
 5. Get the current doc hosted on the new website.
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:
+
+* Paco Zarate

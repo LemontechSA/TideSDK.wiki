@@ -18,4 +18,4 @@ http://readthedocs.org/projects/tidesdk/
 #### Attribution and Copyright
 The following copyright and attribution applies to this document:
 
-* Copyright &copy; 2012 David Pratt <fairwinds.dp@gmail.com>
+* Copyright &copy; 2012 David Pratt. All rights reserved.

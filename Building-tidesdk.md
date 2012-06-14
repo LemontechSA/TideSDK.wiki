@@ -236,3 +236,14 @@ $ scons debug=1 dist
 ```
 ####Notes
 2012-06-11 (nazcasistemas) - The testapp is not working, still trying to get drillbit (it is built but the tests are not working). sdkinstaller and dist are working fine.
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+Original sources of build documentation copyright (c) Appcelerator Inc.
+
+CONTRIBUTORS:
+
+* Paco Zarate

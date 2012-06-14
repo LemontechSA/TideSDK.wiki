@@ -40,7 +40,7 @@ We will be making routine reports on progress:
 * IRC on freenode: #tidesdk
 * Mailing list: https://groups.google.com/forum/#!forum/tidesdk
 
-### Attribution and Copyright
+## Attribution and Copyright
 
 The following copyright and attribution applies to this document:
 

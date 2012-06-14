@@ -1,4 +1,4 @@
-# Short Term
+## Short Term Goals
 
 1. Verify existing builds and build instructions on supported platforms. Tool chains need to be updated. Seek additional developer support as soon as we have verified build process to get people started easily. 
 2. Establish our CI capacity and automation.

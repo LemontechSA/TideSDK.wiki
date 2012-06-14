@@ -1,6 +1,6 @@
 # Welcome
 
-If you are here to contribute documentation, examples, or translation to our efforts we wish to start by thanking your for your interest and time. Our objective is to make contributing to our effort as easy as possible with the lowest possible barre 
+If you are here to contribute documentation, examples, or translation to our efforts we wish to start by thanking your for your interest and time. Our objective is to make contributing as easy as possible with the lowest possible barrier.
 
 # Overview
 

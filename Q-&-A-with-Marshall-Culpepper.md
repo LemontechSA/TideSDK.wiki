@@ -6,7 +6,7 @@ This material will be consolidated in our developer orientation to fully acquain
 
 ### Topics
 
-* Vision on TideSDK. Why this project should continue as a community effort?
+* Legacy and future of TideSDK
 * Architecture
   * Project structure explained
      * [Tree structure](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Project-Structure)

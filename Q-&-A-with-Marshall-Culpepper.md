@@ -9,8 +9,9 @@ This material will be consolidated in our developer orientation to fully acquain
 * Vision on TideSDK. Why this project should continue as a community effort?
 * Architecture
   * Project structure explained
-    * [Tree structure]()
-    * [Slides]()
+
+     * [Tree structure](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Project-Structure)
+     * [Slides]()
 * Current Issues
   * Drillbit
   * Dependency bundles (Amazon S3 hosted)

@@ -6,6 +6,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 ## TideSDK Users
 * [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)
+* [Getting Started Guide](https://github.com/TideSDK/TideSDK/wiki/Getting-Started-Guide)
 * [User API Documentation]()
 * [TideSDK Tutorials]()
 * [Getting Help]()

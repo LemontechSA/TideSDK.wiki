@@ -2,6 +2,8 @@
 
 This page documents our Q & A session with Marshall Cullpepper, one of the original developer's of Titanium Desktop during our scheduled Q & A session scheduled Friday June 15 at 3PM EDT / 1PM PDT on #tidesdk on freenode. The full range of discussion is below that provides valuable insights into the architecture and potential for TideSDK (as we look at the past, present and future).
 
+This material will be consolidated in our developer orientation to fully acquaint new developers with our heritage, clarity concerning the structure and architecture of the project, the type of issues involve in our development approach, library upgrading, distributing our software and more.
+
 ### Topics
 
 * Vision on TideSDK. Why this project should continue as a community effort?

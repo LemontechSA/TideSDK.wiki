@@ -81,7 +81,16 @@ git checkout -b my_fix origin/my_fix
 
 When changes are accepted to the repo and time to merge to master, just to a git merge. If there are no conficts, it will just work.
 
+First switch to master:
+
 ```
+git checkout master
+```
+
+Then merge and commit:
+
+```
+git checkout master
 git merge my_fix
 ```
 

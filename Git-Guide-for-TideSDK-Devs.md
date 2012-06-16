@@ -35,7 +35,7 @@ On your console:
 Navigate to where you want the repo on your system.
 
 ```
-git clone git@github.com:fairwinds/test-repo.git
+git clone git@github.com:TideSDK/TideSDK.git
 ```
 
 ### Create a local branch

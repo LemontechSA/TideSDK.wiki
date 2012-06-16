@@ -28,7 +28,7 @@ If a repo already exists, simple clone it onto your system
 
 On your github:
 
-* cut/paste ssh address
+* copy ssh address
 
 On your console:
 

@@ -46,6 +46,12 @@ With a clone on your system, to create a new feature or work on a fix, it is bes
 git branch my_fix
 ```
 
+To see the branches in the repo:
+
+```
+git branch -a
+```
+
 To work with the branch:
 
 ```

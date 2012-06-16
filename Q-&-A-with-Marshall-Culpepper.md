@@ -8,9 +8,9 @@ This material will be consolidated in our developer orientation to fully acquain
 
 * Vision on TideSDK. Why this project should continue as a community effort?
 * Architecture
-  * Slide's Diagram
-  * Folder structure explanation
-  * Some graphics of how the various pieces are connected would be nice.
+  * Project structure explained
+    * [Tree structure]()
+    * [Slides]()
 * Current Issues
   * Drillbit
   * Dependency bundles (Amazon S3 hosted)
@@ -19,8 +19,8 @@ This material will be consolidated in our developer orientation to fully acquain
 * Library Upgrade Path
   * Language upgrades
     * Python2 -> Python2.7/3
-  * Do you have some notes/walkthrough of upgrading webkit 
-    * (go here, grab this, do this, change this, this is the type of stuff that fails, this is what i normally do to fix the issue)
+  * Upgrading webkit 
+  * Library upgrades
 * Chrome Embedded
   * Mozilla XULRunner
 * TiStudio/Aptana integration
@@ -28,7 +28,6 @@ This material will be consolidated in our developer orientation to fully acquain
 * Build and Test Processes
   * Continuous Integration
 * Strategy for New Developers
-* Insights on Funding Challenges
 
 ## The Session
 * This was the QA session with Marshall Culpepper that was on June 15, 2012.

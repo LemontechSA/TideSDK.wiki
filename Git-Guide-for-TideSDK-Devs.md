@@ -40,7 +40,6 @@ Navigate to where you want the repo on your system.
 git clone git@github.com:TideSDK/TideSDK.git
 ```
 * On Windows:
-
 ```
 git clone https://github.com/TideSDK/TideSDK.git
 ```

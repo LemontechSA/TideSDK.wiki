@@ -20,6 +20,7 @@ On your github:
 
 * create repo
 * check with README
+* select none on .gitignore
 
 
 ### Check out repo
@@ -28,16 +29,21 @@ If a repo already exists, simple clone it onto your system
 
 On your github:
 
-* copy ssh address
+* copy ssh address (on linux/macos)
+* copy https address (on windows)
 
 On your console:
 
 Navigate to where you want the repo on your system.
-
+* On MacOS/Linux:
 ```
 git clone git@github.com:TideSDK/TideSDK.git
 ```
+* On Windows:
 
+```
+git clone https://github.com/TideSDK/TideSDK.git
+```
 ### Create a local branch
 
 With a clone on your system, to create a new feature or work on a fix, it is best to do it in a branch then if changes accepted, merge to master. Here we create a local branch:

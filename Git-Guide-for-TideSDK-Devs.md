@@ -43,6 +43,7 @@ git clone git@github.com:TideSDK/TideSDK.git
 ```
 git clone https://github.com/TideSDK/TideSDK.git
 ```
+
 ### Create a local branch
 
 With a clone on your system, to create a new feature or work on a fix, it is best to do it in a branch then if changes accepted, merge to master. Here we create a local branch:

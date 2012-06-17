@@ -98,6 +98,7 @@ Then merge and commit:
 ```
 git checkout master
 git merge my_fix
+git push
 ```
 
 ### Delete remote branch

@@ -15,8 +15,8 @@ The following documents tasks and responsibilities for pending releases:
   * (boydlee) to be contacted on assistance for branding and design elements - email indicating possible help 
 * Configuration of sphinx system through read-the-docs (fairwinds) - in progress
   * Branding for packagers - logos and image elements (sharry) - in progress
-* Update sample projects - unassigned
-* Update users docs wiki - unassigned
+* Update sample projects - (Daegalus) - in progress
+* Update users docs wiki - (Daegalus) - in progress
 
 ## Copyright and Attribution
 

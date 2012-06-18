@@ -20,14 +20,14 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Orientation for Developers](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Developers)
   * [Orientation for Documentation or Translation Contributors](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Documentation-or-Translation-Contributors)
   * [Git Guide for TideSDK Devs](https://github.com/TideSDK/TideSDK/wiki/Git-Guide-for-TideSDK-Devs)
-  * [Joint Blogging for TideSDK](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
+  * [Blogging Using Our TideSDK](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
   * [Q & A with Marshall Culpepper June 15, 3PM EDT](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Marshall-Culpepper)
 
 * Contributing
   * [Contributor Agreements](https://github.com/TideSDK/TideSDK/wiki/Contributor-Agreements)
-  * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
 
 * Planning
+  * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
   * [Road map](https://github.com/TideSDK/TideSDK/wiki/Road-Map)
   * [Project Communications Strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
   * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)

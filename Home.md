@@ -20,7 +20,7 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Orientation for Developers](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Developers)
   * [Orientation for Documentation or Translation Contributors](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Documentation-or-Translation-Contributors)
   * [Git Guide for TideSDK Devs](https://github.com/TideSDK/TideSDK/wiki/Git-Guide-for-TideSDK-Devs)
-  * [Blogging Using Our TideSDK](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
+  * [Blogging Using Our TideSDK Blog](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
   * [Q & A with Marshall Culpepper June 15, 3PM EDT](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Marshall-Culpepper)
 
 * Contributing

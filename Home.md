@@ -5,14 +5,20 @@ TideSDK (formerly Titanium Desktop) is a remarkable project inherited from Appce
 TideSDK is the community driven initiative to see this great open source software survive and compete well into the future. TideSDK will continue to complement Appcelerator's Mobile SDK offering in its open source incarnation. Tide SDK is offered with an unencumbered Apache 2 license.
 
 ## TideSDK Users
-* [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)
-* [Getting Started Guide](https://github.com/TideSDK/TideSDK/wiki/Getting-Started-Guide)
-* [User API Documentation]()
-* [TideSDK Tutorials]()
-* [Getting Help]()
-* [How to File an Issue]()
-* [How to Help the Project]()
-* [Competitive Frameworks](https://github.com/TideSDK/TideSDK/wiki/Competitive-Frameworks)
+Learn
+  * [User API Documentation]()
+  * [TideSDK Tutorials]()
+
+Getting Help
+  * [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)
+  * [Getting Started Guide](https://github.com/TideSDK/TideSDK/wiki/Getting-Started-Guide)
+  * [How to File an Issue]()
+
+* Helping the Project and other Users()
+  * [How to Help the Project]()
+
+* References
+  * [Competitive Frameworks](https://github.com/TideSDK/TideSDK/wiki/Competitive-Frameworks)
 
 ## TideSDK Developers and Contributors
 

@@ -2,20 +2,21 @@ Cross-browser full page layouts have long been a pain point for web developers. 
 
 Lets look at how to employ CSS 3 Box Layouts. Check out some brief tutorials:
 
-* [Introducing the Flexible Box Layout Module](http://www.css3.info/introducing-the-flexible-box-layout-module/)">
-* [CSS3 Flexbox Part 1](http://www.the-haystack.com/2010/01/23/css3-flexbox-part-1/).
+* [Introducing the Flexible Box Layout Module](http://www.css3.info/introducing-the-flexible-box-layout-module/)
+* [CSS3 Flexbox Part 1](http://www.the-haystack.com/2010/01/23/css3-flexbox-part-1/)
 
 Using a few lines of CSS, we can create a flexible fullscreen layout that automatically resizes along with our window. First, we'll create the markup for the page. In this case, we'll want to have a header, a footer, a main content area that takes up the rest of the available space, and then a sidebar within that flexible space: 
 
 ```
 <div id="app"> 
-<div id="header">This is the header</div> 
-<div id="content"> 
-<div id="sidebar">Sidebar</div> 
-<div id="main">Main Content</div> 
-</div> 
-<div id="footer"> 
-© 2010 Awesome Productions Ltd.</div> 
+  <div id="header">This is the header</div> 
+  <div id="content"> 
+    <div id="sidebar">Sidebar</div> 
+    <div id="main">Main Content</div> 
+  </div> 
+  <div id="footer"> 
+  © 2010 Awesome Productions Ltd.
+  </div> 
 </div> 
 ``` 
 

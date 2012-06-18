@@ -5,7 +5,7 @@ The following documents tasks and responsibilities for pending releases:
 * Merge Windows branch to master (fairwinds) - pending
 * Rename/Rebrand within the code (fairwinds) - pending
   * Complete CI setup so receiving feedback on builds (Matt__) - in progress
-* Verify drill bit tests (blackorzar, fairwinds) - in progress
+* Verify drill bit tests (blackorzar, fairwinds, cb1kenobi[?]) - in progress
 * Connect JIRA issues with git issues (blackorzar) - in progress
 * Single page web site (fairwinds will put up basis site) - in progress
   * (boydlee) to be contacted on assistance for branding and design elements - email indicating possible help 

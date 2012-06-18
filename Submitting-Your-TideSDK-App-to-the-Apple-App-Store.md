@@ -8,6 +8,7 @@ With the new Mac App Store, many Mac OS X developers are taking advantage of the
 * [Forging Titanium GitHub repository (source)](https://github.com/TideSDK/Forging-Titanium)
 * [Forging Titanium Episode 8 - Mac App Store Attack Video](http://player.vimeo.com/video/29730646)
 
+## Copyright and Attribution
 
 The following copyright and attribution applies to this document:
 

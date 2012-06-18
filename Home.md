@@ -28,6 +28,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 * [Q & A with Marshall Culpepper June 15, 3PM EDT](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Marshall-Culpepper)
 * [Apple Application Sandboxing](https://github.com/TideSDK/TideSDK/wiki/Apple-Application-Sandboxing)
 * [Git Guide for TideSDK Devs](https://github.com/TideSDK/TideSDK/wiki/Git-Guide-for-TideSDK-Devs)
+* [Release Pending Tasks](https://github.com/TideSDK/TideSDK/wiki/Release-Pending-Tasks)
 
 ## Progress Reports
 

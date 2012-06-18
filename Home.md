@@ -15,8 +15,11 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [How to File an Issue]()
 
 * Helping the Project and other Users
-  * [How to Help the Project]()
-
+  * [Be Helpful]()
+  * [Offer Programming, Documentation, or Translation Help]()
+  * [Offer a Bounty]()
+  * [Tweet and Blog about TideSDK]()
+ 
 * References
   * [Competitive Frameworks](https://github.com/TideSDK/TideSDK/wiki/Competitive-Frameworks)
 

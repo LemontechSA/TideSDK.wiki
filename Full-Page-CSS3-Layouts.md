@@ -21,7 +21,6 @@ Using a few lines of CSS, we can create a flexible fullscreen layout that automa
 ```
 
 Let's style the app, header, content, and footer divs first: 
-
 ```
 #app { 
 height:100%; 
@@ -47,8 +46,7 @@ background-color:#cdcdcd;
 /* content should take up 100% of the rest of the space */ 
 -webkit-box-flex:1; 
 }
- 
-``` 
+```
 
 That's a good start - here's what the app would like like at this point: 
 

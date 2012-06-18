@@ -7,6 +7,7 @@ Lets look at how to employ CSS 3 Box Layouts. Check out some brief tutorials:
 
 Using a few lines of CSS, we can create a flexible fullscreen layout that automatically resizes along with our window. First, we'll create the markup for the page. In this case, we'll want to have a header, a footer, a main content area that takes up the rest of the available space, and then a sidebar within that flexible space: 
 
+``
 <div id="app"> 
   <div id="header">This is the header</div> 
   <div id="content"> 
@@ -17,7 +18,7 @@ Using a few lines of CSS, we can create a flexible fullscreen layout that automa
   © 2010 Awesome Productions Ltd.
   </div> 
 </div> 
-
+``
 
 Let's style the app, header, content, and footer divs first: 
 

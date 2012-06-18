@@ -28,18 +28,23 @@ Key features of the SDK include:
 * A network API allows you to interface with HTTP at a much lower level (including the ability to open socket connections to other services).
 * Wrappers around Desktop features such as notifications, tray icons, and window menus so you can create more native applications for all major operating systems.
 
-What Do I Need To Get Started?
+## What Do I Need To Get Started?
 
 No special tools required to develop an TideSDK App. All you will need at minimum is:
 
 * TideSDK
 * Text editor
 
-Optional Products: 
+Optionally, you may use Titanium Developer or Titanium Studio developed by Appcelerator. We cannot guarantee compatibility with these in future as this software is not within our control. Please consult Appclerator's user documentation for more details.
 
-Optionally, you may use Titanium Developer or Titanium Studio developed by Appcelerator. We cannot guarantee compatibility with these in future as this software is not within our control. Please consult their user documentation for more details.
+## Getting the SDK
 
-## Creating an App Project
+
+## Installing the SDK
+
+
+## Creating an App
+
 
 ### Command Line
 
@@ -93,3 +98,5 @@ Installer Type - You can either select your application to be network-installed 
 Publish Privacy - This determines whether or not the application will be visible to other people.
 Release to Users - This setting controls whether or not users who are using your application will receive and automatic update notification when you publish your application.
 Once you start the packaging process it may take several minutes for it to complete. when it finishes you'll be taken to the Links and given URLs to your freshly packaged application.
+
+## Upgrading Your SDK

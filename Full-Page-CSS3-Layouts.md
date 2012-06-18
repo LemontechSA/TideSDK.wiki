@@ -50,7 +50,7 @@ background-color:#cdcdcd;
 
 That's a good start - here's what the app would like like at this point: 
 
-![image 1](http://img.skitch.com/20100610-8p99f6mpxhmyhhm71ywfa7umq6.png)
+![](http://img.skitch.com/20100610-8p99f6mpxhmyhhm71ywfa7umq6.png)
 
 Now we need to set up the horizontal alignment of our main content. We need to modify the styling for #content to use a horizontal box layout, and set -webkit-box-flex on the #main div to instruct it to take up the rest of the available space: 
 

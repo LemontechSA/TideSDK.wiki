@@ -45,7 +45,7 @@ TBD
 TBD
 
 
-## Verify your App
+## Verify your App by Running It
 
 TBD
 Once you've created your new project, you should verify that everything is working.

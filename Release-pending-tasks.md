@@ -5,7 +5,11 @@ The following documents tasks and responsibilities for pending releases:
 * Merge Windows branch to master (fairwinds) - pending
 * Rename/Rebrand within the code (fairwinds) - pending
   * Complete CI setup so receiving feedback on builds (Matt__) - in progress
-* Verify drill bit tests (blackorzar, fairwinds, cb1kenobi[?]) - in progress
+* Verify drill bit tests (blackorzar, fairwinds) - in progress
+* Download the thirdparty packages to a hosting/repo on TideSDK control. (not defined)
+* Change TideSDK to check the thirdparty packages on the new repos. (not defined)
+* Change the updates webservice to a hosting/repo on TideSDK contro. (not defined).
+* Define the network packaging strategy. (not defined).
 * Connect JIRA issues with git issues (blackorzar) - in progress
 * Single page web site (fairwinds will put up basis site) - in progress
   * (boydlee) to be contacted on assistance for branding and design elements - email indicating possible help 

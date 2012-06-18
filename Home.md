@@ -7,6 +7,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 ## TideSDK Users
 * Learn
   * [User API Documentation](http://tidesdk.readthedocs.org/en/latest)
+  * [Submitting Your TideSDK App to the Apple App Store](https://github.com/TideSDK/TideSDK/wiki/Submitting-Your-TideSDK-App-to-the-Apple-App-Store)
   * [TideSDK Tutorials]()
 
 * Getting Help

@@ -5,7 +5,7 @@ The following documents tasks and responsibilities for pending releases:
 * Merge Windows branch to master (fairwinds) 
 * Rename/Rebrand within the code (fairwinds)
   * Complete CI setup so receiving feedback on builds (Matt__) - in progress
-* Verify drillbit tests (blackorzar) - in progress
+* Verify drill bit tests (blackorzar, fairwinds) - in progress
 * Single page web site (fairwinds will put up basis site) - in progress
   * (boydlee) to be contacted on assistance for branding and design elements - email indicating possible help 
 * Configuration of sphinx system through read-the-docs (fairwinds) - in progress

@@ -16,28 +16,28 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 ## TideSDK Developers and Contributors
 
-* Learning
+* Learn
   * [Orientation for Developers](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Developers)
   * [Orientation for Documentation or Translation Contributors](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Documentation-or-Translation-Contributors)
   * [Git Guide for TideSDK Devs](https://github.com/TideSDK/TideSDK/wiki/Git-Guide-for-TideSDK-Devs)
   * [Blogging Using Our TideSDK Blog](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
   * [Q & A with Marshall Culpepper June 15, 3PM EDT](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Marshall-Culpepper)
 
-* Contributing
+* Contribute
   * [Contributor Agreements](https://github.com/TideSDK/TideSDK/wiki/Contributor-Agreements)
 
-* Planning
+* Plan
   * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
   * [Road map](https://github.com/TideSDK/TideSDK/wiki/Road-Map)
   * [Project Communications Strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
   * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
 
-* Builds
+* Build
   * [Building TideSDK](https://github.com/TideSDK/TideSDK/wiki/Building-TideSDK)
   * [Continuous Integration (CI) with Jenkins](https://github.com/TideSDK/TideSDK/wiki/Continuous-Integration-With-Jenkins)
   * [Drillbit Test Framework](https://github.com/TideSDK/TideSDK/wiki/Drillbit-Test-Framework)
 
-* Releases
+* Release
   * [Release Pending Tasks](https://github.com/TideSDK/TideSDK/wiki/Release-Pending-Tasks)
 
 * References

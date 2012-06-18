@@ -6,6 +6,7 @@ The following documents tasks and responsibilities for pending releases:
 * Rename/Rebrand within the code (fairwinds)
   * Complete CI setup so receiving feedback on builds (Matt__) - in progress
 * Verify drill bit tests (blackorzar, fairwinds) - in progress
+* Connect JIRA issues with git issues
 * Single page web site (fairwinds will put up basis site) - in progress
   * (boydlee) to be contacted on assistance for branding and design elements - email indicating possible help 
 * Configuration of sphinx system through read-the-docs (fairwinds) - in progress

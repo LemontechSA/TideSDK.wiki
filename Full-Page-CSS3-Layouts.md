@@ -18,7 +18,6 @@ Using a few lines of CSS, we can create a flexible fullscreen layout that automa
   © 2010 Awesome Productions Ltd.
   </div> 
 </div> 
-
 ``` 
 
 Let's style the app, header, content, and footer divs first: 

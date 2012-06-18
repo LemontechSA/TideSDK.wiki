@@ -18,6 +18,7 @@ Using a few lines of CSS, we can create a flexible fullscreen layout that automa
   © 2010 Awesome Productions Ltd.
   </div> 
 </div> 
+
 ``` 
 
 Let's style the app, header, content, and footer divs first: 
@@ -46,7 +47,8 @@ background-color:#cdcdcd;
 #content { 
 /* content should take up 100% of the rest of the space */ 
 -webkit-box-flex:1; 
-} 
+}
+ 
 ``` 
 
 That's a good start - here's what the app would like like at this point: 
@@ -68,7 +70,8 @@ display: -webkit-box;
 #main { 
 -webkit-box-flex:1; 
 background-color:green; 
-} 
+}
+
 ```
 
 Now, when we launch our app, we've successfully realized our resizable, flexible layout: 

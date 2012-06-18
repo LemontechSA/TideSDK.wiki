@@ -25,3 +25,5 @@ The following copyright and attribution applies to this document:
 * Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
 
 CONTRIBUTORS:
+
+* David Pratt

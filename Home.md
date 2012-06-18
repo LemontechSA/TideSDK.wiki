@@ -14,7 +14,7 @@ Getting Help
   * [Getting Started Guide](https://github.com/TideSDK/TideSDK/wiki/Getting-Started-Guide)
   * [How to File an Issue]()
 
-* Helping the Project and other Users()
+* Helping the Project and other Users
   * [How to Help the Project]()
 
 * References

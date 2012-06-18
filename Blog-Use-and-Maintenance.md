@@ -84,7 +84,13 @@ Creating posts is easy. Just navigate to the project that you checked out and is
 ```
 rake new_post["TideSDK Release Candiate 1.2.1.RC1 Available"]
 ```
-The post will appear in the source/_posts folder with some default metadata. You can change this as needed. Edit the post with an available text editor. You will see a yml header is generated for the post:
+
+Add the post to git:
+```
+git add source/_posts
+```
+
+The post will appear in the source/_posts folder with some default metadata. You can change the metadata as needed. Edit the post with an available text editor. You will see a yml header is generated for the post:
 ```
 ---
 layout: post
@@ -100,7 +106,7 @@ Now you just write your post in markdown below the metadata. Inserting a `<!-- m
 
 Committing your post is easy:
 ```
-git commit -m 'Adding new post'
+git commit -a -m 'Adding new post'
 git push
 ```
 

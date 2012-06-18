@@ -15,21 +15,33 @@ TideSDK is the community driven initiative to see this great open source softwar
 * [Competitive Frameworks](https://github.com/TideSDK/TideSDK/wiki/Competitive-Frameworks)
 
 ## TideSDK Developers and Contributors
-* [Orientation for Developers](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Developers)
-* [Orientation for Documentation or Translation Contributors](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Documentation-or-Translation-Contributors)
-* [Contributor Agreements](https://github.com/TideSDK/TideSDK/wiki/Contributor-Agreements)
-* [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
-* [Road map](https://github.com/TideSDK/TideSDK/wiki/Road-Map)
-* [Project Communications Strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
-* [Building TideSDK](https://github.com/TideSDK/TideSDK/wiki/Building-TideSDK)
-* [Drillbit Test Framework](https://github.com/TideSDK/TideSDK/wiki/Drillbit-Test-Framework)
-* [Blog Use and Maintenance](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
-* [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
-* [Q & A with Marshall Culpepper June 15, 3PM EDT](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Marshall-Culpepper)
-* [Apple Application Sandboxing](https://github.com/TideSDK/TideSDK/wiki/Apple-Application-Sandboxing)
-* [Git Guide for TideSDK Devs](https://github.com/TideSDK/TideSDK/wiki/Git-Guide-for-TideSDK-Devs)
-* [Continuous Integration (CI) with Jenkins](https://github.com/TideSDK/TideSDK/wiki/Continuous-Integration-With-Jenkins)
-* [Release Pending Tasks](https://github.com/TideSDK/TideSDK/wiki/Release-Pending-Tasks)
+
+* Learning
+  * [Orientation for Developers](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Developers)
+  * [Orientation for Documentation or Translation Contributors](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Documentation-or-Translation-Contributors)
+  * [Git Guide for TideSDK Devs](https://github.com/TideSDK/TideSDK/wiki/Git-Guide-for-TideSDK-Devs)
+  * [Joint Blogging for TideSDK](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
+  * [Q & A with Marshall Culpepper June 15, 3PM EDT](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Marshall-Culpepper)
+
+* Contributing
+  * [Contributor Agreements](https://github.com/TideSDK/TideSDK/wiki/Contributor-Agreements)
+  * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
+
+* Planning
+  * [Road map](https://github.com/TideSDK/TideSDK/wiki/Road-Map)
+  * [Project Communications Strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
+  * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
+
+* Builds
+  * [Building TideSDK](https://github.com/TideSDK/TideSDK/wiki/Building-TideSDK)
+  * [Continuous Integration (CI) with Jenkins](https://github.com/TideSDK/TideSDK/wiki/Continuous-Integration-With-Jenkins)
+  * [Drillbit Test Framework](https://github.com/TideSDK/TideSDK/wiki/Drillbit-Test-Framework)
+
+* Releases
+  * [Release Pending Tasks](https://github.com/TideSDK/TideSDK/wiki/Release-Pending-Tasks)
+
+* References
+  * [Apple Application Sandboxing](https://github.com/TideSDK/TideSDK/wiki/Apple-Application-Sandboxing)
 
 ## Progress Reports
 

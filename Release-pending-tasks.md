@@ -10,3 +10,12 @@ The following documents tasks and responsibilities for pending releases:
   * (boydlee) to be contacted on assistance for branding and design elements - email indicating possible help 
 * Configuration of sphinx system through read-the-docs (fairwinds) - in progress
   * Branding for packagers - logos and image elements (sharry) - in progress
+
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:

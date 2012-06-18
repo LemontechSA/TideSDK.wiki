@@ -32,8 +32,18 @@ No special tools required to develop an TideSDK App. TideSDK and a text editor i
 
 ## Creating an App Project
 
-TDB
-Titanium Developer will create all the necessary files for your project.
+### Command Line
+
+TBD
+
+### TitaniumDesktop
+
+TBD
+
+### TitaniumStudio
+
+TBD
+
 
 ## Verify your App
 

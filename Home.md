@@ -6,6 +6,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 ## TideSDK Users
 * Learn
+  * [Getting Started Guide](https://github.com/TideSDK/TideSDK/wiki/Getting-Started-Guide)
   * [User API Documentation](http://tidesdk.readthedocs.org/en/latest)
   * [Submitting Your TideSDK App to the Apple App Store](https://github.com/TideSDK/TideSDK/wiki/Submitting-Your-TideSDK-App-to-the-Apple-App-Store)
   * [Enabling Web Inspector for MacOSX Apps](https://github.com/TideSDK/TideSDK/wiki/Enabling-Web-Inspector)
@@ -13,7 +14,6 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 * Getting Help
   * [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)
-  * [Getting Started Guide](https://github.com/TideSDK/TideSDK/wiki/Getting-Started-Guide)
   * [How to File an Issue]()
 
 * Helping the Project and Other Users

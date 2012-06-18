@@ -14,7 +14,7 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Getting Started Guide](https://github.com/TideSDK/TideSDK/wiki/Getting-Started-Guide)
   * [How to File an Issue]()
 
-* Helping the Project and other Users
+* Helping the Project and Other Users
   * [Be Helpful]()
   * [Offer Programming, Documentation, or Translation Help]()
   * [Offer a Service or Equipment]()

@@ -28,7 +28,16 @@ Key features of the SDK include:
 * A network API allows you to interface with HTTP at a much lower level (including the ability to open socket connections to other services).
 * Wrappers around Desktop features such as notifications, tray icons, and window menus so you can create more native applications for all major operating systems.
 
-No special tools required to develop an TideSDK App. TideSDK and a text editor is all that is required.
+What Do I Need To Get Started?
+
+No special tools required to develop an TideSDK App. All you will need at minimum is:
+
+* TideSDK
+* Text editor
+
+Optional Products: 
+
+Optionally, you may use Titanium Developer or Titanium Studio developed by Appcelerator. We cannot guarantee compatibility with these in future as this software is not within our control. Please consult their user documentation for more details.
 
 ## Creating an App Project
 

@@ -36,19 +36,25 @@ No special tools required to develop an TideSDK App. TideSDK and a text editor i
 
 TBD
 
-### TitaniumDesktop
+### Titanium Desktop
 
 TBD
 
-### TitaniumStudio
+### Titanium Studio
 
 TBD
 
 
 ## Verify your App by Running It
 
-TBD
 Once you've created your new project, you should verify that everything is working.
+
+### Command Line
+
+### Titanium Studio
+
+### Titanium Developer
+
 Opening the context menu (right-clicking or control-clicking) on the content area of your application should allow you to open up the WebKit web inspector. This is a quick way to experiment with the Titanium API.
 
 ## Application resources

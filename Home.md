@@ -20,7 +20,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 * [Contributor Agreements](https://github.com/TideSDK/TideSDK/wiki/Contributor-Agreements)
 * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
 * [Road map](https://github.com/TideSDK/TideSDK/wiki/Road-Map)
-* [Communications strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
+* [Project Communications Strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
 * [Building TideSDK](https://github.com/TideSDK/TideSDK/wiki/Building-TideSDK)
 * [Drillbit Test Framework](https://github.com/TideSDK/TideSDK/wiki/Drillbit-Test-Framework)
 * [Blog Use and Maintenance](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)

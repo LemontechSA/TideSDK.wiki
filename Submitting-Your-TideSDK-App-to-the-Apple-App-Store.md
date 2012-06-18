@@ -7,4 +7,4 @@ With the new Mac App Store, many Mac OS X developers are taking advantage of the
 * [Mac Developer Program](http://developer.apple.com/programs/mac)
 * [Forging Titanium GitHub repository (source)](https://github.com/TideSDK/Forging-Titanium)
 
-[video](http://player.vimeo.com/video/29730646?title=0&amp;byline=0&amp;portrait=0|width=600|height=380)
+[video](http://player.vimeo.com/video/29730646)

@@ -8,7 +8,7 @@ The following documents tasks and responsibilities for pending releases:
 * Verify drill bit tests (blackorzar, fairwinds) - in progress
 * Download the thirdparty packages to a hosting/repo on TideSDK control. (not defined)
 * Change TideSDK to check the thirdparty packages on the new repos. (not defined)
-* Change the updates webservice to a hosting/repo on TideSDK contro. (not defined).
+* Change the updates webservice to a hosting/repo on TideSDK control. (not defined).
 * Define the network packaging strategy. (not defined).
 * Connect JIRA issues with git issues (blackorzar) - in progress
 * Single page web site (fairwinds will put up basis site) - in progress
@@ -27,3 +27,4 @@ Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
 CONTRIBUTORS:
 
 * David Pratt
+* Francisco Zarate

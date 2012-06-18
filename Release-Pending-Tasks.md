@@ -6,7 +6,7 @@ The following documents tasks and responsibilities for pending releases:
 * Rename/Rebrand within the code (fairwinds) - pending
   * Complete CI setup so receiving feedback on builds (Matt__) - in progress
 * Verify drill bit tests (blackorzar, fairwinds) - in progress
-* Download the thirdparty packages to hosting/repo under TideSDK control. (unassigned)
+* Download the third party packages to hosting/repo under TideSDK control. (unassigned)
 * Change TideSDK to check the thirdparty packages on the new repos. (unassigned)
 * Change the updates webservice to a hosting/repo under TideSDK control. (unassigned)
 * Define the network packaging strategy. (not defined).

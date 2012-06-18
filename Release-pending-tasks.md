@@ -9,4 +9,4 @@ The following documents tasks and responsibilities for pending releases:
 * Single page web site (fairwinds will put up basis site) - in progress
   * (boydlee) to be contacted on assistance for branding and design elements - email indicating possible help 
 * Configuration of sphinx system through read-the-docs (fairwinds) - in progress
-  * Branding for Packagers - logos and image elements (sharry) - in progress
+  * Branding for packagers - logos and image elements (sharry) - in progress

@@ -2,11 +2,11 @@ The following documents tasks and responsibilities for pending releases:
 
 ## Release 1.2.1RC1
 
-* Merge Windows branch to master (fairwinds) 
-* Rename/Rebrand within the code (fairwinds)
+* Merge Windows branch to master (fairwinds) - pending
+* Rename/Rebrand within the code (fairwinds) - pending
   * Complete CI setup so receiving feedback on builds (Matt__) - in progress
 * Verify drill bit tests (blackorzar, fairwinds) - in progress
-* Connect JIRA issues with git issues
+* Connect JIRA issues with git issues (blackorzar) - in progress
 * Single page web site (fairwinds will put up basis site) - in progress
   * (boydlee) to be contacted on assistance for branding and design elements - email indicating possible help 
 * Configuration of sphinx system through read-the-docs (fairwinds) - in progress

@@ -51,15 +51,17 @@ External PHP code has full access to the DOM and the Titanium object as usual. T
 
 #### Including External PHP for Titanium Desktop 1.2.0.RC1 SDKs and later
 
-{note}
+Note:
 At the time of writing, Ti Desktop SDK 1.2.0 is at a pre-release phase of development and, for this reason, is not officially supported.
-{note}
+
 
 With Titanium Desktop SDK 1.2.0.RC1 onwards, the syntax for calling PHP from javascript has changed. We now have a Titanium.include() function that aligns the Desktop API with the mobile SDKs.
 
-The following is an example of the new syntax.
+The following is an example of the new syntax:
 
-{code:html|title=index.html}
+In your index.html
+
+```
 <html>
 <head>
 <title>Titanium Language Module Tester</title>
@@ -78,7 +80,6 @@ function use_my_php_data(val)
 window.alert(val)
 }
 </script>
-
 </head>
 <body style="background-color:#1c1c1c;margin:0">
 <div style="border-top:1px solid #404040">
@@ -88,84 +89,7 @@ Welcome to the Titanium Language Module Tester
 </div>
 </body>
 </html>
-{code}
-
-{info}
-Notice that there is no need for any block markers for PHP in this code (i.e., <?php ?>)
-{info}
-
-The php script named {{php.php}} that is included is shown below:
-
-{code:php|title=php.php}
-function my_php_function($item){
-$result = array();
-for ($index = 0; $index < $item->count(); $index++){
-$result[] = $item[$index] + 2;
-}
-return $result;
-}
-{code}
-
-
-## Preprocessed PHP
-
-If you do surround your PHP code with {{<?php ?>}} and place it in a file that ends in the {{.php}} extension, it will be *preprocessed*. Preprocessed Titanium works very much like PHP code on an Apache server. The script contents are replaced with the script output before the content is rendered by the browser. Preprocessed PHP does not have access to the Titanium object and cannot interact directly with the DOM.
-
-For example, you have a file named `test.php` with the contents:
-
-{code:php}
-<?php
-echo("PHP preprocessed output\!");
-?>
-{code}
-
-If you navigate your application to this file, the contents of the web view will be:
-
-PHP preprocessed output\!
-
-
-## The Kroll / PHP Bridge
-
-Kroll is the underlying object and communication system in Titanium. It has its own object system and selection of types. Whenever you call Python from JavaScript or JavaScript from Python, your data will be flowing through Kroll.
-
-### Numbers
-
-Since all JavaScript Numeric variables are floating-point, when they are passed into PHP they will be converted into PHP doubles. JavaScript numerics are converted by value rather than converted by reference.
-
-{code:javascript}
-<script>
-var globalNumber = 23;
-</script>
-<script type="text/php">
-$globalNumber = 13; // globalNumber will change
-
-function changeNumber($number){
-global $globalNumber;
-$number = 10; // globalNumber will not change
-$globalNumber = 10; // globalNumber will change
-}
-changeNumber($globalNumber)
-</script>
-{code}
-
-One important result of all Kroll numbers being floating point is that if you send a number into JavaScript and then back into PHP, that number will always be a PHP double.
-
-### Booleans
-
-JavaScript Booleans are also converted by value directly to a PHP boolean and vice-versa.
-
-### Null and Undefined
-
-JavaScript null and undefined both map to {{null}} in PHP. PHP {{null}} maps to {{null}} in JavaScript.
-
-### Strings
-
-JavaScript strings map to PHP strings and PHP strings map to JavaScript strings.
-
-### Objects
-
-Passing a JavaScript object to PHP involves wrapping the JavaScript object in a PHP object. This means that if you change a JavaScript object in PHP, that change will be reflected in the original object. When dealing with data that flows from one language context to another, it suffices to think of them as the same object.
-
+```
 
 {code:javascript}
 <script>

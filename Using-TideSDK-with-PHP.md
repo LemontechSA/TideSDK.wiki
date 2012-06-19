@@ -38,10 +38,10 @@ alert(my_php_function([1, 2, 3, 4]));
 If you have a PHP source file that you want to include there are two ways to accomplish this:
 
 ```
-<\!-\- method one \-->
+<!-- method one -->
 <script type="text/php" src="my_file.php"/>
 
-<\!-\- method two \-->
+<!-- method two -->
 <script type="text/php">
 include("my_other_file.php");
 </script>

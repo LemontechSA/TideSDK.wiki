@@ -16,7 +16,12 @@ This outline is tentative and will adapt somewhat based on input from our develo
 * Current Issues
   * Drillbit
   * Dependency bundles
-    * Update process
+     + Update process
+  * Windows branch.
+     + What are the most important differences.
+  * Other useful repos we can use
+* Migrating from scons
+* Building WinCairo tips
 * Chrome Embedded
   * Mozilla XULRunner
 * NodeJS

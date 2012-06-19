@@ -17,6 +17,13 @@ To obtain access to JIRA, please contact the Project Lead or drop by #tidesdk on
 
 TDB
 
+## Filing a Issue
+
+For the system to work properly, there are is a simple instruction to follow. We ask for your cooperation in adhering to the format for issues that you are filing:
+
+
+  
+
 ## Legacy and Historical Project Information
 
 Thankfully, Appcelerator has granted administrative access to export data from the legacy Titanium Desktop project so that we have been able to import to our own JIRA system. This data is available in a separate project as 'TideSDK Legacy'. The information will be use for reference as we begin on a clean slate with TideSDK issue filing and resolution going forward.

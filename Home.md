@@ -8,14 +8,18 @@ TideSDK is the community driven initiative to see this great open source softwar
 * Learn
   * [Getting Started Guide](https://github.com/TideSDK/TideSDK/wiki/Getting-Started-Guide)
   * [User API Documentation](http://tidesdk.readthedocs.org/en/latest)
+  * [TideSDK Tutorials](https://github.com/TideSDK/TideSDK/wiki/TideSDK Tutorials)
+
+* Develop
   * [Full Page CSS3 Layouts](https://github.com/TideSDK/TideSDK/wiki/Full-Page-CSS3-Layouts)
-  * [Submitting Your TideSDK App to the Apple App Store](https://github.com/TideSDK/TideSDK/wiki/Submitting-Your-TideSDK-App-to-the-Apple-App-Store)
   * Language Support
      * [Using TideSDK with PHP](https://github.com/TideSDK/TideSDK/wiki/Using-TideSDK-with-PHP)
      * [Using TideSDK with Python](https://github.com/TideSDK/TideSDK/wiki/Using-TideSDK-with-Python)
      * [Using TideSDK with Ruby](https://github.com/TideSDK/TideSDK/wiki/Using-TideSDK-with-Ruby)
   * [Enabling Web Inspector for MacOSX Apps](https://github.com/TideSDK/TideSDK/wiki/Enabling-Web-Inspector)
-  * [TideSDK Tutorials](https://github.com/TideSDK/TideSDK/wiki/TideSDK Tutorials)
+
+* Deploy
+  * [Submitting Your TideSDK App to the Apple App Store](https://github.com/TideSDK/TideSDK/wiki/Submitting-Your-TideSDK-App-to-the-Apple-App-Store)
 
 * Getting Help
   * [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)

@@ -26,8 +26,10 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)
   * [How to File an Issue](https://github.com/TideSDK/TideSDK/wiki/How-to-File-an-Issue)
 
-* Helping the Project and Other Users
-  * [Be Helpful]()
+* Helping Others
+  * [Ways you Can Help or Mentor]()
+
+* Helping the Project
   * [Offer Programming, Documentation, or Translation Help]()
   * [Offer a Service or Equipment]()
   * [Offer a Bounty for a Bug]()

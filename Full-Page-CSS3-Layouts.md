@@ -75,4 +75,15 @@ Now, when we launch our app, we've successfully realized our resizable, flexible
 
 ![](http://img.skitch.com/20100610-k7frs5p9s6sa6kxempwcbucny4.png)
 
-CSS 3 FTW! Hopefully this technique will be useful to you when creating your next desktop application's layout. The complete source code for this application, which you should be able to drop in to a fresh Desktop project and run, is provided in this[gist](https://gist.github.com/433307) 
+CSS 3 FTW! Hopefully this technique will be useful to you when creating your next desktop application's layout. The complete source code for this application, which you should be able to drop in to a fresh Desktop project and run, is provided in this[gist](https://gist.github.com/433307)
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 Appcelerator Inc. All rights reserved.
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:
+
+* David Pratt

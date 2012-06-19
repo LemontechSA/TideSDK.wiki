@@ -26,7 +26,7 @@ This outline is tentative and will adapt somewhat based on input from our develo
      + What are the most important differences.
   * Other useful repos we can use
 * What were the most important pending issues for releasing 1.2.0.RC6e?
-* Migrating from scons
+* Migrating from scons (gyp alternative)
 * Building WinCairo/Webkit tips / Internal documentation
 * Apple Store thoughts
 * Webkit Alternatives
@@ -35,6 +35,7 @@ This outline is tentative and will adapt somewhat based on input from our develo
   * Mozilla XULRunner
   * AppJS/Pokki
 * NodeJS
+  * libuv support for embedding?
 * Build and Test Processes
   * Continuous Integration
 

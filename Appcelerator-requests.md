@@ -20,7 +20,11 @@ Details of this request is available in pdf form:
 
 * [tidesdk-budget.pdf](https://github.com/downloads/TideSDK/TideSDK/tidesdk-budget.pdf)
 
-Status: On June 11, 2012 Kevin Whinnery advised the financial support for the request would not be granted and that a formal position on support to the project would be communicated in a formal public statement.
+Status: On June 11, 2012 Kevin Whinnery advised the financial support for the request would not be granted and that a formal position on support to the project would be communicated in a formal public statement. The public statement was made of June 14 in this thread on the Titanium Desktop Transition mailing list.
+
+https://groups.google.com/forum/?fromgroups#!topic/titanium-desktop-transition/IUe7S8lYNs0
+
+Further clarification is currently being sought from Jeff Haynie, Appcelerator's CEO concerning their pledges of commitment. Appcelerator currently provides no legal or financial support to the project which was pledged (together with an orderly transition to a non-profit foundation). We are continuing to seek their cooperation and to collaborate with Appcelerator in an effort with mutual benefit to our community and ecosystem.
 
 ## Technical Requests
 

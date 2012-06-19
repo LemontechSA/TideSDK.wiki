@@ -25,7 +25,7 @@ This outline is tentative and will adapt somewhat based on input from our develo
   * Windows branch.
      + What are the most important differences.
   * Other useful repos we can use
-* What were the most important pending issues for releasing RC6e?
+* What were the most important pending issues for releasing 1.2.0.RC6e?
 * Migrating from scons
 * Building WinCairo tips / internal documentation
 * Apple Store thoughts

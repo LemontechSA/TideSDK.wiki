@@ -30,7 +30,8 @@ This outline is tentative and will adapt somewhat based on input from our develo
 * Building WinCairo tips / internal documentation
 * Apple Store thoughts
 * Webkit Alternatives
-  * Chrome Embedded, V8 experience on mobile
+  * Chrome Embedded
+  * V8 experience on mobile
   * Mozilla XULRunner
   * AppJS/Pokki
 * NodeJS

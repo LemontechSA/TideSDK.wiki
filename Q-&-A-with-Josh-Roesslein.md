@@ -28,9 +28,11 @@ This outline is tentative and will adapt somewhat based on input from our develo
 * What were the most important pending issues for releasing RC6e?
 * Migrating from scons
 * Building WinCairo tips/internal document
-* Apple Store thought
-* Chrome Embedded
+* Apple Store thoughts
+* Webkit Alternatives
+  * Chrome Embedded, V8 experience on mobile
   * Mozilla XULRunner
+  * AppJS/Pokki
 * NodeJS
 * Build and Test Processes
   * Continuous Integration

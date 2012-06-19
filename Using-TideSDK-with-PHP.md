@@ -91,7 +91,7 @@ Welcome to the Titanium Language Module Tester
 </html>
 ```
 
-{code:javascript}
+```
 <script>
 var globalObject = new Object();
 globalObject.foo = "string";
@@ -105,12 +105,12 @@ $obj->foo = "string3";
 }
 changeNumber($globalObject)
 </script>
-{code}
+```
 
 
 PHP objects work the same way when moving to JavaScript. Here's an example:
 
-{code:javascript}
+```
 <script type="text/php">
 class MyObject {
 public $publicVariable;
@@ -134,14 +134,14 @@ alert(globalObject.publicMethod());
 globalObject.publicVariable = "propagain";
 alert(globalObject.publicVariable);
 </script>
-{code}
+```
 
 
 ### PHP arrays in JavaScript
 
 PHP arrays, when passed to JavaScript, are Objects whose properties are just dict accesses. For instance:
 
-{code:javascript}
+```
 <script type="text/php">
 $globalObject = array();
 $globalObject['foo'] = "string";
@@ -150,14 +150,14 @@ $globalObject['foo'] = "string";
 <script>
 alert(globalObject.foo);
 </script>
-{code}
+```
 
 
 ### JavaScript arrays in PHP
 
 JavaScript arrays in PHP are wrapped in an object similar to an [ArrayObject|http://php.net/manual/en/class.arrayobject.php].
 
-{code:javascript}
+```
 <script>
 var globalArray = [1, 2, 3, 4];
 </script>
@@ -167,7 +167,7 @@ $globalArray->append(3);
 $globalArray->append(4);
 $window->alert($globalArray[0]);
 </script>
-{code}
+```
 
 ## Examples
 
@@ -175,7 +175,7 @@ $window->alert($globalArray[0]);
 
 Thanks to [funkatron|http://www.twitter.com/funkatron] for this nice mind blowing example:
 
-{code:html}
+```
 <\!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
 <html>
 <head>

@@ -210,4 +210,5 @@ The following copyright and attribution applies to this document:
 
 CONTRIBUTORS:
 
-* Paco Zarate
+* David Pratt
+* Francisco Zarate

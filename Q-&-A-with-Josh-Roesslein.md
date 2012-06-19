@@ -26,7 +26,7 @@ This outline is tentative and will adapt somewhat based on input from our develo
      + What are the most important differences.
   * Other useful repos we can use
 * What were the most important pending issues for releasing 1.2.0.RC6e?
-* Migrating from scons (gyp alternative)
+* Migrating from scons (gyp -used on chromium, node- alternative)
 * Building WinCairo/Webkit tips / Internal documentation
 * Apple Store thoughts
 * Webkit Alternatives

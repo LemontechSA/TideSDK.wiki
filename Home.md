@@ -31,6 +31,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 * Helping the Project
   * [Offer Programming, Documentation, or Translation Help]()
+  * [Expand the Wiki]()
   * [Offer a Service or Equipment]()
   * [Offer a Bounty for a Bug]()
   * [Tweet and Blog about TideSDK]()

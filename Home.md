@@ -10,6 +10,10 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [User API Documentation](http://tidesdk.readthedocs.org/en/latest)
   * [Full Page CSS3 Layouts](https://github.com/TideSDK/TideSDK/wiki/Full-Page-CSS3-Layouts)
   * [Submitting Your TideSDK App to the Apple App Store](https://github.com/TideSDK/TideSDK/wiki/Submitting-Your-TideSDK-App-to-the-Apple-App-Store)
+  * Language Support
+    * PHP
+    * Python
+    * Ruby
   * [Enabling Web Inspector for MacOSX Apps](https://github.com/TideSDK/TideSDK/wiki/Enabling-Web-Inspector)
   * [TideSDK Tutorials](https://github.com/TideSDK/TideSDK/wiki/TideSDK Tutorials)
 

@@ -9,8 +9,9 @@ Atlassian is supporting open source and our application for use of their tools w
 
 Our JIRA home is located at:
 
-[https://tidesdk.atlassian.net](https://tidesdk.atlassian.net)
+* [https://tidesdk.atlassian.net](https://tidesdk.atlassian.net)
 
+To obtain access to JIRA, please contact the Project Lead or drop by #tidesdk on freenode.
 
 ## How the Two Systems Are Connected
 
@@ -18,4 +19,4 @@ TDB
 
 ## Legacy and Historical Project Information
 
-Thankfully, Appcelerator has granted administrative access to export data from the legacy Titanium Desktop project so that we have been able to import to our own JIRA system. This data is available in a separate project as ''. The information will be use as reference as we begin on a clean slate with TideSDK filing and resolving new issues as we go forward.
+Thankfully, Appcelerator has granted administrative access to export data from the legacy Titanium Desktop project so that we have been able to import to our own JIRA system. This data is available in a separate project as 'TideSDK Legacy'. The information will be use for reference as we begin on a clean slate with TideSDK issue filing and resolution going forward.

@@ -16,7 +16,8 @@ This outline is tentative and will adapt somewhat based on input from our develo
 * Current Issues
   * Drillbit
   * Dependency bundles
-     + Update process
+     + Upgrade process
+  * Check for version updates process
   * Windows branch.
      + What are the most important differences.
   * Other useful repos we can use

@@ -47,7 +47,7 @@ include("my_other_file.php");
 </script>
 ```
 
-External PHP code has full access to the DOM and the Titanium object as usual. There is one important difference between the above approaches, however. When including PHP via the {{include}} or {{require}} commands, you should surround your code with {{<?php ?>}} tags but, conversely, when including via {{<script>}} tags, you should _not_ surround it with {{<?php ?>}} tags.
+External PHP code has full access to the DOM and the Titanium object as usual. There is one important difference between the above approaches, however. When including PHP via the {{include}} or {{require}} commands, you should surround your code with `<?php ?>` tags but, conversely, when including via `<script>` tags, you should _not_ surround it with `<?php ?>` tags.
 
 #### Including External PHP for Titanium Desktop 1.2.0.RC1 SDKs and later
 

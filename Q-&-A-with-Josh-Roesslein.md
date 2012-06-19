@@ -27,7 +27,7 @@ This outline is tentative and will adapt somewhat based on input from our develo
   * Other useful repos we can use
 * What were the most important pending issues for releasing RC6e?
 * Migrating from scons
-* Building WinCairo tips/internal document
+* Building WinCairo tips / internal documentation
 * Apple Store thoughts
 * Webkit Alternatives
   * Chrome Embedded, V8 experience on mobile

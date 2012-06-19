@@ -67,7 +67,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 We will be making routine reports on progress:
 
-[Progress Reports](https://github.com/TideSDK/TideSDK/wiki/Progress-Reports)
+* [Progress Reports](https://github.com/TideSDK/TideSDK/wiki/Progress-Reports)
 
 ## External Resources
 

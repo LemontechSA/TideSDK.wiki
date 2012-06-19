@@ -6,13 +6,21 @@ You will see Josh's comprehensive commit history to the Titanium Desktop project
 
 If you have questions to contribute to the session with Josh, please send post them to the mailing list. These will be gathered and organized into the outline for the session once we have a solid date with Josh.
 
-## Tentative Q & A Outline
+## Tentative Q & A Topics
 
 This outline is tentative and will adapt somewhat based on input from our developers leading up to the session:
 
+### Topics
 
-
-
+* Legacy and future of TideSDK
+* Current Issues
+  * Drillbit
+  * Dependency bundles
+* Chrome Embedded
+  * Mozilla XULRunner
+* NodeJS
+* Build and Test Processes
+  * Continuous Integration
 
 ## Copyright and Attribution
 

@@ -1,21 +1,21 @@
 ## Overview
 
-This guide demonstrates how to use the PHP module of the Titanium Desktop SDK, which allows developers to run PHP code from within their applications. The syntax for Titanium Desktop 1.1 and earlier as well as the newer Desktop 1.2.0.RC1 is described.
+This guide demonstrates how to use the PHP module of the TideSDK, which allows developers to run PHP code from within their applications. The syntax for Titanium Desktop 1.1 and earlier as well as the newer Desktop 1.2.0.RC1 is described.
 
-For details of how to call modules for Python and Ruby, see the [TLMT example|https://github.com/appcelerator/Documentation-Examples/tree/master/TLMT] in our github Documentation-Examples repository.
+For details of how to call modules for Python and Ruby, see the [TLMT example](https://github.com/TideSDK/Documentation-Examples/tree/master/TLMT) in our github Documentation-Examples repository.
 
 
 ## Including PHP
 
-There are a few ways to include PHP scripts on your Titanium pages.
+There are a few ways to include PHP scripts in your App files.
 
 The PHP module for each platform is bundled with PHP 5.3.1, and so your users are not required to install any extra dependencies to use your PHP code, but be aware that PHP 4 is not supported.
 
 ## Embedded PHP
 
-To embed a php script in a Titanium page, use a script tag with {{text/php}} type.
+To embed a php script in a within an html file, use a script tag with {{text/php}} type.
 
-{code:javascript}
+```
 <script type=text/php>
 function my_php_function($item){
 $result = array();
@@ -29,7 +29,7 @@ return $result;
 <script>
 alert(my_php_function([1, 2, 3, 4]));
 </script>
-{code}
+```
 
 ### External PHP
 

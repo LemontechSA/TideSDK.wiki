@@ -13,7 +13,7 @@ The PHP module for each platform is bundled with PHP 5.3.1, and so your users ar
 
 ## Embedded PHP
 
-To embed a php script in a within an html file, use a script tag with {{text/php}} type.
+To embed a php script in a within an html file, use a script tag with `text/php` type.
 
 ```
 <script type=text/php>

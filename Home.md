@@ -88,6 +88,7 @@ We will be making routine reports on progress:
 * Website: tidesdk.com
 * IRC on freenode: #tidesdk
 * Mailing list: https://groups.google.com/forum/#!forum/tidesdk
+* Blog: http://tidesdk.github.com/blog
 
 ## Copyright and Attribution
 

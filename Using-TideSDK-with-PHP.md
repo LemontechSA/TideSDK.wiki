@@ -37,7 +37,7 @@ alert(my_php_function([1, 2, 3, 4]));
 
 If you have a PHP source file that you want to include there are two ways to accomplish this:
 
-{code:javascript}
+```
 <\!-\- method one \-->
 <script type="text/php" src="my_file.php"/>
 
@@ -45,7 +45,7 @@ If you have a PHP source file that you want to include there are two ways to acc
 <script type="text/php">
 include("my_other_file.php");
 </script>
-{code}
+```
 
 External PHP code has full access to the DOM and the Titanium object as usual. There is one important difference between the above approaches, however. When including PHP via the {{include}} or {{require}} commands, you should surround your code with {{<?php ?>}} tags but, conversely, when including via {{<script>}} tags, you should _not_ surround it with {{<?php ?>}} tags.
 

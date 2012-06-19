@@ -11,7 +11,7 @@ Our JIRA home is located at:
 
 * [https://tidesdk.atlassian.net](https://tidesdk.atlassian.net)
 
-To obtain access to JIRA, please contact the Project Lead or drop by #tidesdk on freenode.
+To obtain access to JIRA, please contact the Project Lead or drop by #tidesdk on freenode for more information.
 
 ## How the Two Systems Are Connected
 

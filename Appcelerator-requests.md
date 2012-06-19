@@ -20,7 +20,7 @@ Details of this request is available in pdf form:
 
 * [tidesdk-budget.pdf](https://github.com/downloads/TideSDK/TideSDK/tidesdk-budget.pdf)
 
-Status: On June 11, 2012 Kevin Whinnery advised the financial support for the request would not be granted and that a formal position on support to the project would be communicated in a formal public statement. The public statement was made of June 14 in this thread on the Titanium Desktop Transition mailing list.
+Status: On June 11, 2012 Kevin Whinnery advised the financial support for the request would not be granted and that a formal position on support to the project would be communicated in a formal public statement. The public statement was made of June 14, 2012 in this thread on the Titanium Desktop Transition mailing list.
 
 https://groups.google.com/forum/?fromgroups#!topic/titanium-desktop-transition/IUe7S8lYNs0
 

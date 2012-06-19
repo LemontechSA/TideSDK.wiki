@@ -16,6 +16,7 @@ This outline is tentative and will adapt somewhat based on input from our develo
 * Current Issues
   * Drillbit
   * Dependency bundles
+    * Update process
 * Chrome Embedded
   * Mozilla XULRunner
 * NodeJS
@@ -31,3 +32,4 @@ Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
 CONTRIBUTORS:
 
 * David Pratt
+* Francisco Zarate

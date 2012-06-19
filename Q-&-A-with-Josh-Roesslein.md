@@ -2,7 +2,7 @@
 
 This page documents an outline for our Q & A session with Josh Roessien that we are in the process of scheduling.
 
-You will see Josh's comprehensive commit history to the Titanium Desktop project. Josh remains one of the last employees at Appcelerator with detailed knowledge of its sources. This Q & A builds on our previous Q & A with Marshall Culpepper on June 12, 2012 to focus on current issues in the code base and the future of TideSDK. Josh's exploratory work with the Chrome Embedded Framework and recommendations for the future of the codebase will be an important take away from our session. This material will be consolidated in our developer orientation to acquaint new developers with the TideSDK project.
+You will see Josh's comprehensive commit history to the Titanium Desktop project. Josh remains one of the last employees at Appcelerator with detailed knowledge of its sources. This Q & A builds on our previous Q & A with Marshall Culpepper on June 12, 2012 to focus on current issues in the code base and the future of TideSDK. Josh's exploratory work with the Chrome Embedded Framework and recommendations for the future of the codebase will be an important take away from our session. This material will be consolidated in our developer orientation to acquaint new developers with our TideSDK.
 
 If you have questions to contribute to the session with Josh, please send post them to the mailing list.
 
@@ -25,8 +25,10 @@ This outline is tentative and will adapt somewhat based on input from our develo
   * Windows branch.
      + What are the most important differences.
   * Other useful repos we can use
+* What were the most important pending issues for releasing RC6e?
 * Migrating from scons
-* Building WinCairo tips
+* Building WinCairo tips/internal document
+* Apple Store thought
 * Chrome Embedded
   * Mozilla XULRunner
 * NodeJS

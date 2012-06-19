@@ -20,3 +20,13 @@ TDB
 ## Legacy and Historical Project Information
 
 Thankfully, Appcelerator has granted administrative access to export data from the legacy Titanium Desktop project so that we have been able to import to our own JIRA system. This data is available in a separate project as 'TideSDK Legacy'. The information will be use for reference as we begin on a clean slate with TideSDK issue filing and resolution going forward.
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:
+
+* David Pratt

@@ -4,6 +4,6 @@
 * [Desktop apps with php and titanium (slideshare)](http://www.slideshare.net/benramsey/desktop-apps-with-php-and-titanium)
 
 
-## Miscelaneous
+## Miscellaneous
 
 * [Titanium CoffeeScript for Desktop Projects (Video)](http://www.youtube.com/watch?v=2ikb-4tdygg)

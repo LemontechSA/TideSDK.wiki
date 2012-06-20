@@ -17,6 +17,7 @@ TideSDK is the community driven initiative to see this great open source softwar
      * [Using TideSDK with Python](https://github.com/TideSDK/TideSDK/wiki/Using-TideSDK-with-Python)
      * [Using TideSDK with Ruby](https://github.com/TideSDK/TideSDK/wiki/Using-TideSDK-with-Ruby)
   * [Enabling Web Inspector for MacOSX Apps](https://github.com/TideSDK/TideSDK/wiki/Enabling-Web-Inspector)
+  * [Coffeescript for Desktop Projects (video)](http://www.youtube.com/watch?v=2ikb-4tdygg)
 
 * Package
 * Deploy

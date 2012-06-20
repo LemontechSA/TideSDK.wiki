@@ -120,6 +120,46 @@ For example, to only run the network.httpclient test suite for Android:
 <pre>./drillbit/drillbit.py --platforms=android --tests=network.httpclient</pre></pre>
 
 ###Notes
+* Running, June 20, 2012 (nazcasistemas)
+* Drillbit is working on MacOS (Snow Leopard). I did the next process:
+After compiling TideSDK I run:
+```
+scons debug=1 drillbit run=1
+```
+After running the application i got the "Missing installer and application has additional modules that are needed." error.
+To get rid from it, I modified the file build/osx/Drillbit.app/Contents/manifest_harness to have the next content:
+```
+#appname:UnitTest Harness
+#version:0.5.0
+#appid:com.titaniumapp.unittest
+#publisher:Appcelerator
+#url:http://titaniumapp.com
+#guid:CF0D2CB7-B4BD-488F-9F8E-669E6B53E0C4
+#desc:Unit Test Harness
+runtime:1.2.0.RC6e
+tiapp:1.2.0.RC6e
+tifilesystem:1.2.0.RC6e
+tiplatform:1.2.0.RC6e
+tiui:1.2.0.RC6e
+python:1.2.0.RC6e
+ruby:1.2.0.RC6e
+php:1.2.0.RC6e
+timedia:1.2.0.RC6e
+timonkey:1.2.0.RC6e
+tinetwork:1.2.0.RC6e
+tiprocess:1.2.0.RC6e
+tidatabase:1.2.0.RC6e
+tiworker:1.2.0.RC6e
+ticodec:1.2.0.RC6e
+```
+After that change I executed Drillbit
+```
+build/osx/Drillbit.app/Contents/MacOS/Drillbit
+```
+I selected the modules to test and ready, check this screenshot:
+![Drillbit working](http://nazcasistemas.com/TideSDK/Drillbit.png)
+
+### History  
 * Unit test error. June 10, 2012 (nazcasistemas)
 * Tried to build on windows and linux, the program loads but when trying to get a test running it shows a message that says "Missing installer and application has additional modules that are needed."
 I tried to execute  single task and this was the output: 

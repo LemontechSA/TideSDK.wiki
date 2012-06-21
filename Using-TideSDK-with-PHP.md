@@ -222,10 +222,10 @@ Thanks to [funkatron](http://www.twitter.com/funkatron) for this nice mind blowi
 
 ```
 if(!class_exists('MyClass')) {
-include "class1.php";
-include "file2.php";
-include "file3.php";
-include "file4.php";
+  include "class1.php";
+  include "file2.php";
+  include "file3.php";
+  include "file4.php";
 }
 ```
 

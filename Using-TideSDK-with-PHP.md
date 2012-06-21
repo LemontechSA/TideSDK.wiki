@@ -212,23 +212,34 @@ Thanks to [funkatron](http://www.twitter.com/funkatron) for this nice mind blowi
 *  using echo to send output to the DOM doesn't seem to work
 * Top-level classes can be accessed in `<script>` tags, but they must be prefixed by a top-level namespace specifier
 
-```
-<script>
-  $x = new SimpleXMLElement($someText);
-</script>
-```
+  ```
+  <script>
+    $x = new SimpleXMLElement($someText);
+  </script>
+  ```
 
 * {{require_once}} does not seem to work properly. Tinu Coman suggested this workaround:
 
-```
-if(!class_exists('MyClass')) {
-  include "class1.php";
-  include "file2.php";
-  include "file3.php";
-  include "file4.php";
-}
-```
+  ```
+  if(!class_exists('MyClass')) {
+    include "class1.php";
+    include "file2.php";
+    include "file3.php";
+    include "file4.php";
+  }
+  ```
 
 ### Known Issues for Titanium Desktop SDK 1.2.0.RC1, TideSDK 1.2.1RC1 and Later
 
 * using echo to send output to the DOM doesn't seem to work
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 Appcelerator Inc. All rights reserved.
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:
+
+* David Pratt

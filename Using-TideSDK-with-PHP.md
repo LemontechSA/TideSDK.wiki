@@ -49,13 +49,13 @@ include("my_other_file.php");
 
 External PHP code has full access to the DOM and the Titanium object as usual. There is one important difference between the above approaches, however. When including PHP via the {{include}} or {{require}} commands, you should surround your code with `<?php ?>` tags but, conversely, when including via `<script>` tags, you should _not_ surround it with `<?php ?>` tags.
 
-#### Including External PHP for Titanium Desktop 1.2.0.RC1 SDKs and later
+#### Including External PHP for Titanium Desktop >= 1.2.0.RC1 SDKs and TideSDK
 
 Note:
-At the time of writing, Ti Desktop SDK 1.2.0 is at a pre-release phase of development and, for this reason, is not officially supported.
+At the time of writing, TideSDK 1.2.1 is at a pre-release phase of development and, for this reason, is not officially supported.
 
 
-With Titanium Desktop SDK 1.2.0.RC1 onwards, the syntax for calling PHP from javascript has changed. We now have a Titanium.include() function that aligns the Desktop API with the mobile SDKs.
+With Titanium Desktop 1.2.0.RC1 and TideSDK onwards, the syntax for calling PHP from javascript has changed. We now have a Titanium.include() function that aligns the Desktop API with the mobile SDKs.
 
 The following is an example of the new syntax:
 
@@ -66,44 +66,43 @@ In your index.html
 <head>
 <title>Titanium Language Module Tester</title>
 <script>
-//Test php include
-Titanium.include("php.php");
+  //Test php include
+  Titanium.include("php.php");
 </script>
 
 <script>
-//We should be able to call a method from any of these three language files now
-alert("PHP TEST: " + my_php_function([1, 2, 3, 4]));
+  //We should be able to call a method from any of these three language files now
+  alert("PHP TEST: " + my_php_function([1, 2, 3, 4]));
 </script>
 <script>
-function use_my_php_data(val)
-{
-window.alert(val)
-}
+  function use_my_php_data(val) {
+    window.alert(val)
+  }
 </script>
 </head>
 <body style="background-color:#1c1c1c;margin:0">
-<div style="border-top:1px solid #404040">
-<div style="color:#fff;padding:10px">
-Welcome to the Titanium Language Module Tester
-</div>
-</div>
+ <div style="border-top:1px solid #404040">
+   <div style="color:#fff;padding:10px">
+     Welcome to the Titanium Language Module Tester
+   </div>
+ </div>
 </body>
 </html>
 ```
 
 ```
 <script>
-var globalObject = new Object();
-globalObject.foo = "string";
+  var globalObject = new Object();
+  globalObject.foo = "string";
 </script>
 <script type="text/php">
-$globalObject->foo = "string2"; # globalObject will change
+  $globalObject->foo = "string2"; # globalObject will change
 
-function changeNumber($obj){
-# obj is passed by reference so globalObject will change
-$obj->foo = "string3";
-}
-changeNumber($globalObject)
+  function changeNumber($obj) {
+  # obj is passed by reference so globalObject will change
+    $obj->foo = "string3";
+  }
+  changeNumber($globalObject)
 </script>
 ```
 
@@ -112,27 +111,26 @@ PHP objects work the same way when moving to JavaScript. Here's an example:
 
 ```
 <script type="text/php">
-class MyObject {
-public $publicVariable;
+  class MyObject {
+    public $publicVariable;
 
-function \__construct(){
-$this->publicVariable = "bar";
-}
+    function \__construct(){
+      $this->publicVariable = "bar";
+    }
 
-public function publicMethod(){
-return "foo";
-}
-}
-
-$globalObject = new MyObject()
+    public function publicMethod() {
+      return "foo";
+    }
+  }
+  $globalObject = new MyObject()
 </script>
 
 <script>
-alert(globalObject.publicVariable);
-alert(globalObject.publicMethod());
+  alert(globalObject.publicVariable);
+  alert(globalObject.publicMethod());
 
-globalObject.publicVariable = "propagain";
-alert(globalObject.publicVariable);
+  globalObject.publicVariable = "propagain";
+  alert(globalObject.publicVariable);
 </script>
 ```
 
@@ -143,12 +141,12 @@ PHP arrays, when passed to JavaScript, are Objects whose properties are just dic
 
 ```
 <script type="text/php">
-$globalObject = array();
-$globalObject['foo'] = "string";
+  $globalObject = array();
+  $globalObject['foo'] = "string";
 </script>
 
 <script>
-alert(globalObject.foo);
+  alert(globalObject.foo);
 </script>
 ```
 
@@ -159,13 +157,13 @@ JavaScript arrays in PHP are wrapped in an object similar to an [ArrayObject|htt
 
 ```
 <script>
-var globalArray = [1, 2, 3, 4];
+  var globalArray = [1, 2, 3, 4];
 </script>
 
 <script type="text/php">
-$globalArray->append(3);
-$globalArray->append(4);
-$window->alert($globalArray[0]);
+  $globalArray->append(3);
+  $globalArray->append(4);
+  $window->alert($globalArray[0]);
 </script>
 ```
 
@@ -176,39 +174,37 @@ $window->alert($globalArray[0]);
 Thanks to [funkatron|http://www.twitter.com/funkatron] for this nice mind blowing example:
 
 ```
-<\!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">
 <html>
 <head>
-<script type="text/javascript" src="jquery-1.3.2.js"></script>
+  <script type="text/javascript" src="jquery-1.3.2.js"></script>
 </head>
 <body>
-<div style="border-top:1px solid #404040">
-<div style="padding:10px">
-Welcome to Titanium
-</div>
-</div>
+  <div style="border-top:1px solid #404040">
+    <div style="padding:10px">
+      Welcome to Titanium
+    </div>
+  </div>
 
-<form>
-<input type="button" name="invokePHP"
-value="Fade-in with PHP" id="invokePHP"/>
-</form>
+  <form>
+    <input type="button" name="invokePHP"
+    value="Fade-in with PHP" id="invokePHP"/>
+  </form>
 
-<div id="phpjQ" style="display:none; background-color:black; padding:10px">
-This is PHP controlling jQuery
-</div>
+  <div id="phpjQ" style="display:none; background-color:black; padding:10px">
+    This is PHP controlling jQuery
+  </div>
 
-<script type="text/php">
-$jQuery()->ready( function () use (&$jQuery) {
-
-$jQuery('#invokePHP')->live('click', function () use (&$jQuery) {
-$jQuery('#phpjQ')->css('color', 'red')->fadeIn(2000);
-});
-
-});
-</script>
+  <script type="text/php">
+    $jQuery()->ready( function () use (&$jQuery) {
+      $jQuery('#invokePHP')->live('click', function () use (&$jQuery) {
+        $jQuery('#phpjQ')->css('color', 'red')->fadeIn(2000);
+      });
+    });
+  </script>
 </body>
 </html>
-{code}
+```
 
 ## Known Issues
 
@@ -216,21 +212,24 @@ $jQuery('#phpjQ')->css('color', 'red')->fadeIn(2000);
 
 # using echo to send output to the DOM doesn't seem to work
 # Top-level classes can be accessed in `<script>` tags, but they must be prefixed by a top-level namespace specifier
-{code:javascript}
-<script type="text/php">
-$x = new \SimpleXMLElement($someText);
+
+```
+<script>
+  $x = new SimpleXMLElement($someText);
 </script>
-{code}
+```
+
 # {{require_once}} does not seem to work properly. Tinu Coman suggested this workaround:
-{code:php}
-if(\!class_exists('MyClass')){
+
+```
+if(!class_exists('MyClass')) {
 include "class1.php";
 include "file2.php";
 include "file3.php";
 include "file4.php";
 }
-{code}
+```
 
-### Known Issues for Titanium Desktop SDK 1.2.0.RC1 and later
+### Known Issues for Titanium Desktop SDK 1.2.0.RC1, TideSDK 1.2.1RC1 and Later
 
 # using echo to send output to the DOM doesn't seem to work

@@ -1,9 +1,8 @@
 ## Overview
 
-This guide demonstrates how to use the PHP module of the TideSDK, which allows developers to run PHP code from within their applications. The syntax for Titanium Desktop 1.1 and earlier as well as the newer Desktop 1.2.0.RC1 is described.
+This guide demonstrates how to use the PHP module of TideSDK, which allows you to run PHP code from within your application. The syntax for Titanium Desktop 1.1 and earlier as well as the newer Desktop 1.2.0.RC1 and TideSDK is described.
 
 For details of how to call modules for Python and Ruby, see the [TLMT example](https://github.com/TideSDK/Documentation-Examples/tree/master/TLMT) in our github Documentation-Examples repository.
-
 
 ## Including PHP
 

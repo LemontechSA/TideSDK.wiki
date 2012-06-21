@@ -114,7 +114,7 @@ PHP objects work the same way when moving to JavaScript. Here's an example:
   class MyObject {
     public $publicVariable;
 
-    function \__construct(){
+    function __construct(){
       $this->publicVariable = "bar";
     }
 
@@ -203,14 +203,15 @@ Thanks to [funkatron](http://www.twitter.com/funkatron) for this nice mind blowi
   </script>
 </body>
 </html>
+
 ```
 
 ## Known Issues
 
 ### Known Issues for Titanium Desktop SDK 1.1.0 and earlier
 
-# using echo to send output to the DOM doesn't seem to work
-# Top-level classes can be accessed in `<script>` tags, but they must be prefixed by a top-level namespace specifier
+*  using echo to send output to the DOM doesn't seem to work
+* Top-level classes can be accessed in `<script>` tags, but they must be prefixed by a top-level namespace specifier
 
 ```
 <script>
@@ -218,7 +219,7 @@ Thanks to [funkatron](http://www.twitter.com/funkatron) for this nice mind blowi
 </script>
 ```
 
-# {{require_once}} does not seem to work properly. Tinu Coman suggested this workaround:
+* {{require_once}} does not seem to work properly. Tinu Coman suggested this workaround:
 
 ```
 if(!class_exists('MyClass')) {
@@ -231,4 +232,4 @@ include "file4.php";
 
 ### Known Issues for Titanium Desktop SDK 1.2.0.RC1, TideSDK 1.2.1RC1 and Later
 
-# using echo to send output to the DOM doesn't seem to work
+* using echo to send output to the DOM doesn't seem to work

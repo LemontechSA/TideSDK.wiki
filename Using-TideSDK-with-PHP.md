@@ -150,10 +150,9 @@ PHP arrays, when passed to JavaScript, are Objects whose properties are just dic
 </script>
 ```
 
-
 ### JavaScript arrays in PHP
 
-JavaScript arrays in PHP are wrapped in an object similar to an [ArrayObject|http://php.net/manual/en/class.arrayobject.php].
+JavaScript arrays in PHP are wrapped in an object similar to an [ArrayObject](http://php.net/manual/en/class.arrayobject.php)
 
 ```
 <script>
@@ -171,7 +170,7 @@ JavaScript arrays in PHP are wrapped in an object similar to an [ArrayObject|htt
 
 ### JQuery + Titanium + PHP fun
 
-Thanks to [funkatron|http://www.twitter.com/funkatron] for this nice mind blowing example:
+Thanks to [funkatron](http://www.twitter.com/funkatron) for this nice mind blowing example:
 
 ```
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN">

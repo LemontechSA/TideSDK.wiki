@@ -118,7 +118,7 @@ rake deploy
 ```
 Were done.
 
-## Viewing the Blog Locally
+## Previewing the Blog Locally
 
 Octopress allows you to preview locally:
 

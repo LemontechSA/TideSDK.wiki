@@ -120,6 +120,20 @@ Were done.
 
 ## Viewing the Blog Locally
 
+Octopress allows you to preview locally:
+
+```
+$ rake preview
+```
+
+You will see the following output:
+
+```
+Starting to watch source with Jekyll and Compass. Starting Rack on port 4000
+Nothing to compile. If you're trying to start a new project, you have left off the directory argument.
+```
+
+Navigate to localhost:4000 in your browser to preview the blog.
 
 ## Upgrading Octopress
 

@@ -7,6 +7,7 @@ The following is a list of frameworks and toolkits in the same cross-platform sp
 * [Appjs](https://github.com/milani/appjs)
 * [chrome-nodium](https://github.com/Benvie/chrome-nodium)
 * [wx-node](https://github.com/Benvie/wxNode)
+* [b2g](https://wiki.mozilla.org/B2G)
 
 
 ## Copyright and Attribution

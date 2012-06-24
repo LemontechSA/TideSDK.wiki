@@ -9,7 +9,7 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Getting Started Guide](https://github.com/TideSDK/TideSDK/wiki/Getting-Started-Guide)
   * [User API Documentation](http://tidesdk.readthedocs.org/en/latest)
   * [TideSDK Tutorials](https://github.com/TideSDK/TideSDK/wiki/TideSDK Tutorials)
-
+  * [TideSDK Samples](https://github.com/TideSDK/TideSDK/wiki/TideSDK Samples)
 * Develop
   * [Full Page CSS3 Layouts](https://github.com/TideSDK/TideSDK/wiki/Full-Page-CSS3-Layouts)
   * Language Support

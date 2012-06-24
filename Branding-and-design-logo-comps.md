@@ -6,6 +6,6 @@ sharry contributed the following:
 
 ![](https://github.com/molinto/tidesdk.github.com/raw/master/assets/img/logo1.png)
 
-Feedback received indicated that: 
+Feedback received on wass3r comps: 
 
 1A, 5A, 5B are best options. Color pallet being explored further together with possible type faces.

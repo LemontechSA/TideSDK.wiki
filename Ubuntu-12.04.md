@@ -6,10 +6,6 @@ By default python2.6-dev is not included in the base repo.
 
 `sudo apt-get install python2.6 python2.6-dev`
 
-Final error
+Final error (problem with gtk+ 2.0-dev)
 
 https://gist.github.com/2985438
-
-Changed to Python 2.6
-
-https://gist.github.com/2985482

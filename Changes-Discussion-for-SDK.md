@@ -1,3 +1,4 @@
+This is a place to document and discuss any changes we find for the SDK to improve usability and fix OS specific errors and behavior.
 
 # General
 * Function init_normal_dirs in env.py - Needs to be changed to a relative path of ..\..\.. or something in order to self-contain everything for the SDK.

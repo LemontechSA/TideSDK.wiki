@@ -1,3 +1,4 @@
+
 # General
 * Function init_normal_dirs in env.py - Needs to be changed to a relative path of ..\..\.. or something in order to self-contain everything for the SDK.
 * Change the build script to package runtime/libraries with the app in a smart way.

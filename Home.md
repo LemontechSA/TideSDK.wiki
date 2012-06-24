@@ -74,6 +74,10 @@ TideSDK is the community driven initiative to see this great open source softwar
 * References
   * [Apple Application Sandboxing](https://github.com/TideSDK/TideSDK/wiki/Apple-Application-Sandboxing)
 
+## Branding / Design
+
+* [Initial Comps](https://github.com/TideSDK/TideSDK/wiki/Branding-Design)
+
 ## Progress Reports
 
 We will be making routine reports on progress:

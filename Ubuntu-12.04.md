@@ -9,3 +9,7 @@ By default python2.6-dev is not included in the base repo.
 Final error
 
 https://gist.github.com/2985438
+
+Changed to Python 2.6
+
+https://gist.github.com/2985482

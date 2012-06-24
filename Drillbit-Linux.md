@@ -267,3 +267,202 @@ Staging Drillbit
 scons: done building targets.
 ```
 
+When I run drilbit for the first time this comes:
+```
+paco@ubuntu:~/tidesdk/titanium_desktop/build/linux/Drillbit$ ./Drillbit 
+>>> KR_HOME=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit
+>>> KR_RUNTIME=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/runtime/1.2.0.RC6e
+>>> KR_MODULES=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiapp/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tifilesystem/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiplatform/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiui/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/python/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/ruby/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/php/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/timedia/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/timonkey/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tinetwork/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiprocess/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tidatabase/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiworker/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/ticodec/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/drillbit/0.1.0:
+[22:57:14:849] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiapp/1.2.0.RC6e/libtiappmodule.so
+[22:57:14:876] [Titanium.App.ApplicationConfig] [Debug] Loading config file: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/tiapp.xml
+[22:57:14:920] [Titanium.App] [Debug] Loaded config file successfully
+[22:57:14:922] [Titanium.Host] [Information] Loaded module = tiapp
+[22:57:14:922] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tifilesystem/1.2.0.RC6e/libtifilesystemmodule.so
+[22:57:14:943] [Titanium.Host] [Information] Loaded module = tifilesystem
+[22:57:14:944] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiplatform/1.2.0.RC6e/libtiplatformmodule.so
+[22:57:14:948] [Titanium.Host] [Information] Loaded module = tiplatform
+[22:57:14:949] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiui/1.2.0.RC6e/libtiuimodule.so
+[22:57:14:999] [Titanium.Host] [Information] Loaded module = tiui
+[22:57:14:999] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/python/1.2.0.RC6e/libpythonmodule.so
+[22:57:15:879] [Titanium.Host] [Information] Loaded module = python
+[22:57:15:879] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/ruby/1.2.0.RC6e/librubymodule.so
+[22:57:15:968] [Titanium.Host] [Information] Loaded module = ruby
+[22:57:15:969] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/php/1.2.0.RC6e/libphpmodule.so
+[22:57:16:228] [Titanium.Host] [Error] Could not load module (/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/php/1.2.0.RC6e/libphpmodule.so): "Error loading module (/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/php/1.2.0.RC6e/libphpmodule.so): libicui18n.so.38: cannot open shared object file: No such file or directory
+"
+[22:57:16:229] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/timedia/1.2.0.RC6e/libtimediamodule.so
+[22:57:16:684] [Titanium.Host] [Information] Loaded module = timedia
+[22:57:16:685] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/timonkey/1.2.0.RC6e/libtimonkeymodule.so
+[22:57:16:715] [Titanium.Host] [Information] Loaded module = timonkey
+[22:57:16:716] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tinetwork/1.2.0.RC6e/libtinetworkmodule.so
+[22:57:17:159] [Titanium.Host] [Information] Loaded module = tinetwork
+[22:57:17:160] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiprocess/1.2.0.RC6e/libtiprocessmodule.so
+[22:57:17:202] [Titanium.Host] [Information] Loaded module = tiprocess
+[22:57:17:202] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tidatabase/1.2.0.RC6e/libtidatabasemodule.so
+[22:57:17:228] [Titanium.Host] [Information] Loaded module = tidatabase
+[22:57:17:228] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiworker/1.2.0.RC6e/libtiworkermodule.so
+[22:57:17:231] [Titanium.Host] [Information] Loaded module = tiworker
+[22:57:17:231] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/ticodec/1.2.0.RC6e/libticodecmodule.so
+[22:57:17:251] [Titanium.Host] [Information] Loaded module = ticodec
+[22:57:17:251] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tifilesystem/1.2.0.RC6e/tifilesystemmodule.js
+[22:57:17:251] [Titanium.JavaScript] [Information] Loading JS path=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tifilesystem/1.2.0.RC6e/tifilesystemmodule.js
+[22:57:17:478] [Titanium.Host] [Information] Loaded module = tifilesystem
+[22:57:17:479] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tinetwork/1.2.0.RC6e/tinetworkmodule.js
+[22:57:17:479] [Titanium.JavaScript] [Information] Loading JS path=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tinetwork/1.2.0.RC6e/tinetworkmodule.js
+[22:57:17:552] [Titanium.API] [Debug] Analytics disabled via tiapp.xml, skipping
+[22:57:17:554] [Titanium.Host] [Information] Loaded module = tinetwork
+[22:57:17:554] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiprocess/1.2.0.RC6e/tiprocessmodule.js
+[22:57:17:554] [Titanium.JavaScript] [Information] Loading JS path=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiprocess/1.2.0.RC6e/tiprocessmodule.js
+[22:57:17:594] [Titanium.Host] [Information] Loaded module = tiprocess
+[22:57:17:595] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/drillbit/0.1.0/drillbitmodule.js
+[22:57:17:595] [Titanium.JavaScript] [Information] Loading JS path=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/drillbit/0.1.0/drillbitmodule.js
+[22:57:17:651] [Titanium.Host] [Information] Loaded module = drillbit
+[22:57:19:074] [Titanium.JavaScript.KJSUtil] [Debug] Evaluating JavaScript file at: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiui/1.2.0.RC6e/ui.js
+[22:57:21:109] [Titanium.Proxy] [Debug] Looking up proxy information for: https://api.appcelerator.net/p/v1/app-track
+[22:57:21:312] [Titanium.Proxy] [Debug] Using direct connection.
+[22:57:23:045] [Titanium.Host] [Notice] Received exit signal (0)
+[22:57:23:047] [Titanium.API] [Debug] Analytics disabled via tiapp.xml, skipping
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: tiapp
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: tifilesystem
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: tiplatform
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: tiui
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: python
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: ruby
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: timedia
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: timonkey
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: tinetwork
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: tiprocess
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: tidatabase
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: tiworker
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: ticodec
+[22:57:23:142] [Titanium.Host] [Notice] Unregistering: tifilesystem
+[22:57:23:143] [Titanium.Host] [Notice] Unregistering: tinetwork
+[22:57:23:143] [Titanium.Host] [Notice] Unregistering: tiprocess
+[22:57:23:143] [Titanium.Host] [Notice] Unregistering: drillbit
+[22:57:23:143] [Titanium.Host] [Notice] Exiting with exit code: 0
+```
+I modify the manifest_harness
+```
+runtime:1.2.0.RC6e
+tiapp:1.2.0.RC6e
+tifilesystem:1.2.0.RC6e
+tiplatform:1.2.0.RC6e
+tiui:1.2.0.RC6e
+python:1.2.0.RC6e
+ruby:1.2.0.RC6e
+php:1.2.0.RC6e
+timedia:1.2.0.RC6e
+timonkey:1.2.0.RC6e
+tinetwork:1.2.0.RC6e
+tiprocess:1.2.0.RC6e
+tidatabase:1.2.0.RC6e
+tiworker:1.2.0.RC6e
+ticodec:1.2.0.RC6e
+```
+When running Drillbit
+```
+>>> KR_HOME=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit
+>>> KR_RUNTIME=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/runtime/1.2.0.RC6e
+>>> KR_MODULES=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiapp/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tifilesystem/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiplatform/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiui/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/python/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/ruby/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/php/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/timedia/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/timonkey/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tinetwork/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiprocess/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tidatabase/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiworker/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/ticodec/1.2.0.RC6e:/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/drillbit/0.1.0:
+[23:14:45:985] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiapp/1.2.0.RC6e/libtiappmodule.so
+[23:14:46:007] [Titanium.App.ApplicationConfig] [Debug] Loading config file: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/tiapp.xml
+[23:14:46:027] [Titanium.App] [Debug] Loaded config file successfully
+[23:14:46:028] [Titanium.Host] [Information] Loaded module = tiapp
+[23:14:46:029] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tifilesystem/1.2.0.RC6e/libtifilesystemmodule.so
+[23:14:46:049] [Titanium.Host] [Information] Loaded module = tifilesystem
+[23:14:46:049] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiplatform/1.2.0.RC6e/libtiplatformmodule.so
+[23:14:46:064] [Titanium.Host] [Information] Loaded module = tiplatform
+[23:14:46:064] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiui/1.2.0.RC6e/libtiuimodule.so
+[23:14:46:141] [Titanium.Host] [Information] Loaded module = tiui
+[23:14:46:142] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/python/1.2.0.RC6e/libpythonmodule.so
+[23:14:46:279] [Titanium.Host] [Information] Loaded module = python
+[23:14:46:279] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/ruby/1.2.0.RC6e/librubymodule.so
+[23:14:46:296] [Titanium.Host] [Information] Loaded module = ruby
+[23:14:46:297] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/php/1.2.0.RC6e/libphpmodule.so
+[23:14:46:298] [Titanium.Host] [Error] Could not load module (/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/php/1.2.0.RC6e/libphpmodule.so): "Error loading module (/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/php/1.2.0.RC6e/libphpmodule.so): libicui18n.so.38: cannot open shared object file: No such file or directory
+"
+[23:14:46:299] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/timedia/1.2.0.RC6e/libtimediamodule.so
+[23:14:46:330] [Titanium.Host] [Information] Loaded module = timedia
+[23:14:46:330] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/timonkey/1.2.0.RC6e/libtimonkeymodule.so
+[23:14:46:331] [Titanium.Host] [Information] Loaded module = timonkey
+[23:14:46:331] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tinetwork/1.2.0.RC6e/libtinetworkmodule.so
+[23:14:46:342] [Titanium.Host] [Information] Loaded module = tinetwork
+[23:14:46:342] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiprocess/1.2.0.RC6e/libtiprocessmodule.so
+[23:14:46:344] [Titanium.Host] [Information] Loaded module = tiprocess
+[23:14:46:344] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tidatabase/1.2.0.RC6e/libtidatabasemodule.so
+[23:14:46:345] [Titanium.Host] [Information] Loaded module = tidatabase
+[23:14:46:345] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiworker/1.2.0.RC6e/libtiworkermodule.so
+[23:14:46:345] [Titanium.Host] [Information] Loaded module = tiworker
+[23:14:46:345] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/ticodec/1.2.0.RC6e/libticodecmodule.so
+[23:14:46:346] [Titanium.Host] [Information] Loaded module = ticodec
+[23:14:46:346] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tifilesystem/1.2.0.RC6e/tifilesystemmodule.js
+[23:14:46:346] [Titanium.JavaScript] [Information] Loading JS path=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tifilesystem/1.2.0.RC6e/tifilesystemmodule.js
+[23:14:46:352] [Titanium.Host] [Information] Loaded module = tifilesystem
+[23:14:46:352] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tinetwork/1.2.0.RC6e/tinetworkmodule.js
+[23:14:46:352] [Titanium.JavaScript] [Information] Loading JS path=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tinetwork/1.2.0.RC6e/tinetworkmodule.js
+[23:14:46:356] [Titanium.API] [Debug] Analytics disabled via tiapp.xml, skipping
+[23:14:46:356] [Titanium.Host] [Information] Loaded module = tinetwork
+[23:14:46:356] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiprocess/1.2.0.RC6e/tiprocessmodule.js
+[23:14:46:356] [Titanium.JavaScript] [Information] Loading JS path=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiprocess/1.2.0.RC6e/tiprocessmodule.js
+[23:14:46:357] [Titanium.Host] [Information] Loaded module = tiprocess
+[23:14:46:357] [Titanium.Host] [Debug] Loading module: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/drillbit/0.1.0/drillbitmodule.js
+[23:14:46:357] [Titanium.JavaScript] [Information] Loading JS path=/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/drillbit/0.1.0/drillbitmodule.js
+[23:14:46:363] [Titanium.Host] [Information] Loaded module = drillbit
+[23:14:46:425] [Titanium.JavaScript.KJSUtil] [Debug] Evaluating JavaScript file at: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/modules/tiui/1.2.0.RC6e/ui.js
+[23:14:47:257] [Titanium.Proxy] [Debug] Looking up proxy information for: https://api.appcelerator.net/p/v1/app-track
+[23:14:47:299] [Titanium.Proxy] [Debug] Using direct connection.
+[23:15:16:664] [Titanium.Database.DB] [Debug] DB Path = /home/paco/.titanium/Drillbit/Databases.db
+[23:15:16:725] [Titanium.Database.DB] [Debug] Creating table Origins
+[23:15:16:726] [Titanium.Database.DB] [Debug] Creating table Databases
+[23:15:16:731] [Titanium.Database.DB] [Debug] Execute called with create table if not exists last_check(time long)
+[23:15:16:732] [Titanium.Database.DB] [Debug] sql returned: 0 rows for result
+[23:15:16:734] [Titanium.Database.DB] [Debug] Execute called with select strftime('%s','now')-time from last_check
+[23:15:16:735] [Titanium.Database.DB] [Debug] sql returned: 1 rows for result
+[23:15:16:827] [Titanium.Network.HTTPClient] [Debug] Changing readyState from 0 to 1 for url:https://api.appcelerator.net/p/v1/release-list
+[23:15:16:829] [Titanium.Database.DB] [Debug] Execute called with DELETE FROM last_check
+[23:15:16:831] [Titanium.Proxy] [Debug] Looking up proxy information for: https://api.appcelerator.net/p/v1/release-list
+[23:15:16:835] [Titanium.Proxy] [Debug] Using direct connection.
+[23:15:16:972] [Titanium.Database.DB] [Debug] sql returned: 0 rows for result
+[23:15:16:974] [Titanium.Database.DB] [Debug] Execute called with INSERT INTO last_check VALUES(strftime('%s','now'))
+[23:15:16:981] [Titanium.Database.DB] [Debug] sql returned: 0 rows for result
+[23:15:16:982] [Titanium.Database.DB] [Debug] Closing database: app_updates
+[23:15:18:085] [Titanium.Network.HTTPClient] [Debug] Changing readyState from 1 to 2 for url:https://api.appcelerator.net/p/v1/release-list
+[23:15:18:239] [Titanium.Network.HTTPClient] [Debug] Changing readyState from 2 to 3 for url:https://api.appcelerator.net/p/v1/release-list
+[23:15:18:497] [Titanium.Network.HTTPClient] [Debug] Changing readyState from 3 to 4 for url:https://api.appcelerator.net/p/v1/release-list
+[23:17:44:429] [Titanium.File] [Debug] ToString: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/AJAX.prof
+[23:17:44:429] [Titanium.File] [Debug] ToString: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/AJAX.log
+[23:17:44:429] [Titanium.File] [Debug] ToString: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit
+[23:17:44:429] [Titanium.File] [Debug] ToString: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results
+running:  "/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_harness/test_harness"  "--profile="/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/AJAX.prof""  "--logpath="/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/AJAX.log""  "--bundled-component-override="/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit""  "--no-console-logging"  "--debug"  "--results-dir="/home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results"" 
+** Message: console message: string @466: TypeError: 'undefined' is not an object (evaluating 'this.current_test.failed = true')
+
+[23:20:23:773] [Titanium.Filesystem.FileStream] [Error] Error in open. Exception: File not found: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/AJAX.json
+** Message: console message:  @0: [23:20:23:773] [Titanium.Filesystem.FileStream] [Error] Error in open. Exception: File not found: /home/paco/tidesdk/titanium_desktop/build/linux/Drillbit/Resources/test_results/AJAX.json
+
+[23:20:24:231] [Titanium.Host] [Notice] Received exit signal (0)
+[23:20:24:233] [Titanium.API] [Debug] Analytics disabled via tiapp.xml, skipping
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: tiapp
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: tifilesystem
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: tiplatform
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: tiui
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: python
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: ruby
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: timedia
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: timonkey
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: tinetwork
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: tiprocess
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: tidatabase
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: tiworker
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: ticodec
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: tifilesystem
+[23:20:24:301] [Titanium.Host] [Notice] Unregistering: tinetwork
+[23:20:24:302] [Titanium.Host] [Notice] Unregistering: tiprocess
+[23:20:24:302] [Titanium.Host] [Notice] Unregistering: drillbit
+[23:20:24:302] [Titanium.Host] [Notice] Exiting with exit code: 0
+```
+
+Some Screeshots:
+![Running Drillbit](http://content.screencast.com/users/nazcasistemas/folders/Jing/media/e6f2c262-2bae-4c49-8b75-ac84eb9e2e0b/2012-06-24_1815.png)
+
+When it starts it can show this:
+![Running ajax](http://screencast.com/t/jqvI2Rgcvu)

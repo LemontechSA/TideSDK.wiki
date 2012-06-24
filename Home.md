@@ -76,7 +76,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 ## Branding / Design
 
-* [Initial Comps](https://github.com/TideSDK/TideSDK/wiki/Branding-Design)
+* [Initial Logo Comps](https://github.com/TideSDK/TideSDK/wiki/Branding-Design)
 
 ## Progress Reports
 

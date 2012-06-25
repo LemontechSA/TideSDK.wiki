@@ -120,6 +120,8 @@ For example, to only run the network.httpclient test suite for Android:
 <pre>./drillbit/drillbit.py --platforms=android --tests=network.httpclient</pre></pre>
 
 ###Notes
+* Testing on Linux, June 24, 2012 (nazcasistemas)
+[These are my notes for getting Drillbit running on Linux](https://github.com/TideSDK/TideSDK/wiki/drillbit-linux)
 * Running, June 22, 2012 (nazcasistemas)
 * Drillbit is working on Windows 7 64 bits. I dud the next process:
 After compiling TideSDK I run:

@@ -20,6 +20,8 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [CoffeeScript for Desktop Projects (video)](http://www.youtube.com/watch?v=2ikb-4tdygg)
 
 * Package
+  * [How to Package TideSDK apps](https://github.com/TideSDK/TideSDK/wiki/Packaging-TideSDK-apps)
+
 * Deploy
   * [Submitting Your TideSDK App to the Apple App Store](https://github.com/TideSDK/TideSDK/wiki/Submitting-Your-TideSDK-App-to-the-Apple-App-Store)
 

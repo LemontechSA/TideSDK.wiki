@@ -237,6 +237,11 @@ $ scons debug=1 dist
 ####Notes
 2012-06-11 (nazcasistemas) - The testapp is not working, still trying to get drillbit (it is built but the tests are not working). sdkinstaller and dist are working fine.
 
+###Ruby
+In order to get ruby working, dubcanada was able to compile them modifying the version used on SCons inside:  
+*kroll\modules\ruby\SConscript*  
+The path in there was 10.0 and should be 11.00
+ 
 ## Copyright and Attribution
 
 The following copyright and attribution applies to this document:

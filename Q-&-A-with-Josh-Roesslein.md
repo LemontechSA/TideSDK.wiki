@@ -18,17 +18,21 @@ This outline is tentative and will adapt somewhat based on input from our develo
 
 * Legacy and future of TideSDK
 * Current Issues
-  * Drillbit
+  * Drillbit (linux)
   * Dependency bundles
      + Upgrade process
-  * Check for version updates process
+  * Updates gathering
   * Windows branch.
      + What are the most important differences.
-  * Other useful repos we can use
+     + RC4 vs RC6e
+  * Branches
+     + RC4, RC5, RC6 main changes
+  * Other useful github repos we can use
 * What were the most important pending issues for releasing 1.2.0.RC6e?
 * Migrating from scons (gyp -used on chromium, node- alternative)
 * Building WinCairo/Webkit tips / Internal documentation
 * Apple Store thoughts
+* How tight is the Mobile development to the Desktop one? should we trying to follow mobile development? Are there common/similar modules? 
 * Webkit Alternatives
   * Chrome Embedded
   * V8 experience on mobile

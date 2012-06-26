@@ -28,3 +28,33 @@ The following changes were made to make decent progress on compiling Tide with V
 #pragma comment(linker, "/EXPORT:NetInstall")
 #pragma comment(linker, "/EXPORT:Clean")
 ```
+
+## Current Error
+* Some portion of the compile is compiling 64bit modules, and then trying to link them to a 32bit target
+```
+link /nologo /DEBUG /PDB:build\win32\sdk\kboot.exe.pdb /NODEFAULTLIB:MSJAVA.lib
+/MANIFEST /MANIFESTFILE:D:\Akrima\Development\Projects\TideSDK\build\win32\boot.
+exe.intermediate.manifest /OPT:REF /OPT:ICF /LTCG /MACHINE:X86 /SUBSYSTEM:CONSOL
+E /OUT:build\win32\sdk\kboot.exe "/LIBPATH:C:\Program Files (x86)\Microsoft SDKs
+\Windows\v7.0A\lib\x64" /LIBPATH:build\win32 kernel32.lib shell32.lib user32.lib
+ advapi32.lib iphlpapi.lib gdi32.lib build\win32\objs\boot\boot.obj build\win32\
+objs\boot\utils\application.obj build\win32\objs\boot\utils\boot_utils.obj build
+\win32\objs\boot\utils\data_utils.obj build\win32\objs\boot\utils\environment_ut
+ils.obj build\win32\objs\boot\utils\file_utils.obj build\win32\objs\boot\utils\p
+latform_utils.obj build\win32\objs\boot\utils\url_utils.obj build\win32\objs\boo
+t\utils\poco\KDigestEngine.obj build\win32\objs\boot\utils\poco\KMD5Engine.obj b
+uild\win32\objs\boot\utils\win32\boot_utils_win32.obj build\win32\objs\boot\util
+s\win32\data_utils_win32.obj build\win32\objs\boot\utils\win32\file_utils_win32.
+obj build\win32\objs\boot\utils\win32\platform_utils_win32.obj build\win32\objs\
+boot\utils\win32\win32_utils.obj build\win32\objs\boot\boot_win32.obj build\win3
+2\objs\boot\popup_dialog_win32.obj build\win32\objs\boot\support\winboot.res
+build\win32\objs\boot\boot.obj : fatal error LNK1112: module machine type 'x64'
+conflicts with target machine type 'X86'
+scons: *** [build\win32\sdk\kboot.exe] Error 1112
+scons: building terminated because of errors.
+```
+
+I got many of these errors along the compile, they could be the reason for the error. I don't know if its SCons creating this problem, or TideSDK's configuration:
+```
+cl : Command line warning D9035 : option 'Wp64' has been deprecated and will be removed in a future release
+```

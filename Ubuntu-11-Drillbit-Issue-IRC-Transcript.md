@@ -103,3 +103,72 @@ Ubuntu 11 Drillbit process timeout issue
 [1:15pm] blackorzar: that's right
 [1:15pm] fairwinds: k, just wanted to verify
 ```
+
+```
+ issues and possibilities and perhaps what more we can do to debug this
+[2:20pm] dubcanada_: Okay well
+[2:25pm] blackorzar: Windows and Linux tests are going really slow... not sure if that's normal or something related with webkit/drillbit, and if you can give us a tip to start making the profiling would be great
+[2:26pm] blackorzar: marshall_law: maybe some debug logs , or like you said adding an async test... not sure how to approach this one
+[2:27pm] fairwinds: marshall_law: what we have observed is windows test run almost 10x slower than macosx tests and on linux when we get to tests there it will hang. dubcanada has spent some time attempting to isolate the issue
+[2:27pm] fairwinds: but we may need some hints on what more we might do to analyse his problem and resolve it
+[2:29pm] dubcanada_: Yah sorry I lost internet
+[2:29pm] dubcanada_: I got the messages
+[2:29pm] fairwinds: What is different about linux compared to the other os's thus far is that it is entering this stuck process monitor
+[2:29pm] dubcanada_: Yah that's pretty much the main problem
+[2:29pm] meeech: fairwinds: was just searching through transcript
+[2:30pm] fairwinds: and hanging there. this is around line 450 of the drillbitmodule.py
+[2:30pm] meeech: you wanted to know about why i used tidesdk?
+[2:30pm] fairwinds: meeech: yup. can I ping you back in a bout 30 min on that
+[2:30pm] meeech: kk. i should be around, just going for coffee.
+[2:31pm] fairwinds: sure
+[2:32pm] marshall_law: IIRC there was some problem with process I/O and python's subprocess API. I don't remember details but it had something to do with python blocking on the process buffer not being full
+[2:32pm] marshall_law: could be that process.exit() is hanging in python waiting for more input
+[2:33pm] dubcanada_: One said to note is we've been using 2.7 Python for everything
+[2:33pm] dubcanada_: One thing*
+[2:33pm] dubcanada_: So would it be save to assume this is most likely a Python issue/python script/javascript combination?
+[2:34pm] dubcanada_: And do you know if there was any ability to do any performance calculations (something like console.log) in Drillbit? That would help a lot.
+[2:37pm] fairwinds: dub because drillbit an app itself we could look at Titanium.API.info possibly
+[2:37pm] fairwinds: dubcanada_:
+[2:37pm] fairwinds: at least inside the app
+[2:37pm] dubcanada_: Does .info allow you to post to console?
+[2:38pm] dubcanada_: I need some way to go through and determine what is slowing things down
+[2:39pm] fairwinds: It does since this output was just captured for TiDeveloper after process started
+[2:39pm] fairwinds: and displayed through the app
+[2:41pm] fairwinds: If we use debug perhasp we'll also get some good feedback through the app
+[2:42pm] dubcanada_: hrm
+[2:42pm] fairwinds: but I think we need to be looking at this a bit from the outside also
+[2:43pm] fairwinds: as to what from python
+[2:43pm] fairwinds: might be affecting this
+[2:44pm] fairwinds: dubcanada_: can we possibly drop back on python to try this
+[2:44pm] dubcanada_: 2.6?
+[2:44pm] fairwinds: yes
+[2:44pm] dubcanada_: I'll give it a try
+[2:44pm] fairwinds: k, super
+[2:45pm] fairwinds: just to see if any change
+[2:45pm] fairwinds: dubcanada: also you mentioned you had some other ideas to try, what were your thoughts
+[2:46pm] fairwinds: we also have python debugger to perhaps step through some break points
+[2:46pm] fairwinds: and try to see what python is up to
+[2:47pm] fairwinds: this might help identify the sort of issue marshall has identified
+[2:47pm] fairwinds: as a possibility
+[2:48pm] fairwinds: so that is something that can be done directly in that file
+[2:48pm] fairwinds: the drillbitmodule.py
+[2:49pm] fairwinds: dubcanada_, blackorzar: your thoughts on other things we might try?
+[2:49pm] dubcanada_: Well I didn't know about the python issues
+[2:49pm] dubcanada_: So that kind of throws out a lot of ideas I had. Which where mostly related to javascript
+[2:50pm] dubcanada_: One of the things I'm wondering right now is still the Webkit version
+[2:50pm] blackorzar: hmmm dubcanada_ have you tried another app (not a drillbit one)?
+[2:50pm] blackorzar: i think josh or marshall had a benchmark
+[2:50pm] blackorzar: on their repos
+[2:50pm] dubcanada_: Where?
+[2:50pm] blackorzar: or martin
+[2:51pm] blackorzar: let me check
+[2:51pm] blackorzar: brb
+[2:52pm] fairwinds: dubcanada_:  I think we can't immediately assume python but it is a place to look. I think what blackorzar might be thinking is we try launching an app with the sdk and see what happens
+[2:52pm] blackorzar: https://github.com/TideSDK/titanium_json_benchmark
+[2:53pm] blackorzar: not sure if it would be helpful
+[2:53pm] fairwinds: it seems process related so it is a good thing to examine
+[2:54pm] fairwinds: blackorzar: you pull these things out of a hat, awesome 
+[2:55pm] blackorzar: jaja doing a lot of research
+[2:55pm] fairwinds: yeah, v good
+[2:55pm] fairwinds: dubcanada: on the js side, what were you thinking to try?
+```

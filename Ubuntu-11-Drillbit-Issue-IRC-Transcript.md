@@ -1,6 +1,7 @@
 Ubuntu 11 Drillbit process timeout issue
 ========================================
 
+```
 [12:46pm] dubcanada_: I suspect I'll probably get it tonight
 [12:46pm] dubcanada_: I have a bunch of ideas to try.
 [12:47pm] fairwinds: dubcanada_: I think I will contact marshal today also. I see him on titanium_app. He is very helpful and knows more
@@ -101,3 +102,4 @@ Ubuntu 11 Drillbit process timeout issue
 [1:14pm] fairwinds: blackorzar: that did not seem to be necessary on your build I recall
 [1:15pm] blackorzar: that's right
 [1:15pm] fairwinds: k, just wanted to verify
+```

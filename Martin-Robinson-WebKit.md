@@ -1,3 +1,4 @@
+```
 [8:50pm] dubcanada: fairwinds do you know where the webkit version is at for ti desktop?
 [8:50pm] fairwinds: dubcanada: we can likely get by checking dependency bundle
 [8:50pm] Daegalus: TideSDK\kroll\thirdparty-win32-i386-r43\webkit
@@ -40,3 +41,4 @@ mrobinson: fairwinds: Yes, it took probably days of work each time.
 [9:28pm] fairwinds: k, will get going with build and see where it goes
 [9:28pm] mrobinson: fairwinds: The hardest part was actually finding a revision that was good for all platforms.
 [9:28pm] mrobinson: fairwinds: Another issue is creating your branch and ensuring that it is stable 
+```

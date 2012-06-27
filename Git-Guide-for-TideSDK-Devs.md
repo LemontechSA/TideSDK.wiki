@@ -109,6 +109,20 @@ Once we are done with a branch, we may delete it. Sometimes the work in a branch
 git push origin --delete my_fix
 ```
 
+## Tagging a Release
+
+Tagging a release is as simple as making a commit:
+
+```
+git tag -a 1.2.0.RC6e -m 'end of line for titanium desktop - last appcelerator release'
+```
+
+To push the tag to the remote repository:
+
+```
+git push origin --tags
+```
+
 ## References
 
 The above are operations you will perform routinely. For more detailed information about git consult:

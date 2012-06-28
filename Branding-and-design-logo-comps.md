@@ -1,3 +1,7 @@
+Final Selected Version (WIP) - more tweaks coming
+
+![Final tideSDK Logo](https://dl.dropbox.com/u/3114522/tidesdk-logo_final.png)
+
 wass3r color exploration:
 
 ![Logo Color Exploration](https://dl.dropbox.com/u/3114522/tidesdk-color.png)

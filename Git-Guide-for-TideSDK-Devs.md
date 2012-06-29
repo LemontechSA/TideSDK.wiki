@@ -109,6 +109,12 @@ Once we are done with a branch, we may delete it. Sometimes the work in a branch
 git push origin --delete my_fix
 ```
 
+### Delete local branch
+
+```
+git branch -d my_fix
+```
+
 ## Tagging a Release
 
 Tagging a release is as simple as making a commit:

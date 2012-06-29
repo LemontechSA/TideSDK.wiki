@@ -10,6 +10,14 @@ git config --global user.name "fairwinds"
 git config --global user.email fairwinds.dp@gmail.com
 ```
 
+## Flow
+
+http://nvie.com/posts/a-successful-git-branching-model/ is the model we plan on following, that means pretty much all work is done in feature/hotfix branches (or forks) and merged into develop then into master.
+
+You must also clean up your commits before pushing and merging, however do not touch other peoples work.
+
+Ex. If you have 3 commits for changing a single readme file, squash them into one before pushing.
+
 ## Basic operations
 
 The basic operations for git are creating, branching to work on a feature or a fix, merging to master if changes accepted, and removing the branch. If a repo is already created, you skip first step and simply clone it.

@@ -10,13 +10,11 @@ git config --global user.name "fairwinds"
 git config --global user.email fairwinds.dp@gmail.com
 ```
 
-## Flow
+## Work Flow
 
-http://nvie.com/posts/a-successful-git-branching-model/ is the model we plan on following, that means pretty much all work is done in feature/hotfix branches (or forks) and merged into develop then into master.
+Our goal in the project is to adhere to a workflow to keep the project well organized. We have adopted the  [Successful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model) for managing our repositories and work flow. This model ensures that virtually all work is done in feature/hotfix branches (or forks), then merged into the develop branch, then into master.
 
-You must also clean up your commits before pushing and merging, however do not touch other peoples work.
-
-Ex. If you have 3 commits for changing a single readme file, squash them into one before pushing.
+As a general rule, you should clean up your commits before pushing and merging, and do not touch other peoples work. For example, if you have 3 commits for changing a single readme file, squash them into one before pushing.
 
 ## Basic operations
 

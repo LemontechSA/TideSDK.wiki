@@ -153,3 +153,4 @@ Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
 CONTRIBUTORS:
 * David Pratt
 * Francisco Zarate
+* Steven Verbeek

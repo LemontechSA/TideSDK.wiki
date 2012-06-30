@@ -6,8 +6,8 @@
 To initialize:
 
 ```
-git config --global user.name "fairwinds"
-git config --global user.email fairwinds.dp@gmail.com
+git config --global user.name "your name goes here"
+git config --global user.email "your email address here"
 ```
 
 ## Work Flow

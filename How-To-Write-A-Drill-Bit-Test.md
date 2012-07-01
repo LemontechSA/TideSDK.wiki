@@ -29,11 +29,11 @@ The callback objective has 2 main functions to control test completion:
 ## Async Example:
 
 ```
-describe("test",{
-  "test_as_async":function(callback) {
+describe("test", {
+  "test_as_async": function(callback) {
     setTimeout(function() {
       callback.passed();
-    },1000);
+    }, 1000);
   }
 });
 ```
@@ -51,9 +51,11 @@ describe("test", {
     value_of(this.abc).should_be('123');
   }
 });
+```
 
-To make test assertions, wrap your values in a 'value_of' method and then
-you'll have a bunch of convenience methods (all starting with 'should_').
+## Assertions
+
+To make test assertions, wrap your values in a 'value_of' method and then you'll have a bunch of convenience methods (all starting with 'should_').
 
 Here's a few examples, the rest can be found in drillbit_func.js:
 
@@ -73,12 +75,13 @@ Here's a few examples, the rest can be found in drillbit_func.js:
 - should_be_one_of			: value must be found in array
 - should_be_zero			: value must be 0 (number)
 
-
 Examples:
 
+```
 value_of(Titanium.App.getVersion()).should_be_number();
 value_of(Titanium.userAgent).should_contain('Titanium/');
 value_of('a').should_be_one_of(['a','b','c']);
+```
 
 ## Special cases for async:
 
@@ -94,7 +97,7 @@ setTimeout(function() {
   } catch(e) {
     callback.failed(e);
   }
-},100);
+}, 100);
 ```
 
 You'll need to surround any value_of tests around a try/catch and call the appropriate passed/failed yourself.  

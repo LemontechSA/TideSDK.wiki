@@ -1,4 +1,4 @@
-## TideSDK User Issues
+## TideSDK Issues Identified by a User
 
 If you are a user of TideSDK, please file your issue using the [issue tracker](https://github.com/TideSDK/TideSDK/issues) on GitHub for the project. A project team member will review, categorize, and prioritize the issue for resolution. If will then be added to our JIRA system.
 

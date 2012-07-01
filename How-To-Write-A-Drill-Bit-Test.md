@@ -1,10 +1,6 @@
 ## Introduction
 
-Drillbit is a Titanium unit test framework. Drillbit resembles a JSSpec test and uses some of their convention.
-
-To define a test, create a folder with the name of the test and a file with the same name as the folder ending with js.
-
-For example, if your test is named 'foo', you would have a folder named 'foo' with a 'foo.js' file inside it.  
+Drillbit is a Titanium unit test framework. Drillbit resembles a JSSpec test and uses some of their convention. To define a test, create a folder with the name of the test and a file with the same name as the folder ending with js. For example, if your test is named 'foo', you would have a folder named 'foo' with a 'foo.js' file inside it.  
 
 Inside your test file, define the following:
 

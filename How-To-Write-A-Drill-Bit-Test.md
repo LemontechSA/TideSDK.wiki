@@ -13,11 +13,11 @@ The first parameter is the description for your test.  The second parameter is y
 
 There are a number of magic properties that can be defined (optional):
 
-before_all : function is called before all tests are run
-after_all  : function is called after all tests are run
-before     : function is called before each and every test method
-after      : function is called after each and every test method
-timeout    : property in milliseconds for the max time the test should take
+* before_all : function is called before all tests are run
+* after_all  : function is called after all tests are run
+* before     : function is called before each and every test method
+* after      : function is called after each and every test method
+* timeout    : property in milliseconds for the max time the test should take
 
 All other properties that are functions will be considered tests.  If the test is asynchronous, the test should end in the name "_as_async" and will receive one argument for the callback object.
 

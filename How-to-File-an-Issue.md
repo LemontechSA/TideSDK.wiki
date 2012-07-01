@@ -6,7 +6,7 @@ When the work for a fix has been completed, our commits are identified with the 
 
 ## TideSDK Issues Identified by a Team Member
 
-If you are a TideSDK team member, please file any issues directly with the JIRA system. If you don't have an account on for JIRA contact the Project Lead.
+If you are a TideSDK team member, please file any issues directly with the JIRA system. If you don't have an account for JIRA contact the Project Lead.
 
 ## Check if Issue Already Submitted
 

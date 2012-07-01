@@ -4,7 +4,7 @@ If you are a user of TideSDK, please file your issue using the [issue tracker](h
 
 When the work on bug fix has been completed, our commits are identified with the issue number. Once committed, the issue is marked as resolved.
 
-If you are a TideSDK team member, please file any issues directly with the JIRA system. If you don't have an account for JIRA contact the Project Lead.
+If you are a TideSDK team member, please file any issues directly with the JIRA system. If you don't have an account for JIRA, please contact the Project Lead.
 
 ## Check if Issue Already Submitted
 

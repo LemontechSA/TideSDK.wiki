@@ -8,4 +8,14 @@ When the work for a fix has been completed, our commits are identified with the 
 
 Before submitting a bug report or feature request, please ensure it hasn't already been submitted. You can indicate support for an existing issue by commenting on it.
 
-When submitting a bug, please include any details necessary to reproduce it including the operating system and version of TideSDK involved. If you can, attempt to isolated the failure in some lines of code, please attach this with your issue description. This allows us to help you 
+When submitting a bug, please include any details necessary to reproduce it including the operating system and version of TideSDK involved. If you can, attempt to isolated the failure in some lines of code, please attach this with your issue description. This more complete your information is, the more likely it will get receive attention.
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:
+
+* David Pratt

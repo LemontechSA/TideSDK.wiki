@@ -1,8 +1,8 @@
 ## Submitting Issues
 
-If you are a user of TideSDK, please file your issue using the [issue tracker](https://github.com/TideSDK/TideSDK/issues) on GitHub for the project. A project team member will review, categorize, and prioritize the issue for resolution while transferring the issue to our JIRA system.
+If you are a user of TideSDK, please file your issue using the [issue tracker](https://github.com/TideSDK/TideSDK/issues) on GitHub for the project. A member of our project team will review, categorize, and prioritize it for resolution while transferring it to our JIRA system.
 
-When the work for a fix has been completed, our commits are identified with the issue number. Once committed, the issue is marked as resolved.
+When the work on bug fix has been completed, our commits are identified with the issue number. Once committed, the issue is marked as resolved.
 
 If you are a TideSDK team member, please file any issues directly with the JIRA system. If you don't have an account for JIRA contact the Project Lead.
 

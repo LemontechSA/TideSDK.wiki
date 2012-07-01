@@ -28,6 +28,7 @@ The callback objective has 2 main functions to control test completion:
 
 ## Async Example:
 
+```
 describe("test",{
   "test_as_async":function(callback) {
     setTimeout(function() {
@@ -35,7 +36,7 @@ describe("test",{
     },1000);
   }
 });
-
+```
 ## Sync Example:
 
 ```

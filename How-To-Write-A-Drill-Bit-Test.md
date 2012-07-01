@@ -106,22 +106,25 @@ You'll need to surround any value_of tests around a try/catch and call the appro
 
 You can test with special files like tiapp.xml and manifest.  To create your own file, use the following naming convention:
 
+```
 <testname>.xml 			- special tiapp.xml will be renamed and used
 <testname>.manifest		- special manifest will be renamed and used
 <testname>.js			- main js test
 <testname>.html			- main index.html to be used
 <testname>.usjs			- user script to be renamed and used
+```
 
 All other files not matching the convention above will be copied into
 the Resources folder before starting the test.
 
-If you don't include an HTML file, the test will be run non-visual (it will
-be hidden).
+If you don't include an HTML file, the test will be run non-visual (it will be hidden).
 
 ## Results from your test
 
 The following files will be written into the Resources/test_results folder:
 
+```
 <testname>.json		- json result for test
 <testname>.log		- application log for test
 <testname>.prof		- application profile results for test
+```

@@ -25,7 +25,13 @@ $ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 ```
 $ exec $SHELL
 ```
-5. Now install the correct ruby on your system:
+5. A plugin is needed to use the install command for rbenv. We're going to install that first:
+```
+mkdir -p ~/.rbenv/plugins
+cd ~/.rbenv/plugins
+git clone git://github.com/sstephenson/ruby-build.git
+```
+6. Now that the plugin is installed we can install the correct ruby on your system:
 ```
 rbenv install 1.9.2-p290
 ```

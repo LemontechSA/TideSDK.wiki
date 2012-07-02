@@ -21,15 +21,13 @@ $ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
 ```
 $ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
 ```
-4. Close your terminal and open a new one, rbenv will now be in the environment
-
-5. Now we get the ruby installed at right version
+4. Restart your shell so the path changes take effect. You can now begin using rbenv.
 ```
-$ ./configure --prefix=$HOME/.rbenv/versions/1.9.2-p290
-$ make
-$ make install
-$ rbenv install 1.9.2-p290
-$ rbenv rehash
+$ exec $SHELL
+```
+5. Now install the correct ruby on your system:
+```
+rbenv install 1.9.2-p290
 ```
 
 ### OSX Lion (10.7.3)

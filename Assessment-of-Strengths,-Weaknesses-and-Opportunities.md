@@ -15,6 +15,8 @@
 
 ## How Can TideSDK's Value Integrate with Other Open Projects
 
+- TideSDK's API could be layer over an existing CEF, nodejs implementation such as appjs.
+
 
 
 

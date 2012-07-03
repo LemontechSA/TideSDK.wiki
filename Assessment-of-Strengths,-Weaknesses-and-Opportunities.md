@@ -35,7 +35,7 @@ Some interesting features:
 ## How can we Help each Other
 
 - Packaging
-- Build Systems
+- Builds and common build software (ie Scons, gyp, premake, cmake)
 - Test Framework ie. Drillbit/Mocha (?)
 - Continuous Integration System
 

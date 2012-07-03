@@ -10,12 +10,23 @@ Remove the following modules from the manifest:
 * tigrowl
 * tinotifications
 
-# Screengrabber
-Line 13: change file:// to file:///  
+# Screengrabber 
+Line 13: change file:// to file:///  (Daegalus)
 
-On Windows (blackorzar):  
+## Screengrabber on Windows 
+(blackorzar)
+I used this page for making it work
+```
+http://www.dionysopoulos.me/blog/80-packaging-titanium-dekstop-apps-on-windows.html
+```
+### Installing requirements
+Compile the 1.2.0.RC6d (v1.2 Windows)
 Install WiX 3.5 from: http://wix.codeplex.com/releases/view/60102
-The manifest used was:
+Setup the environment PATH to include the tidesdk\build\win32\sdk and tidesdk\build\win32\magick folders
+(Imagemagick is required for screengrab)
+
+### Change the manifest
+The manifest I used was:
 ```
 #appname: Sandbox
 #appid: com.titaniumapp.sandbox
@@ -41,6 +52,7 @@ tidatabase: 1.2.0.RC6d
 tiworker: 1.2.0.RC6d
 ticodec: 1.2.0.RC6d
 ```
+### Wix upgrade
 Change win32_app Line 160 to support wix 3.5:
 ```
 	def get_wix_bin_directory(self):
@@ -51,6 +63,7 @@ Change win32_app Line 160 to support wix 3.5:
 			raise Exception('Could not find WiX v3.5 bin directory')
 		return path
 ```
+### Running screengrabber
 The command line used was:
 ```
 C:\Nazca Proyectos\tidesdk\screengrabber>python "c:\Nazca Proyectos\tidesdk\titanium_desktop\build\win32\sdk\tibuild.py" -v -o win32 -t bundle -d dist\screen -r -s "C:\Nazca Proyectos\tidesdk\titanium_desktop\build\win32" -a "c:\Nazca Proyectos\tidesdk\titanium_desktop\build\win32\sdk" -p test.exe .

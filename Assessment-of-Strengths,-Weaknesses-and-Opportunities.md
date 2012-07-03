@@ -9,12 +9,15 @@
 - It's an out of the box solution (RC.4)
 - MacOS 64 bit support
 - Apple Store Support
-- Webkit upgrade on Mac was painless.
+- Webkit upgrade on Mac was painless
+- Webkit on Mac and Webkit-GTK Linux are developed by many companies.
+- Three years in the market
 
 Some interesting features:
 - Drag and Drop support
 - Icons
 - Toolbar, tray icon support
+- Current tooling support with Titanium Studio
 
 ## What are TideSDK's Current Weaknesses
 
@@ -22,23 +25,24 @@ Some interesting features:
 - Modularity
 - Difficult to maintain
 - Separately maintained Webkit (Apple's webkit on Mac, Wincairo on Windows, Webkit-GTK on Linux)
-- Wincairo is not very supported. (but it was on June 2012 by bfulgham)
+  - Wincairo is not very supported. (but it was on June 2012 by bfulgham)
 
 ## How Can TideSDK's Value Integrate with Other Open Projects
 
 - TideSDK's API could be layer over an existing CEF, nodejs implementation such as appjs.
 
 
-
-
 ## How can we Help each Other
 
 - Packaging
 - Build Systems
--
+- Drillbit (?)
 
 ## Where are TideSDK's Opportunities
 
+- Node.js integration
+- Current userbase
+- CEF could be used as a unique webkit on Windows and Linux.
 
 
 ## Road Map

@@ -36,7 +36,8 @@ Some interesting features:
 
 - Packaging
 - Build Systems
-- Drillbit (?)
+- Test Framework ie. Drillbit/Mocha (?)
+- Continuous Integration System
 
 ## Where are TideSDK's Opportunities
 

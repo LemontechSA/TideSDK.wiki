@@ -34,9 +34,9 @@ Some interesting features:
 
 ## How can we Help each Other
 
-- Packaging
-- Builds and common build software (ie Scons, gyp, premake, cmake)
-- Test Framework ie. Drillbit/Mocha (?)
+- Packaging (ie. packaging over network for supported operating systems)
+- Builds and common build software (ie. Scons, gyp, premake, cmake)
+- Test Framework (ie. Drillbit/Mocha (?)
 - Continuous Integration System
 
 ## Where are TideSDK's Opportunities

@@ -51,7 +51,7 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Writing to Expand Our TideSDK Wiki]()
   * [Q & A with Marshall Culpepper June 15, 3PM EDT](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Marshall-Culpepper)
   * [Q & A with Josh Roesslein (joshthecoder) tentative](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Josh-Roesslein)
-
+  * [Q & A with Martin Robinson (mrobinson) tentative](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Martin-Robinson)
 * Contribute
   * [Contributor Agreements](https://github.com/TideSDK/TideSDK/wiki/Contributor-Agreements)
 

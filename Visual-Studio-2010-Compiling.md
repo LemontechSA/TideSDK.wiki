@@ -29,7 +29,24 @@ The following changes were made to make decent progress on compiling Tide with V
 #pragma comment(linker, "/EXPORT:Clean")
 ```
 
-## Current Error
+### Replace Poco with updated Poco
+
+http://www.filefactory.com/file/4g8iayocdd77/n/poco_zip
+
+And replace everything under `kroll\thirdparty-win32-i386-r43\poco`
+
+### Remove all MD2 parts from ti.Codec
+
+Under `/modules/ti.Codec/Codec.cpp` do a find and remove everything for `MD2` (there should be a file include, a case statement, a if statement, and a function I believe, make sure MD2 is not found anywhere).
+
+### Make sure Python version is consistent
+
+If you are using anything but python 2.5 you need to make sure the following two files are updated to python27
+
+* kroll/modules/python/SConscript
+* kroll/site_scons/kroll.py
+
+## Current Error 64 bit
 * Some portion of the compile is compiling 64bit modules, and then trying to link them to a 32bit target
 ```
 link /nologo /DEBUG /PDB:build\win32\sdk\kboot.exe.pdb /NODEFAULTLIB:MSJAVA.lib
@@ -58,3 +75,7 @@ I got many of these errors along the compile, they could be the reason for the e
 ```
 cl : Command line warning D9035 : option 'Wp64' has been deprecated and will be removed in a future release
 ```
+
+## Current 32 bit issue
+
+Currently when Drillbit is started or SDK Installer there is an error with a missing MSVCR80.DLL (which comes as part of VC Redistributes 2005 and .Net Framework 3.5) so if you can get that working it may work. This was on a Windows 8 machine.

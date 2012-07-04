@@ -1,7 +1,7 @@
 ## What is TideSDK's Core Value
 
 - Unique object bridge (Kroll)
-- Python/PHP/Ruby integration
+  - Python/PHP/Ruby integration
 - Common API for Desktop 
 - Code base 
 - Documented API

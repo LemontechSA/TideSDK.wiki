@@ -29,6 +29,9 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)
   * [How to File an Issue](https://github.com/TideSDK/TideSDK/wiki/How-to-File-an-Issue)
 
+* Application Examples
+  * [Applications using TiDe(sktop)SDK](https://github.com/TideSDK/TideSDK/wiki/Applications-Using-TiDe(sktop)SDK)
+
 * Helping Others
   * [Ways you Can Help or Mentor]()
 

@@ -28,6 +28,7 @@ The following changes were made to make decent progress on compiling Tide with V
 #pragma comment(linker, "/EXPORT:NetInstall")
 #pragma comment(linker, "/EXPORT:Clean")
 ```
+On Windows XP I deleted completely those lines (blackorzar).
 
 ### Replace Poco with updated Poco
 
@@ -45,6 +46,9 @@ If you are using anything but python 2.5 you need to make sure the following two
 
 * kroll/modules/python/SConscript
 * kroll/site_scons/kroll.py
+You should copy the python27 folder and replace:
+kroll\thirdparty-win32-i386-r43\python
+Please remove the Scons related files and Scripts folder (or use a clean python27)
 
 ## Current Error 64 bit
 * Some portion of the compile is compiling 64bit modules, and then trying to link them to a 32bit target

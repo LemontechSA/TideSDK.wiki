@@ -12,7 +12,7 @@ The following changes were made to make decent progress on compiling Tide with V
 ## TideSDK Changes
 
 ### File: TideSDK\kroll\site_scons\kroll.py
-
+* Line 49: Change the MSVC_VERSION to 10 to avoid warnings.
 * Line 57: Change the path to something like this: C:\\Program Files (x86)\\Microsoft SDKs\\Windows\\v7.0A
 * Line 58: Change the path to something like this: C:\\Program Files (x86)\\Microsoft Visual Studio 10.0
 * (Note: If you are on a 32-bit Windows, do not include the (x86) in the path)

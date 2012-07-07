@@ -1,4 +1,5 @@
-## Choose theSolution that Fits your Needs
+## Choose a Solution that Fits your Needs
+
 The following matrix provides a simple comparison of features to help identify the TideSDK solution that meets your needs: 
 
 <table width="100%">

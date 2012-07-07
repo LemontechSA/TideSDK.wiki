@@ -1,16 +1,15 @@
 ## Prerequisites
 
-* Windows XP SP2 (or greater), Windows Vista, or Windows 7
-* Visual Studio 2005 with the following:
-  * Microsoft Visual Studio 2005 Team Suite Service Pack 1
-  * Visual Studio 2005 Service Pack 1 ATL Security Update
+* OS and Compiler
+  * Windows XP SP2 (or greater), Windows Vista, or Windows 7
+  * Visual Studio 2005 with the following:
+    * Microsoft Visual Studio 2005 Team Suite Service Pack 1
+    * Visual Studio 2005 Service Pack 1 ATL Security Update, or
 
-or
-
-* Visual C++ 2005 Express with the following:
-  * Microsoft Visual C++ Express 2005 Service Pack 1
-  * Visual Studio 2005 Service Pack 1 ATL Security Update
-* Windows Server 2003 Platform SDK 2003 R2
+  * Windows Server 2003 Platform SDK 2003 R2
+  * Visual C++ 2005 Express with the following:
+    * Microsoft Visual C++ Express 2005 Service Pack 1
+    * Visual Studio 2005 Service Pack 1 ATL Security Update
 
 * Python 2.5.4 32-bit
 * Scons 2.1.0
@@ -111,5 +110,4 @@ CONTRIBUTORS:
 * David Pratt
 * Francisco Zarate
 * Mitchell Amihod
-
 

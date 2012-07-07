@@ -46,10 +46,11 @@ scons debug=1 drillbit run=1
 
 ## Tracebacks/Notes
 
-* Compilation done Windows 7 x64 on v1.2-windows June 9, 2012: (nazcasistemas)
+* Compilation successful Windows 7 x64 on v1.2-windows June 9, 2012: (nazcasistemas)
   + The information for this is on the above instructions.
+
 * Compilation failed Windows 7 x64 on master June 8, 2012: (nazcasistemas)
-  + This was the error shown before getting the right way to compile:
+  This was the error shown before getting the right way to compile:
 ```
 cl /Fobuild\win32\objs\modules\tiui\win\UIWin.obj /c modules\ti.UI\win\UIWin.cpp
  /nologo /Z7 /EHsc /GR /MD /MD /DUNICODE /D_UNICODE /TP /nologo /Z7 /EHsc /GR /M

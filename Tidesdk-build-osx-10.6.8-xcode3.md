@@ -22,6 +22,9 @@
 git clone git://github.com/TideSDK/TideSDK
 cd TideSDK
 git submodule update --init
+cd kroll
+git checkout master
+cd ..
 ```
 
 ## Build with Installer

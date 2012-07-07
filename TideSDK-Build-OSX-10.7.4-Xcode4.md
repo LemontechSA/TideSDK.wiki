@@ -27,11 +27,19 @@ git checkout master
 cd ..
 ```
 
-## Modify Kroll
+## Modify Kroll and Ruby Scons Scripts:
 
-Open /kroll/site_scons/kroll.py - line 128:
+### Replace kroll.py with
 
-Remove the '-Werror' option. 
+https://gist.github.com/396267a7c4724620fa5b
+
+### Replace Sconscript in kroll/ruby/modules/ruby with
+
+https://gist.github.com/8b57bb3b884a55dbec59
+
+## If using 10.7 SDK:
+
+In the Kroll.py above, change 10.6 to 10.7 on lines 135-137 wherever you see it.
 
 ## Build with Installer
 
@@ -46,9 +54,15 @@ scons debug=1 drillbit run=1
 ```
 
 ## Tracebacks/Notes
-```
-Include notes here
-```
+
+For 10.6 SDK:
+
+https://gist.github.com/b72b361600ddad1d31dc
+
+For 10.7 SDK:
+
+https://gist.github.com/3fb2ff1b004ea4bf1c31
+
 
 ## Copyright and Attribution
 

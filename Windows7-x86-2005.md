@@ -76,8 +76,8 @@ scons: building terminated because of errors.
 
 * Compilation failed Windows 7 x64 on Windows 1.2 branch June 8, 2012: (nazcasistemas)
 
-```
-cl /Fobuild\win32\objs\modules\tiui\UIModule.obj /c modules\ti.UI\UIModule.cpp /nologo /Z7 /EHsc /GR /MD /MD /DUNICODE /D_UNICODE /TP /nologo /Z7 /EHsc /GR /MD /MD /DUNICODE /D_UNICODE /DOS_WIN32=1 /D_OS_NAME=win32 /D_PRODUCT_VERSION=1.2.0.RC6d /D_PRODUCT_NAME=Titanium /D_GLOBAL_NS_VARNAME=Titanium /D_CONFIG_FILENAME=tiapp.xml /D_BOOT_RUNTIME_FLAG= /D_BOOT_HOME_FLAG= /D_DISTRIBUTION_URL=api.appcelerator.net /D_CRASH_REPORT_URL=api.appcelerator.net/p/v1/app-crash-report /DOS_32=1 /DDEBUG=1 /DWIN32_CONSOLE=1 /DMODULE_NAME=tiui /DMODULE_VERSION=1.2.0.RC6d "/IC:\Program Files\Microsoft Visual Studio 8\VC\atlmfc\include" "/IC:\Program Files\Microsoft Platform SDK for Windows Server 2003 R2\include" /I. /Ikroll /Ibuild\win32\sdk\include /Imodules\ti.App /Ikroll\thirdparty-win32-i386-r43\poco\include /Ikroll\thirdparty-win32-i386-r43\webkit\include /Ikroll\thirdparty-win32-i386-r43\webkit\include /Ikroll\thirdparty-win32-i386-r43\icu\include
+  ```
+  cl /Fobuild\win32\objs\modules\tiui\UIModule.obj /c modules\ti.UI\UIModule.cpp /nologo /Z7 /EHsc /GR /MD /MD /DUNICODE /D_UNICODE /TP /nologo /Z7 /EHsc /GR /MD /MD /DUNICODE /D_UNICODE /DOS_WIN32=1 /D_OS_NAME=win32 /D_PRODUCT_VERSION=1.2.0.RC6d /D_PRODUCT_NAME=Titanium /D_GLOBAL_NS_VARNAME=Titanium /D_CONFIG_FILENAME=tiapp.xml /D_BOOT_RUNTIME_FLAG= /D_BOOT_HOME_FLAG= /D_DISTRIBUTION_URL=api.appcelerator.net /D_CRASH_REPORT_URL=api.appcelerator.net/p/v1/app-crash-report /DOS_32=1 /DDEBUG=1 /DWIN32_CONSOLE=1 /DMODULE_NAME=tiui /DMODULE_VERSION=1.2.0.RC6d "/IC:\Program Files\Microsoft Visual Studio 8\VC\atlmfc\include" "/IC:\Program Files\Microsoft Platform SDK for Windows Server 2003 R2\include" /I. /Ikroll /Ibuild\win32\sdk\include /Imodules\ti.App /Ikroll\thirdparty-win32-i386-r43\poco\include /Ikroll\thirdparty-win32-i386-r43\webkit\include /Ikroll\thirdparty-win32-i386-r43\webkit\include /Ikroll\thirdparty-win32-i386-r43\icu\include
 UIModule.cpp
 c:\nazca proyectos\tidesdk\titanium_desktop\modules\ti.ui\ScriptEvaluator.h(83) : error C3083: 'Script': the symbol to the left of a '::' must be a type
 c:\nazca proyectos\tidesdk\titanium_desktop\modules\ti.ui\ScriptEvaluator.h(83) : error C2039: 'GetInstance' : is not a member of 'kroll'
@@ -91,7 +91,7 @@ c:\nazca proyectos\tidesdk\titanium_desktop\modules\ti.ui\ScriptEvaluator.h(90) 
 c:\nazca proyectos\tidesdk\titanium_desktop\modules\ti.ui\ScriptEvaluator.h(90) : error C3861: 'GetInstance': identifier not found
 scons: *** [build\win32\objs\modules\tiui\UIModule.obj] Error 2
 scons: building terminated because of errors.
-```
+  ```
 
 * If you get the error:
 "No Python installation found in memory" or "No Python installation found in registry"

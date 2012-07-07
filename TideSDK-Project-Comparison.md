@@ -12,6 +12,12 @@
 		<td>X</td>
 	</tr>
 	<tr>
+		<td>Standard Tide API</td>
+		<td>X</td>
+		<td>X</td>
+		<td>X</td>
+	</tr>
+	<tr>
 		<td>Develop Using HTML, JS, CSS</td>
 		<td>X</td>
 		<td>X</td>
@@ -42,16 +48,10 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>Standard Tide API</td>
+		<td>Apple App Store Acceptance</td>
 		<td>X</td>
+		<td></td>
 		<td>X</td>
-		<td>X</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
 	</tr>
 	<tr>
 		<td>Table Cell</td>

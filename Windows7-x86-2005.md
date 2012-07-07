@@ -11,7 +11,9 @@ or
   * Microsoft Visual C++ Express 2005 Service Pack 1
   * Visual Studio 2005 Service Pack 1 ATL Security Update
 * Windows Server 2003 Platform SDK 2003 R2
+
 * Python 2.5.4 32-bit
+* Scons 2.1.0
 
 ## Install Prerequisites
 

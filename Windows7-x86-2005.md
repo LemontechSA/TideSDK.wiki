@@ -6,9 +6,8 @@
     * Microsoft Visual Studio 2005 Team Suite Service Pack 1
     * Visual Studio 2005 Service Pack 1 ATL Security Update, or
 
-
-  * Windows Server 2003 Platform SDK 2003 R2
-  * Visual C++ 2005 Express with the following:
+  + Windows Server 2003 Platform SDK 2003 R2
+  + Visual C++ 2005 Express with the following:
     * Microsoft Visual C++ Express 2005 Service Pack 1
     * Visual Studio 2005 Service Pack 1 ATL Security Update
 

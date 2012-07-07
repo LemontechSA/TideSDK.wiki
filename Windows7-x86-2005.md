@@ -23,7 +23,7 @@
 
 TDB.
 
-## Extra steps for Windows
+## Extra Steps
 * Register Platform SDK 2003 with Visual Studio: Start > Programs > Microsoft Platform SDK for Windows Server 2003 R2 > Visual Studio Registration > Register PSDK Directories with Visual Studio
 * Add the following to your PATH environment variable: C:\Python25;C:\Python25\Scripts
 

@@ -8,7 +8,7 @@ This document describes how to build TideSDK on MacOS, Windows and Linux.
 * Linux Builds
   * [Ubuntu 11.10](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.10) (current)
   * [Ubuntu 11.04](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.04)
-* Windows Build
+* Windows Builds
   * [Windows 7 (x86) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows7-x86-2010-Express)  (current)
   * [Windows Server 2008 (x64) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows-Server-2008-x64-2010-Express) (current)
   * [Windows 7 - 2005 (x86)](https://github.com/TideSDK/TideSDK/wiki/Windows7-x86-2005)

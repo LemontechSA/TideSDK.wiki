@@ -74,4 +74,5 @@ The following copyright and attribution applies to this document:
 CONTRIBUTORS:
 * David Pratt
 * Francisco Zarate
+* Daegalus
 * Dubcanada

@@ -17,6 +17,7 @@
   ```
 
 * Python 2.5.4 32-bit
+* Git
 * Scons 2.1.0
 
 ## Install Prerequisites

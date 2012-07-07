@@ -5,8 +5,9 @@
     * Windows XP SP2 (or greater), Windows Vista, or Windows 7
     * Visual Studio 2005 with the following:
     * Microsoft Visual Studio 2005 Team Suite Service Pack 1
-    * Visual Studio 2005 Service Pack 1 ATL Security Update or
+    * Visual Studio 2005 Service Pack 1 ATL Security Update
   ```
+  or
 
   ```
     * Windows Server 2003 Platform SDK 2003 R2
@@ -113,5 +114,5 @@ The following copyright and attribution applies to this document:
 CONTRIBUTORS:
 * David Pratt
 * Francisco Zarate
-* Mitchell Amihod
+
 

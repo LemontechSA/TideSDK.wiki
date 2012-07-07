@@ -44,13 +44,13 @@ In the Kroll.py above, change 10.6 to 10.7 on lines 135-137 wherever you see it.
 ## Build with Installer
 
 ```
-scons debug=1 sdkinstaller run=1
+scons -s debug=1 sdkinstaller run=1
 ```
 
 ## Build and Run Unit Tests
 
 ```
-scons debug=1 drillbit run=1
+scons -s debug=1 drillbit run=1
 ```
 
 ## Tracebacks/Notes

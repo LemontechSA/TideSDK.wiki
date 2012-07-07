@@ -21,7 +21,7 @@
 
 ## Install Prerequisites
 
-TDB.
+Fill this in please.
 
 ## Extra Steps
 * Register Platform SDK 2003 with Visual Studio: Start > Programs > Microsoft Platform SDK for Windows Server 2003 R2 > Visual Studio Registration > Register PSDK Directories with Visual Studio

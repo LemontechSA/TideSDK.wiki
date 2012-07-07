@@ -59,5 +59,5 @@ The following copyright and attribution applies to this document:
 
 CONTRIBUTORS:
 * David Pratt
-* Paco Zarate
+* Francisco Zarate
 * Mitchell Amihod

@@ -8,17 +8,16 @@ This document describes how to build TideSDK (previously known as Titanium Deskt
 
 ## Mac OSX
 
-### OSX 10.6.x Snow Leopard
-* Xcode 3.2
-* pkgconfig — install via ports:
-  ```
-  $ sudo port install git pkgconfig
-  ```
-* or homebrew
-  ```
-  $ brew install git
-  $ brew install scons
-  ```
+### 10.6.x Snow Leopard
+* You will need the following tools: scons, git, and pkgconfig. All can be installed via homebrew (https://github.com/mxcl/homebrew/)
+* `git clone git://github.com/TideSDK/TideSDK`
+* Go into that folder, and `git submodule update --init`
+* kroll is a submodule for the project. So `cd kroll` and `git checkout master`. This will set kroll to it's master branch. 
+* Open /kroll/site_scons/kroll.py - line 128 - Remove the '-Werror' option. 
+* Start the build! 
+* To run the build, you have a few options:
+* Build and run the tests: `scons -s debug=1 drillbit run=1`
+* Build and create Titanium SDK Installer.app (will be in your build folder): `scons -s debug=1 sdkinstaller`
 
 ####Notes:
 

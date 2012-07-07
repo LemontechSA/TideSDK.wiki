@@ -1,45 +1,51 @@
-<table>
+<table width="100%">
 	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>Feature</td>
+		<td>-CL</td>
+		<td>-JS</td>
+		<td>-NET</td>
 	</tr>
 	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>MacOSX, Windows, and Linux Cross Platform</td>
+		<td>X</td>
+		<td>X</td>
+		<td>X</td>
 	</tr>
 	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>Develop Using HTML, JS, CSS</td>
+		<td>X</td>
+		<td>X</td>
+		<td>X</td>
 	</tr>
 	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>NodeJS</td>
+		<td>X *</td>
+		<td>X</td>
+		<td>X</td>
 	</tr>
 	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>Python, PHP, Ruby Language Support</td>
+		<td>X</td>
+		<td></td>
+		<td>X</td>
 	</tr>
 	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>Window native support on CLR for Metro and Mobile 8</td>
+		<td></td>
+		<td></td>
+		<td>X</td>
 	</tr>
 	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>iOS and Android Support through Mono for Tablet and Mobile</td>
+		<td></td>
+		<td></td>
+		<td>X</td>
+	</tr>
+	<tr>
+		<td>Standard Tide API</td>
+		<td>X</td>
+		<td>X</td>
+		<td>X</td>
 	</tr>
 	<tr>
 		<td>Table Cell</td>
@@ -60,4 +66,3 @@
 		<td>Table Cell</td>
 	</tr>
 </table>
-

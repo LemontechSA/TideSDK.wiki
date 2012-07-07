@@ -45,7 +45,7 @@ scons debug=1 drillbit run=1
 ```
 
 ## Tracebacks/Notes
-```
+
 * Compilation done Windows 7 x64 on v1.2-windows June 9, 2012: (nazcasistemas)
   + The information for this is on the above instructions.
 * Compilation failed Windows 7 x64 on master June 8, 2012: (nazcasistemas)
@@ -95,7 +95,7 @@ scons: building terminated because of errors.
 * If you get the error:
 "No Python installation found in memory" or "No Python installation found in registry"
 when installing scons, please make sure the python you got was 32 bits.
-```
+
 
 ## Copyright and Attribution
 

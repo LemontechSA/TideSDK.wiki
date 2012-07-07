@@ -16,7 +16,7 @@
   $ brew install git pkgconfig
   ```
 
-## Checkout the sources
+## Checkout the Sources
 
 ```
 git clone git://github.com/TideSDK/TideSDK
@@ -37,7 +37,6 @@ scons debug=1 drillbit run=1
 ```
 
 ## Tracebacks/Notes
-
 
 * Build successful: June 8, 2012 (fairwinds)
 * Issues: path issues on bundling to investigate:
@@ -73,3 +72,14 @@ LightWeightCopyTree(["-Users-prattd-Desktop-titanium_desktop-modules-ti.Filesyst
 /Users/martin/app/php-5.3-svn/Zend/zend_alloc.c(2412) : Actual location (location was relayed)
 === Total 2 memory leaks detected ===
  ```
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+* Original sources of build documentation copyright (c) Appcelerator Inc.
+
+CONTRIBUTORS:
+* David Pratt
+* Paco Zarate

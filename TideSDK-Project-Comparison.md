@@ -1,3 +1,5 @@
+The following matrix provides a simple comparison of features to help identify the TideSDK solution meeting your needs: 
+
 <table width="100%">
 	<tr>
 		<td>Feature</td>
@@ -52,17 +54,5 @@
 		<td>X</td>
 		<td></td>
 		<td>X</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-	</tr>
-	<tr>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
 	</tr>
 </table>

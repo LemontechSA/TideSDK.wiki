@@ -2,10 +2,10 @@
 
 <table width="100%">
 	<tr>
-		<td>Feature</td>
+		<td>API</td>
                 <td>Description</td>
-		<td>TideSDK API</td>
-		<td>B2G API</td>
+		<td>TideSDK</td>
+		<td>B2G</td>
 	</tr>
 	<tr>
 		<td>Web Telephony</td>

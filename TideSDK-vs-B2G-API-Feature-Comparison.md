@@ -42,10 +42,10 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>title</td>
-                <td>description</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>Power Management API</td>
+                <td>Turn on/off screen, cpu, device power, etc. Listen and inspect resource lock events.</td>
+		<td></td>
+		<td>X</td>
 	</tr>
 	<tr>
 		<td>title</td>

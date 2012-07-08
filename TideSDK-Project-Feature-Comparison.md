@@ -66,8 +66,8 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 
 ### Notes:
 
-*
-**
+*<br />
+**<br />
 *** CLR Languages include and not limited to Boo, IronPython, IronRuby, IronJS, IronPHP, IronLua, Nua, C#, F#, P#, A#, Nemiere, etc.
 
 ## Copyright and Attribution

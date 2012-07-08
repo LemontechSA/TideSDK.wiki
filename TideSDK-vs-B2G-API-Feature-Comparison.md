@@ -2,7 +2,7 @@
 
 <table width="100%">
 	<tr>
-		<td>API</td>
+		<td width="20%">API</td>
                 <td>Description</td>
 		<td>TideSDK</td>
 		<td>B2G</td>

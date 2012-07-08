@@ -179,6 +179,18 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+	<tr>
+		<td>UDP Datagram Socket API *</td>
+                <td>Low-level UDP API.</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>USB file-reading API *</td>
+                <td>When enabled, allows mounting of device storage as a USB filesystem on the tethered computer.</td>
+		<td></td>
+		<td></td>
+	</tr>
 </table>
 
 ` * Planned APIs `

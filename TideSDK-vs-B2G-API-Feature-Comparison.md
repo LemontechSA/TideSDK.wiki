@@ -155,4 +155,10 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+	<tr>
+		<td>FM Radio API</td>
+                <td>For FM radio feature.</td>
+		<td></td>
+		<td>X</td>
+	</tr>
 </table>

@@ -114,9 +114,9 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>title</td>
-                <td>description</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>Battery Status API</td>
+                <td>Information about battery charge level and if device is plugged in.</td>
+		<td></td>
+		<td>X</td>
 	</tr>
 </table>

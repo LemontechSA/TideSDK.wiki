@@ -161,4 +161,10 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+	<tr>
+		<td>FileHandle API</td>
+                <td>Writable files with locking.</td>
+		<td></td>
+		<td>X</td>
+	</tr>
 </table>

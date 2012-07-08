@@ -5,8 +5,8 @@ The following matrix provides a simple comparison of features to help identify t
 <table width="100%">
 	<tr>
 		<td>Feature</td>
-		<td>CL</td>
 		<td>JS</td>
+		<td>CL</td>
 		<td>NET</td>
 	</tr>
 	<tr>
@@ -35,8 +35,8 @@ The following matrix provides a simple comparison of features to help identify t
 	</tr>
 	<tr>
 		<td>Python, PHP, Ruby Language Support</td>
-		<td>X</td>
 		<td></td>
+		<td>X</td>
 		<td>X</td>
 	</tr>
 	<tr>
@@ -52,14 +52,14 @@ The following matrix provides a simple comparison of features to help identify t
 	</tr>
 	<tr>
 		<td>iOS and Android Support for Tablet and Mobile</td>
-		<td>X *</td>
 		<td></td>
+		<td>X *</td>
 		<td>X</td>
 	</tr>
 	<tr>
 		<td>Apple App Store Acceptance</td>
-		<td>X</td>
 		<td></td>
+		<td>X</td>
 		<td>X</td>
 	</tr>
 </table>

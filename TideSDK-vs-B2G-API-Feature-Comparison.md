@@ -167,4 +167,10 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+	<tr>
+		<td>Network Stats API</td>
+                <td>Monitor data usage and expose data to privileged apps.</td>
+		<td></td>
+		<td>X</td>
+	</tr>
 </table>

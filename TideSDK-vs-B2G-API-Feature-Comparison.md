@@ -90,10 +90,10 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>title</td>
-                <td>description</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>Mouse Lock API</td>
+                <td>Lock access to mouse and get access to movement deltas rather than coordinates.</td>
+		<td></td>
+		<td>X</td>
 	</tr>
 	<tr>
 		<td>title</td>

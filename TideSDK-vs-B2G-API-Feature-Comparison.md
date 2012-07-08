@@ -48,10 +48,10 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>title</td>
-                <td>description</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>Mobile Connection API</td>
+                <td>Expose signal strength, operator, etc for GSM and other mobile connections. This does not cover WiFi.</td>
+		<td></td>
+		<td>X</td>
 	</tr>
 	<tr>
 		<td>title</td>

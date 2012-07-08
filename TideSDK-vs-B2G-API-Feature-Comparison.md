@@ -137,4 +137,10 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+	<tr>
+		<td>Web Activities</td>
+                <td>Delegate an activity to another application.</td>
+		<td></td>
+		<td>X</td>
+	</tr>
 </table>

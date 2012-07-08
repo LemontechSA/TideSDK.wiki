@@ -78,8 +78,8 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>title</td>
-                <td>description</td>
+		<td>Device Storage API</td>
+                <td>Add/Read/Modify files stored on a central location on the device. For example the "pictures" folder on modern desktop platforms or the photo storage in mobile devices.</td>
 		<td>Table Cell</td>
 		<td>Table Cell</td>
 	</tr>

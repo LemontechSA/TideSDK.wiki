@@ -1,6 +1,6 @@
-## Choose a Solution that Fits your Needs
+## Feature comparison
 
-The following matrix provides a simple comparison of features to help identify the TideSDK solution that meets your needs: 
+The following matrix provides a simple comparison of proposed TideSDK Projects 
 
 <table width="100%">
 	<tr>

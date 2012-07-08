@@ -68,8 +68,8 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 * You can also do a full app in preferred language, and just use HTML/JS as a UI over the app itself.
 
 ### Notes:
-[1] <br />
-[2] <br />
+[1] NodeJS embedded and running in a separate process.<br />
+[2] Not a current capability<br />
 [3] CLR Languages include and not limited to Boo, IronPython, IronRuby, IronJS, IronPHP, IronLua, Nua, C#, F#, P#, A#, Nemiere, etc.
 
 ## Copyright and Attribution

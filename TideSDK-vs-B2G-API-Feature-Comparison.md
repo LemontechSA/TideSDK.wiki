@@ -143,4 +143,16 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+	<tr>
+		<td>Push Notifications API</td>
+                <td>Allow the platform to send notification messages to specific applications.</td>
+		<td></td>
+		<td>X</td>
+	</tr>
+	<tr>
+		<td>Permissions API</td>
+                <td>Allow Settings app to manage all app permissions in a centralized location</td>
+		<td></td>
+		<td>X</td>
+	</tr>
 </table>

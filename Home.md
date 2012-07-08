@@ -64,7 +64,7 @@ TideSDK is the community driven initiative to see this great open source softwar
      * [Short Term Road map](https://github.com/TideSDK/TideSDK/wiki/Short-Term-Road-Map)
      * [Assessment of Strengths, Weaknesses and Opportunities (Planning)](https://github.com/TideSDK/TideSDK/wiki/Assessment-of-Strengths%2C-Weaknesses-and-Opportunities)
      * [TideSDK Project Feature Comparison (Planning)]()
-     * [TideSDK vs B2G API Comparison](https://github.com/TideSDK/TideSDK/wiki/TideSDK-vs-B2G-API-Feature-Comparison)
+     * [TideSDK vs B2G API Comparison (Planning)](https://github.com/TideSDK/TideSDK/wiki/TideSDK-vs-B2G-API-Feature-Comparison)
   * [Project Communications Strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
   * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
   * [Changes Discussion for SDK](https://github.com/TideSDK/TideSDK/wiki/Changes-Discussion-for-SDK)

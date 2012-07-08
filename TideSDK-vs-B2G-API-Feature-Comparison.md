@@ -26,8 +26,8 @@
 	<tr>
 		<td>Idle API</td>
                 <td>Get notifications when user is idle.</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td></td>
+		<td>X</td>
 	</tr>
 	<tr>
 		<td>title</td>

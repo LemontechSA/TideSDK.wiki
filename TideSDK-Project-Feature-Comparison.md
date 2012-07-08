@@ -5,9 +5,9 @@ The following matrix provides a simple comparison of features to help identify t
 <table width="100%">
 	<tr>
 		<td>Feature</td>
-		<td>-CL</td>
-		<td>-JS</td>
-		<td>-NET</td>
+		<td>CL</td>
+		<td>JS</td>
+		<td>NET</td>
 	</tr>
 	<tr>
 		<td>MacOSX, Windows, and Linux Cross Platform</td>

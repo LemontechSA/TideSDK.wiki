@@ -207,7 +207,6 @@
 	</tr>
 </table>
 
-` * Planned APIs `
 
 ## Copyright and Attribution
 

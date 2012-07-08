@@ -173,4 +173,12 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+	<tr>
+		<td>Resource lock API *</td>
+                <td>Prevent resources from being turned off, for example screen dimming, WiFi turning off, CPU going into sleep mode etc.</td>
+		<td></td>
+		<td>X</td>
+	</tr>
 </table>
+
+` * Planned APIs `

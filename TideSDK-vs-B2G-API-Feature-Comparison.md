@@ -66,8 +66,8 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>title</td>
-                <td>description</td>
+		<td>Sensor API</td>
+                <td>Access to device sensors such as accelerometer, magnetic field (compass), proximity, ambient light etc.</td>
 		<td>Table Cell</td>
 		<td>Table Cell</td>
 	</tr>

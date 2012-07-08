@@ -28,7 +28,7 @@ The following matrix provides a simple comparison of features to help identify t
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>NodeJS</td>
+		<td>NodeJS and Node modules</td>
 		<td>X</td>
 		<td>X *</td>
 		<td>X</td>

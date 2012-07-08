@@ -60,7 +60,10 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 * Plan
   * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
-  * [Road map](https://github.com/TideSDK/TideSDK/wiki/Road-Map)
+  * Road Map
+     * [Preliminary Road map](https://github.com/TideSDK/TideSDK/wiki/Road-Map)
+     * [TideSDK Project Feature Comparison]()
+     * []()
   * [Project Communications Strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
   * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
   * [Changes Discussion for SDK](https://github.com/TideSDK/TideSDK/wiki/Changes-Discussion-for-SDK)

@@ -191,7 +191,7 @@
 		<td>Resource lock API</td>
                 <td>Prevent resources from being turned off, for example screen dimming, WiFi turning off, CPU going into sleep mode etc.</td>
 		<td></td>
-		<td>X</td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>UDP Datagram Socket API</td>
@@ -202,6 +202,48 @@
 	<tr>
 		<td>USB file-reading API</td>
                 <td>When enabled, allows mounting of device storage as a USB filesystem on the tethered computer.</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Camera API</td>
+                <td>This is part of the larger WebRTC effort. This is a big piece of work so see the link.</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Peer to Peer API</td>
+                <td>This is part of the larger WebRTC effort. This is a big piece of work so see the link.</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>WebNFC</td>
+                <td>Low level access to NFC hardware. So far focusing on NDEF support.</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>WebUSB</td>
+                <td>Low level access to USB hardware.</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>HTTP-cache API</td>
+                <td>Query what's stored in the browsers http-cache. Add/remove entries. Update expiration time. Get data directly from cache.</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Calendar API</td>
+                <td>Add/Read/Modify to the device calendar.</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Spellcheck API</td>
+                <td>Enable webpages to check if a piece of text is correctly spelled as well as get suggestions for corrections.</td>
 		<td></td>
 		<td></td>
 	</tr>

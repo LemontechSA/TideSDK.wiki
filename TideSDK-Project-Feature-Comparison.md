@@ -40,6 +40,11 @@ The following matrix provides a simple comparison of features to help identify t
 		<td>X</td>
 	</tr>
 	<tr>
+		<td>C# language support</td>
+		<td></td>
+		<td></td>
+		<td>X</td>
+	</tr>	<tr>
 		<td>Window native support on CLR for Metro and Mobile 8</td>
 		<td></td>
 		<td></td>

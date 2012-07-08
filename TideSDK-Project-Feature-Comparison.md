@@ -40,11 +40,18 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 		<td>X</td>
 	</tr>
 	<tr>
+		<td>Develop using a Web Language with thin JS, CSS, HTML on front end.</td>
+		<td></td>
+		<td>X</td>
+		<td>X</td>
+	</tr>
+	<tr>
 		<td>CLR Language[3] support</td>
 		<td></td>
 		<td></td>
 		<td>X</td>
-	</tr>	<tr>
+	</tr>
+        <tr>
 		<td>Window native support on CLR for Metro and Mobile 8</td>
 		<td></td>
 		<td></td>

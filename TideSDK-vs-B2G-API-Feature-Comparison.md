@@ -125,4 +125,10 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+	<tr>
+		<td>Browser API</td>
+                <td>Enables implementing a browser completely in web technologies.</td>
+		<td></td>
+		<td>X</td>
+	</tr>
 </table>

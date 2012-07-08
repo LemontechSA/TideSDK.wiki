@@ -46,7 +46,7 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>CLR Language[3] support</td>
+		<td>CLR Language [3] support</td>
 		<td></td>
 		<td></td>
 		<td>X</td>

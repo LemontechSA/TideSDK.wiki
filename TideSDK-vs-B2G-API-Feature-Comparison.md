@@ -12,7 +12,7 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>Vibration API/td>
+		<td>Vibration API</td>
                 <td>Control device vibration for things like haptic feedback in games. Not intended to solve things like vibration for notification.</td>
 		<td></td>
 		<td>X</td>

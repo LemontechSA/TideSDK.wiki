@@ -119,4 +119,10 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+	<tr>
+		<td>Alarm API</td>
+                <td>Schedule a notification, or for an application to be started, at a specific time.</td>
+		<td></td>
+		<td>X</td>
+	</tr>
 </table>

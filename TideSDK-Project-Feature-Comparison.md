@@ -4,7 +4,7 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 
 <table width="100%">
 	<tr>
-		<td>Feature</td>
+		<td><strong>Feature</strong></td>
 		<td>JS</td>
 		<td>CL</td>
 		<td>NET</td>

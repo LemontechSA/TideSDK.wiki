@@ -247,6 +247,18 @@
 		<td></td>
 		<td></td>
 	</tr>
+	<tr>
+		<td>Background services</td>
+                <td>Enable a web application to run in the background and perform tasks like syncing or respond to incoming messages.</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>LogAPI</td>
+                <td>Allows to register the user activity on the phone.</td>
+		<td></td>
+		<td></td>
+	</tr>
 </table>
 
 

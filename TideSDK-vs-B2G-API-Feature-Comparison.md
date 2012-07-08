@@ -131,4 +131,10 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+	<tr>
+		<td>Time/Clock API</td>
+                <td>Set current time. Timezone will go in the Settings API.</td>
+		<td></td>
+		<td>X</td>
+	</tr>
 </table>

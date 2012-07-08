@@ -60,10 +60,10 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>title</td>
-                <td>description</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>Geolocation API</td>
+                <td>Same API since Firefox 3.5</td>
+		<td></td>
+		<td>X</td>
 	</tr>
 	<tr>
 		<td>title</td>

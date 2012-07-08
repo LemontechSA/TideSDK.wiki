@@ -52,7 +52,7 @@ The following matrix provides a simple comparison of features to help identify t
 	</tr>
 	<tr>
 		<td>iOS and Android Support through Mono for Tablet and Mobile</td>
-		<td></td>
+		<td>X *</td>
 		<td></td>
 		<td>X</td>
 	</tr>

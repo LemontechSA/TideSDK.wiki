@@ -102,10 +102,10 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>title</td>
-                <td>description</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>WebBluetooth</td>
+                <td>Low level access to Bluetooth hardware.</td>
+		<td></td>
+		<td>X</td>
 	</tr>
 	<tr>
 		<td>title</td>

@@ -175,20 +175,31 @@
 		<td></td>
 		<td>X</td>
 	</tr>
+
+</table>
+
+
+<table width="100%">
 	<tr>
-		<td>Resource lock API *</td>
+		<td>API</td>
+                <td>Description</td>
+		<td>TideSDK</td>
+		<td>B2G</td>
+	</tr>
+	<tr>
+		<td>Resource lock API</td>
                 <td>Prevent resources from being turned off, for example screen dimming, WiFi turning off, CPU going into sleep mode etc.</td>
 		<td></td>
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>UDP Datagram Socket API *</td>
+		<td>UDP Datagram Socket API</td>
                 <td>Low-level UDP API.</td>
 		<td></td>
 		<td></td>
 	</tr>
 	<tr>
-		<td>USB file-reading API *</td>
+		<td>USB file-reading API</td>
                 <td>When enabled, allows mounting of device storage as a USB filesystem on the tethered computer.</td>
 		<td></td>
 		<td></td>

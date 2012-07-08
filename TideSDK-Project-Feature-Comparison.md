@@ -40,7 +40,7 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>Develop using a Web Language with thin JS, CSS, HTML on front end.</td>
+		<td>Develop using a Web Language with thin JS, CSS, HTML front end.</td>
 		<td></td>
 		<td>X</td>
 		<td>X</td>

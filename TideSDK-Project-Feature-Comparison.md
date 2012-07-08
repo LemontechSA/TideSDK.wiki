@@ -76,9 +76,6 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 		<td>X</td>
 	</tr>
 </table>
-### Other Features of .NET
-* .NET will better allow for Non-web languages to work with the HTML DOM, allowing you to use Non-JS or Dart languages as scripting languages. 
-* Provides the capability to develop the full app in preferred language, and just use HTML/JS as a UI over the app itself.
 
 ### Notes:
 [1] NodeJS embedded and running in a separate process.<br />

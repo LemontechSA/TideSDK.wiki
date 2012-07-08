@@ -72,10 +72,10 @@
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>title</td>
-                <td>description</td>
-		<td>Table Cell</td>
-		<td>Table Cell</td>
+		<td>WiFi Information API</td>
+                <td>Privileged API to get a list of available WiFi networks. Also get signal strength and name of currently connected network, etc.</td>
+		<td></td>
+		<td>X</td>
 	</tr>
 	<tr>
 		<td>title</td>

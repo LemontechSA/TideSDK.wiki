@@ -30,7 +30,7 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 	<tr>
 		<td>NodeJS and Node modules</td>
 		<td>X</td>
-		<td>X *</td>
+		<td>X [1]</td>
 		<td>X</td>
 	</tr>
 	<tr>
@@ -40,7 +40,7 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>CLR Language*** support</td>
+		<td>CLR Language[3] support</td>
 		<td></td>
 		<td></td>
 		<td>X</td>
@@ -53,7 +53,7 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 	<tr>
 		<td>iOS and Android Support for Tablet and Mobile</td>
 		<td></td>
-		<td>X **</td>
+		<td>X [2]</td>
 		<td>X</td>
 	</tr>
 	<tr>
@@ -66,9 +66,9 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 
 ### Notes:
 
-*<br />
-**<br />
-*** CLR Languages include and not limited to Boo, IronPython, IronRuby, IronJS, IronPHP, IronLua, Nua, C#, F#, P#, A#, Nemiere, etc.
+[1] <br />
+[2] <br />
+[3] CLR Languages include and not limited to Boo, IronPython, IronRuby, IronJS, IronPHP, IronLua, Nua, C#, F#, P#, A#, Nemiere, etc.
 
 ## Copyright and Attribution
 

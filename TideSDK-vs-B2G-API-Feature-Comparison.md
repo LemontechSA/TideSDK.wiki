@@ -4,8 +4,8 @@
 	<tr>
 		<td width="20%">API</td>
                 <td>Description</td>
-		<td>TideSDK</td>
-		<td>B2G</td>
+		<td width="10%">TideSDK</td>
+		<td width="10%">B2G</td>
 	</tr>
 	<tr>
 		<td>Web Telephony</td>

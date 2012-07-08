@@ -40,7 +40,7 @@ The following matrix provides a simple comparison of features to help identify t
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>C# language support</td>
+		<td>C# Language support</td>
 		<td></td>
 		<td></td>
 		<td>X</td>

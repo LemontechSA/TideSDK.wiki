@@ -41,30 +41,35 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 	<tr>
 		<td>Python, PHP, Ruby Language Support</td>
 		<td></td>
+                <td></td>
 		<td>X</td>
 		<td>X</td>
 	</tr>
 	<tr>
 		<td>Develop using a Scripting Language with thin JS, CSS, HTML Front End</td>
 		<td></td>
+                <td></td>
 		<td>X</td>
 		<td>X</td>
 	</tr>
 	<tr>
 		<td>Scripting Language Support Available in DOM</td>
 		<td></td>
+                <td></td>
 		<td>X</td>
 		<td>X</td>
 	</tr>
 	<tr>
 		<td>CLR Language [3] support</td>
 		<td></td>
+                <td></td>
 		<td></td>
 		<td>X</td>
 	</tr>
         <tr>
 		<td>Window native support on CLR for Metro and Mobile 8</td>
 		<td></td>
+                <td></td>
 		<td></td>
 		<td>X</td>
 	</tr>

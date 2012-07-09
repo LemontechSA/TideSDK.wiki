@@ -5,10 +5,10 @@ The following matrix provides a comparison of core TideSDK Projects:
 <table width="100%">
 	<tr>
 		<td><strong>Feature</strong></td>
-		<td><strong>JS (incubating)</strong></td>
-                <td><strong>QT (incubating)</strong></td>
-		<td><strong>CL (existing)</strong></td>
-		<td><strong>NET (incubating)</strong></td>
+		<td><strong>TideSDK-JS (incubating)</strong></td>
+                <td><strong>TideSDK-QT (incubating)</strong></td>
+		<td><strong>TideSDK-CL (existing)</strong></td>
+		<td><strong>TideSDK-NET (incubating)</strong></td>
 	</tr>
 	<tr>
 		<td>MacOSX, Windows, and Linux Cross Platform</td>

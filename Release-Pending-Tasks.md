@@ -30,8 +30,10 @@ The following documents tasks and responsibilities for pending releases:
 * Update sample projects. (Daegalus) - done
 * Update users docs wiki. (Daegalus) - in progress
 
+
 ## Release 1.2.1RC2
 
+* Update Webkit in Windows, Mac, Linux
 * Replace Drillbit test internals with mocha test framework. (not defined) - pending
 * Define a network packaging strategy.  (not defined) - pending
 

@@ -60,11 +60,11 @@ The following matrix provides a comparison of core TideSDK Projects:
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>CLR Language [2] support</td>
+		<td>CLR Language Support</td>
 		<td></td>
                 <td></td>
 		<td></td>
-		<td>X</td>
+		<td>X [2]</td>
 	</tr>
         <tr>
 		<td>Window native support on CLR for Metro and Mobile 8</td>

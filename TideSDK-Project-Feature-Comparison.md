@@ -1,6 +1,6 @@
 ## Feature comparison
 
-The following matrix provides a comparison of TideSDK Projects:
+The following matrix provides a comparison of core TideSDK Projects:
 
 <table width="100%">
 	<tr>

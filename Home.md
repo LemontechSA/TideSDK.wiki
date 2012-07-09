@@ -72,6 +72,8 @@ TideSDK is the community driven initiative to see this great open source softwar
 * Develop
   * [Git Guide for TideSDK Devs](https://github.com/TideSDK/TideSDK/wiki/Git-Guide-for-TideSDK-Devs)
   * [Issue Tracking with Git and JIRA](https://github.com/TideSDK/TideSDK/wiki/Issue-Tracking-with-Git-and-JIRA)
+  * [Extending the TideSDK API](https://github.com/TideSDK/TideSDK/wiki/Extending-the-TideSDK-API)
+  * [Extending OS Native User Interfaces](https://github.com/TideSDK/TideSDK/wiki/Extending-OS-Native-User Interfaces)
 
 * Build
   * [Building TideSDK](https://github.com/TideSDK/TideSDK/wiki/Building-TideSDK)

@@ -5,9 +5,9 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 <table width="100%">
 	<tr>
 		<td><strong>Feature</strong></td>
-		<td><strong>JS</strong></td>
+		<td><strong>JS (incubating)</strong></td>
 		<td><strong>CL</strong></td>
-		<td><strong>NET</strong></td>
+		<td><strong>NET (incubating)</strong></td>
 	</tr>
 	<tr>
 		<td>MacOSX, Windows, and Linux Cross Platform</td>

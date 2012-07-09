@@ -5,13 +5,11 @@ The following documents tasks and responsibilities for pending releases:
 * Merge Windows branch to master.  (fairwinds) - pending
 * Rename/Rebrand within the code.  (fairwinds) - pending
 * Complete initial CI setup.  (matthewh) - done
-
   * Transfer CI setup to cloud. (Daegalus, fairwinds) - done
   * Establish Windows 2008 Server slave. (Daegalus) - done
   * Establish OSX Lion 10.7.x slave on cloud (matthewh) - pending
   * Establish Ubuntu 11.10 slave on cloud (blackorzar) - done
   * Set up IRC bot to report CI builds on #tidesdk channel
-
 * Verify and drill bit tests.  (blackorzar, fairwinds, dubcanada, Daegalus, meeech) - in progress
 * Clean up and lint drillbit code. (fairwinds) - in progress
 * Download the third party packages to hosting/repo under TideSDK control. (matthewh) - done
@@ -33,13 +31,11 @@ The following documents tasks and responsibilities for pending releases:
 * Update sample projects. (Daegalus) - done
 * Update users docs wiki. (Daegalus) - in progress
 
-
 ## Release 1.2.1RC2
 
 * Update Webkit in Windows, Mac, Linux
 * Replace Drillbit test internals with mocha test framework. (not defined) - pending
 * Define a network packaging strategy.  (not defined) - pending
-
 
 ## Copyright and Attribution
 

@@ -92,8 +92,8 @@ The following matrix provides a comparison of core TideSDK Projects:
 ### Notes:
 [1] NodeJS embedded and running in a separate process.<br />
 [2] CLR Languages include and not limited to Boo, IronPython, IronRuby, IronJS, IronPHP, IronLua, Nua, C#, F#, P#, A#, Nemiere, etc.<br />
-[4] Android only<br />
-[3] Not a current capability
+[3] Android only<br />
+[4] Not a current capability
 
 ## Copyright and Attribution
 

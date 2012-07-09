@@ -2,6 +2,7 @@ The following documents tasks and responsibilities for pending releases:
 
 ## Release 1.2.1RC1 (last updated July 9, 2012)
 
+* Verify and document builds. (fairwinds, blackorzar, dubcanada, Daegalus, meeech) - done
 * Merge Windows branch to master.  (fairwinds) - pending
 * Rename/Rebrand within the code.  (fairwinds) - pending
 * Complete initial CI setup.  (matthewh) - done

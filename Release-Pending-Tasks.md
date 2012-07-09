@@ -24,6 +24,7 @@ The following documents tasks and responsibilities for pending releases:
   * Branding and design
      * logo development and formats (wass3r) - done
      * wire frame web site layout for rebranding efforts (wass3r) - in progress
+     * complete installer art, give icons 3d characteristics at larger scale, format icons for desktop (wass3r) - pending
      * update website with new branding (unassigned) - pending
      * update blog with new branding (unassigned) - pending
 * Configure sphinx system through read-the-docs.  (fairwinds) - done

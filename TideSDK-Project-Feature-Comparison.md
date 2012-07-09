@@ -6,30 +6,35 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 	<tr>
 		<td><strong>Feature</strong></td>
 		<td><strong>JS (incubating)</strong></td>
+                <td><strong>QT</strong></td>
 		<td><strong>CL</strong></td>
 		<td><strong>NET (incubating)</strong></td>
 	</tr>
 	<tr>
 		<td>MacOSX, Windows, and Linux Cross Platform</td>
 		<td>X</td>
+                <td>X</td>
 		<td>X</td>
 		<td>X</td>
 	</tr>
 	<tr>
 		<td>Standard Tide API</td>
 		<td>X</td>
+                <td>X</td>
 		<td>X</td>
 		<td>X</td>
 	</tr>
 	<tr>
 		<td>Develop Using HTML, JS, CSS</td>
 		<td>X</td>
+                <td>X</td>
 		<td>X</td>
 		<td>X</td>
 	</tr>
 	<tr>
 		<td>NodeJS and Node modules</td>
 		<td>X</td>
+                <td>X</td>
 		<td>X [1]</td>
 		<td>X</td>
 	</tr>
@@ -66,12 +71,14 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 	<tr>
 		<td>iOS and Android Support for Tablet and Mobile</td>
 		<td></td>
+                <td>X</td>
 		<td>X [2]</td>
 		<td>X</td>
 	</tr>
 	<tr>
 		<td>Apple App Store Acceptance</td>
 		<td></td>
+                <td>X</td>
 		<td>X</td>
 		<td>X</td>
 	</tr>

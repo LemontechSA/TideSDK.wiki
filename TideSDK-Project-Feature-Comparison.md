@@ -6,7 +6,7 @@ The following matrix provides a simple comparison of proposed TideSDK Projects
 	<tr>
 		<td><strong>Feature</strong></td>
 		<td><strong>JS (incubating)</strong></td>
-                <td><strong>QT</strong></td>
+                <td><strong>QT (incubating)</strong></td>
 		<td><strong>CL</strong></td>
 		<td><strong>NET (incubating)</strong></td>
 	</tr>

@@ -75,7 +75,7 @@ The following matrix provides a comparison of core TideSDK Projects:
 	</tr>
 	<tr>
 		<td>iOS and Android Support for Tablet and Mobile</td>
-		<td></td>
+		<td>X </td>
                 <td>X</td>
 		<td>X [2]</td>
 		<td>X</td>

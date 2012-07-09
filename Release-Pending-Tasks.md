@@ -4,20 +4,21 @@ The following documents tasks and responsibilities for pending releases:
 
 * Merge Windows branch to master.  (fairwinds) - pending
 * Rename/Rebrand within the code.  (fairwinds) - pending
-* Complete initial CI setup.  (Matt__) - done
+* Complete initial CI setup.  (matthewh) - done
   * Transfer CI setup to cloud. (Daegalus, fairwinds) - done
   * Establish Windows 2008 Server slave. (Daegalus) - done
-  * Establish OSX Lion 10.7.x slave. (matthewh) - done
-  * Establish Ubuntu 11.10 slave. (blackorzar) - done
+  * Establish OSX Lion 10.7.x slave on cloud (matthewh) - pending
+  * Establish Ubuntu 11.10 slave on cloud (blackorzar) - done
   * Set up IRC bot to report CI builds on #tidesdk channel
 * Verify and drill bit tests.  (blackorzar, fairwinds, dubcanada, Daegalus, meeech) - in progress
 * Clean up and lint drillbit code. (fairwinds) - in progress
 * Download the third party packages to hosting/repo under TideSDK control. (matthewh) - done
 * Change Kroll to check for thirdparty packages on the new repos.  (unassigned) - pending
 * Change the updates webservice to a hosting/repo under TideSDK control.  (unassigned) - pending
-* Connect JIRA issues with git issues.  (blackorzar) - done
-* Assess legacy JIRA issues (cherry pick issues to come forward). (dubcanada) - done
-* Categorize JIRA issues in issue tracker. (blackorzar) - done
+* Set up JIRA issue tracking system. (blackorzar) - done.
+  * Connect JIRA issues with git issues.  (blackorzar) - done
+  * Assess legacy JIRA issues (cherry pick issues to come forward). (dubcanada) - done
+  * Categorize JIRA issues in issue tracker. (blackorzar) - done
 * Single page web site. (fairwinds, dubcanada) - done
   * Branding and design
      * logo development and formats (wass3r) - done

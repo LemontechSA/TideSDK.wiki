@@ -1,22 +1,40 @@
 The following documents tasks and responsibilities for pending releases:
 
-## Release 1.2.1RC1
+## Release 1.2.1RC1 (last updated July 9, 2012)
 
 * Merge Windows branch to master.  (fairwinds) - pending
 * Rename/Rebrand within the code.  (fairwinds) - pending
-  * Complete CI setup so receiving feedback on builds.  (Matt__) - in progress
-* Verify drill bit tests.  (blackorzar, fairwinds) - in progress
-* Download the third party packages to hosting/repo under TideSDK control.  (Matt__) - done
-* Change TideSDK to check the thirdparty packages on the new repos.  (unassigned) - pending
+* Complete initial CI setup.  (Matt__) - done
+  * Transfer CI setup to cloud. (Daegalus, fairwinds) - done
+  * Establish Windows 2008 Server slave. (Daegalus) - done
+  * Establish OSX Lion 10.7.x slave. (matthewh) - done
+  * Establish Ubuntu 11.10 slave. (blackorzar) - done
+  * Set up IRC bot to report CI builds on #tidesdk channel
+* Verify and drill bit tests.  (blackorzar, fairwinds, dubcanada, Daegalus, meeech) - in progress
+* Clean up and lint drillbit code. (fairwinds) - in progress
+* Download the third party packages to hosting/repo under TideSDK control. (matthewh) - done
+* Change Kroll to check for thirdparty packages on the new repos.  (unassigned) - pending
 * Change the updates webservice to a hosting/repo under TideSDK control.  (unassigned) - pending
-* Define the network packaging strategy.  (not defined) - pending
-* Connect JIRA issues with git issues.  (blackorzar) - in progress
-* Single page web site.  (fairwinds) - in progress
-  * Branding and design - (boydlee) email to confirm help - pending 
-* Configuration of sphinx system through read-the-docs.  (fairwinds) - in progress
-  * Branding for packagers - logos and image elements.  (sharry) - in progress
+* Connect JIRA issues with git issues.  (blackorzar) - done
+* Assess legacy JIRA issues (cherry pick issues to come forward). (dubcanada) - done
+* Categorize JIRA issues in issue tracker. (blackorzar) - done
+* Single page web site. (fairwinds, dubcanada) - done
+  * Branding and design
+     * logo development and formats (wass3r) - done
+     * wire frame web site layout for rebranding efforts (wass3r) - in progress
+     * update website with new branding (unassigned) - pending
+     * update blog with new branding (unassigned) - pending
+* Configure sphinx system through read-the-docs.  (fairwinds) - done
+  * Script yml apidocs to generate rst docs in TideSDK-Docs. (fairwinds) - pending
+* Branding for packagers - logos and image elements.  (sharry) - in progress
 * Update sample projects. (Daegalus) - done
 * Update users docs wiki. (Daegalus) - in progress
+
+## Release 1.2.1RC2
+
+* Replace Drillbit test internals with mocha test framework. (not defined) - pending
+* Define a network packaging strategy.  (not defined) - pending
+
 
 ## Copyright and Attribution
 

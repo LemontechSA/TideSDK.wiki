@@ -32,6 +32,7 @@ The following documents tasks and responsibilities for pending releases:
 * Branding for packagers - logos and image elements.  (sharry) - in progress
 * Update sample projects. (Daegalus) - done
 * Update users docs wiki. (Daegalus) - in progress
+* Create "TideSDK Builder" for creating and packaging projects. (Paratron) - in progress
 
 ## Release 1.2.1RC2
 

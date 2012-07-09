@@ -6,7 +6,7 @@ The following documents tasks and responsibilities for pending releases:
 * Rename/Rebrand within the code.  (fairwinds) - pending
   * Complete CI setup so receiving feedback on builds.  (Matt__) - in progress
 * Verify drill bit tests.  (blackorzar, fairwinds) - in progress
-* Download the third party packages to hosting/repo under TideSDK control.  (unassigned) - pending
+* Download the third party packages to hosting/repo under TideSDK control.  (Matt__) - done
 * Change TideSDK to check the thirdparty packages on the new repos.  (unassigned) - pending
 * Change the updates webservice to a hosting/repo under TideSDK control.  (unassigned) - pending
 * Define the network packaging strategy.  (not defined) - pending
@@ -15,7 +15,7 @@ The following documents tasks and responsibilities for pending releases:
   * Branding and design - (boydlee) email to confirm help - pending 
 * Configuration of sphinx system through read-the-docs.  (fairwinds) - in progress
   * Branding for packagers - logos and image elements.  (sharry) - in progress
-* Update sample projects. (Daegalus) - in progress
+* Update sample projects. (Daegalus) - done
 * Update users docs wiki. (Daegalus) - in progress
 
 ## Copyright and Attribution

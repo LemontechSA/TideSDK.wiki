@@ -60,7 +60,7 @@ The following matrix provides a comparison of core TideSDK Projects:
 		<td>X</td>
 	</tr>
 	<tr>
-		<td>CLR Language [3] support</td>
+		<td>CLR Language [2] support</td>
 		<td></td>
                 <td></td>
 		<td></td>
@@ -75,9 +75,9 @@ The following matrix provides a comparison of core TideSDK Projects:
 	</tr>
 	<tr>
 		<td>iOS and Android Support for Tablet and Mobile</td>
-		<td>X </td>
+		<td>X [3]</td>
                 <td>X</td>
-		<td>X [2]</td>
+		<td>X [4]</td>
 		<td>X</td>
 	</tr>
 	<tr>
@@ -91,8 +91,9 @@ The following matrix provides a comparison of core TideSDK Projects:
 
 ### Notes:
 [1] NodeJS embedded and running in a separate process.<br />
-[2] Not a current capability<br />
-[3] CLR Languages include and not limited to Boo, IronPython, IronRuby, IronJS, IronPHP, IronLua, Nua, C#, F#, P#, A#, Nemiere, etc.
+[2] CLR Languages include and not limited to Boo, IronPython, IronRuby, IronJS, IronPHP, IronLua, Nua, C#, F#, P#, A#, Nemiere, etc.<br />
+[4] Android only<br />
+[3] Not a current capability
 
 ## Copyright and Attribution
 

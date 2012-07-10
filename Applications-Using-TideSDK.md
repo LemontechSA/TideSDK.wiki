@@ -1,0 +1,17 @@
+The following applications use Titanium Desktop and will run on TideSDK once officially released:
+
+* [Wunderlist source](https://github.com/6wunderkinder/wunderlist)
+* [SimpLESS](http://wearekiss.com/simpless)
+* [Titanium Developer Community Edition](https://github.com/adrianopaladini/titanium_developer)
+
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:
+
+* David Pratt
+* meeech

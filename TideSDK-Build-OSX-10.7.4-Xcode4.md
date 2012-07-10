@@ -21,6 +21,7 @@
 ```
 git clone git://github.com/TideSDK/TideSDK
 cd TideSDK
+git checkout develop
 git submodule update --init
 cd kroll
 git checkout master

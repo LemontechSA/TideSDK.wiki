@@ -1,4 +1,4 @@
-The following applications use Titanium Desktop and will run on TideSDK once officially released:
+The following applications use Titanium Desktop and will run on TideSDK once officially released. Feel free to add your application.
 
 * [Wunderlist](http://www.6wunderkinder.com/wunderlist/)
   * Source: https://github.com/6wunderkinder/wunderlist

@@ -23,7 +23,7 @@ cd TideSDK
 git checkout v1.2-windows
 git submodule update --init
 cd kroll
-git checkout master
+git checkout v1.2-windows
 cd ..
 ```
 

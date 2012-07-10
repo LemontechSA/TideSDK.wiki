@@ -18,6 +18,8 @@
 
 ## Checkout the Sources
 
+Note that developmental sources are up to date on the develop branch. The master is stable source that will only be merged from the development branch for releases or hot fixes.
+
 ```
 git clone git://github.com/TideSDK/TideSDK
 cd TideSDK

@@ -26,7 +26,7 @@ cd TideSDK
 git checkout develop
 git submodule update --init
 cd kroll
-git checkout master
+git checkout develop
 cd ..
 ```
 

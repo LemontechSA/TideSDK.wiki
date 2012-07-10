@@ -42,7 +42,7 @@ scons debug=1 drillbit run=1
 ## Tracebacks/Notes
 
 ```
-Insert notes here
+Insert traceback here
 ```
 
 * If you get the error:

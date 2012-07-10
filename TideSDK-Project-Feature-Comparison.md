@@ -36,7 +36,7 @@ The following matrix provides a comparison of core TideSDK Projects:
 		<td>X</td>
                 <td>X</td>
 		<td>X [1]</td>
-		<td>X</td>
+		<td>X [1]</td>
 	</tr>
 	<tr>
 		<td>Python, PHP, Ruby Language Support</td>
@@ -77,7 +77,7 @@ The following matrix provides a comparison of core TideSDK Projects:
 		<td>iOS and Android Support for Tablet and Mobile</td>
 		<td>X [3]</td>
                 <td>X</td>
-		<td>X [4]</td>
+		<td>[4]</td>
 		<td>X</td>
 	</tr>
 	<tr>

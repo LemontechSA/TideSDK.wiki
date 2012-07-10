@@ -1,10 +1,9 @@
 ## Prerequisites
 
 * OS and Compiler
-  ```
-    * Windows 7 x86
-    * Visual Studio 2010 Express (MSVC) SDK 7.0A
-  ```
+  * Windows 7 x86
+  * Visual Studio 2010 Express (MSVC) SDK 7.0A
+
 * Python 2.7 32-bit
 * Git
 * Scons 2.1.0

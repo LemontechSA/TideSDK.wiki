@@ -42,13 +42,8 @@ scons debug=1 drillbit run=1
 ## Tracebacks/Notes
 
 ```
-Notes here.
+Insert notes here
 ```
-
-* Compilation failed Windows 7 x64 on Windows 1.2 branch June 8, 2012: (nazcasistemas)
-
-  ```
-  ```
 
 * If you get the error:
 "No Python installation found in memory" or "No Python installation found in registry"

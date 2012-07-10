@@ -3,8 +3,9 @@ The following applications use Titanium Desktop and will run on TideSDK once off
 * [Wunderlist](http://www.6wunderkinder.com/wunderlist/)
   * Source: https://github.com/6wunderkinder/wunderlist
 * [SimpLESS](http://wearekiss.com/simpless)
-* [Titanium Developer Community Edition](https://github.com/adrianopaladini/titanium_developer)
-
+  * Source: https://github.com/Paratron/SimpLESS
+* Titanium Developer Community Edition
+  * Source: https://github.com/adrianopaladini/titanium_developer
 
 ## Copyright and Attribution
 

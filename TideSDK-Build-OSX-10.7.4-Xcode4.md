@@ -18,7 +18,7 @@
 
 ## Checkout the Sources
 
-Note that developmental sources are up to date on the develop branch. The master is stable source that will only be merged from the development branch for releases or hot fixes.
+Note that developmental sources are up to date on the develop branch. The master is stable source that will only be merged from the development branch for releases or hot fixes. We are currently building for 10.6 SDK which will be tagged as we work out the deprecations for 10.7.
 
 ```
 git clone git://github.com/TideSDK/TideSDK

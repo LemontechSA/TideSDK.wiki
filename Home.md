@@ -30,7 +30,7 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [How to File an Issue](https://github.com/TideSDK/TideSDK/wiki/How-to-File-an-Issue)
 
 * Application Examples
-  * [Applications](https://github.com/TideSDK/TideSDK/wiki/Applications-Using-TideSDK) using TideSDK
+  * [Applications using TideSDK](https://github.com/TideSDK/TideSDK/wiki/Applications-Using-TideSDK)
 
 * Helping Others
   * [Ways you Can Help or Mentor]()

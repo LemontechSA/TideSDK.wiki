@@ -9,12 +9,12 @@
   ```
   or
 
-  ```
+  
     * [Visual C++ 2005 Express](http://go.microsoft.com/fwlink/?LinkId=51410) with the following:
       * [Microsoft Visual C++ Express 2005 Service Pack 1](http://download.microsoft.com/download/7/7/3/7737290f-98e8-45bf-9075-85cc6ae34bf1/VS80sp1-KB926748-X86-INTL.exe)
       * [Visual Studio 2005 Service Pack 1 ATL Security Update](http://www.microsoft.com/downloads/details.aspx?FamilyID=7c8729dc-06a2-4538-a90d-ff9464dc0197&displaylang=en)
     * [Windows Server 2003 Platform SDK 2003 R2](http://www.microsoft.com/en-us/download/details.aspx?id=22668)
-  ```
+  
 
 * If you use Windows Vista then you should download [Service Pack 1 Update for Windows Vista](http://www.microsoft.com/en-us/download/details.aspx?id=22668)
 * Python 2.5.4 32-bit

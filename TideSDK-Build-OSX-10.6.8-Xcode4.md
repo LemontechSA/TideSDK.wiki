@@ -18,7 +18,7 @@
 
 ## Checkout the Sources
 
-We always work from the development branch. MacOSX 10.6 is not the current build target. Kroll has been tagged at 0.1.2 to be able to build it with Xcode 4.3 install.
+We always work from the development branch. MacOSX 10.6 is not the current build target. Kroll has been tagged at 0.1.3 to be able to build it with Xcode 4.3 install.
 
 ```
 git clone git://github.com/TideSDK/TideSDK
@@ -26,7 +26,7 @@ cd TideSDK
 git checkout develop
 git submodule update --init
 cd kroll
-git checkout 0.1.2
+git checkout 0.1.3
 cd ..
 ```
 

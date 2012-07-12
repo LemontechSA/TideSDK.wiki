@@ -33,13 +33,13 @@ cd ..
 ## Build with Installer
 
 ```
-scons debug=1 sdkinstaller run=1
+scons -s debug=1 sdkinstaller run=1
 ```
 
 ## Build and Run Unit Tests
 
 ```
-scons debug=1 drillbit run=1
+scons -s debug=1 drillbit run=1
 ```
 
 ## Tracebacks/Notes

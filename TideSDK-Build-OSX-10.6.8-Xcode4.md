@@ -30,12 +30,6 @@ git checkout 0.1.2
 cd ..
 ```
 
-## Modify Kroll
-
-Open /kroll/site_scons/kroll.py - line 128:
-
-Remove the '-Werror' option. 
-
 ## Build with Installer
 
 ```

@@ -30,17 +30,7 @@ git checkout develop
 cd ..
 ```
 
-## Modify Kroll and Ruby Scons Scripts:
-
-### Replace kroll.py with
-
-https://gist.github.com/396267a7c4724620fa5b
-
-### Replace Sconscript in kroll/ruby/modules/ruby with
-
-https://gist.github.com/8b57bb3b884a55dbec59
-
-## If using 10.7 SDK:
+## Modify Kroll if using 10.7 SDK since develop uses 10.6:
 
 In the Kroll.py above, change 10.6 to 10.7 on lines 135-137 wherever you see it.
 

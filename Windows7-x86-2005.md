@@ -23,7 +23,7 @@
 
 ## Install Prerequisites
 
-Fill this in please.
+When installing scons, if you get the error: "No Python installation found in memory" or "No Python installation found in registry", please make sure the python you got was 32 bits.
 
 ## Extra Steps
 * Register Platform SDK 2003 with Visual Studio: Start > Programs > Microsoft Platform SDK for Windows Server 2003 R2 > Visual Studio Registration > Register PSDK Directories with Visual Studio

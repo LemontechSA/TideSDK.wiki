@@ -2,7 +2,7 @@
 This document describes how to build TideSDK on MacOS, Windows and Linux.  
 
 * MacOSX Builds
-  * [10.7.4 - Xcode 4](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-OSX-10.7.4-Xcode4) (current)
+  * [10.7.4 - Xcode 4](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-OSX-10.7.4-Xcode4) (current development)
   * [10.6.8 - Xcode 4](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-OSX-10.6.8-Xcode4) (kroll 0.1.3)
   * [10.6.8 - Xcode 3](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-OSX-10.6.8-Xcode3) (kroll 0.1.1)
 * Linux Builds

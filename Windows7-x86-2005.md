@@ -32,8 +32,8 @@ When installing scons, if you get the error: "No Python installation found in me
 ## Checkout the Sources
 In order to get the compilation done on Windows, use the v1.2-windows branch following this steps:
 ```
-git clone git://github.com/TideSDK/titanium_desktop
-cd titanium_desktop
+git clone git://github.com/TideSDK/TideSDK
+cd TideSDK
 git checkout v1.2-windows
 git submodule update --init
 scons debug=1 sdkinstaller run=1

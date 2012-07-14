@@ -77,6 +77,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 * Build
   * [Building TideSDK](https://github.com/TideSDK/TideSDK/wiki/Building-TideSDK)
+  * [Building WebKit](https://github.com/TideSDK/TideSDK/wiki/Building-WebKit)
   * [Continuous Integration (CI) with Jenkins](https://github.com/TideSDK/TideSDK/wiki/Continuous-Integration-With-Jenkins)
   * [Drillbit Test Framework](https://github.com/TideSDK/TideSDK/wiki/Drillbit-Test-Framework)
   * [How to Write a Drillbit Test](https://github.com/TideSDK/TideSDK/wiki/How-to-Write-a-Drill-Bit-Test)

@@ -52,6 +52,7 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Orientation for Documentation or Translation Contributors](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Documentation-or-Translation-Contributors)
   * [Blogging Using Our TideSDK Blog](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
   * [Writing to Expand Our TideSDK Wiki]()
+  * [The Changelog - Episode 0.0.8 - Marshall Culpepper from Appcelerator Titanium (audio mp3)](http://huffduffer.com/beautifulcode/12061)
   * [Q & A with Marshall Culpepper June 15, 3PM EDT](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Marshall-Culpepper)
   * [Q & A with Josh Roesslein (joshthecoder) tentative](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Josh-Roesslein)
   * [Q & A with Martin Robinson (mrobinson) tentative](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Martin-Robinson)

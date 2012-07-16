@@ -25,7 +25,7 @@ cd ..
 
 ## Notes
 
-The following changes need to be applied in order to compiled:
+The following changes need to be applied:
 
 ### File: kroll/modules/python/SConscript
 * Uncommnet lines 15 & 16

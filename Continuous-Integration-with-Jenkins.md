@@ -2,8 +2,7 @@
 
 For the TideSDK project, we use Jenkins for Continuous Integration. Currently the CI Hosting is being kindly provided and administered by one of the project developers and hosted at:
 
-http://goo.gl/50Gqa
-http://TideSDK-CI.homeip.net
+http://tidesdk.cloudapp.net:81/
 
 Jenkins is an award-winning application that monitors the executions of repeated jobs. It's primary goal in our project is to build and execute our unit test on our software in conjunction with a plugin to git. The plugin listens for changes in our repository as the result of commits.
 

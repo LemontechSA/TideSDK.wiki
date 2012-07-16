@@ -1,3 +1,9 @@
+
+git submodule update --init
+cd kroll
+git checkout develop
+cd ..
+
 The following changes need to be applied in order to compiled:
 
 ### File: kroll/modules/python/SConscript

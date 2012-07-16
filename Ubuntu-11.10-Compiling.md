@@ -1,3 +1,18 @@
+## Install Prerequisites
+
+* General dependencies
+  ```
+  sudo apt-get install build-essential ruby rubygems libzip-ruby1.9.1 scons libxml2-dev libgtk2.0-dev python2.6-dev ruby-dev libdbus-glib-1-dev libnotify-dev libgstreamer0.10-dev libxss-dev libcurl4-openssl-dev git-core libsoup2.4-1 libsoup2.4-dev libsoup-gnome2.4-dev libicu-dev libgnutls-dev libjpeg8-dev libcurl4-openssl-dev libenchant-dev
+  ```
+* Webkit dependencies
+  ```
+  sudo apt-get install bison flex gperf libjpeg8-dev libgail-dev libxt-dev libsqlite3-dev libxslt1-dev libgstreamer-plugins-base0.10-dev libgpgme11-dev
+  ```
+
+## Checkout the Sources
+
+We always work from the development branch. MacOSX 10.6 is not the current build target. Kroll has been tagged at 0.1.3 to be able to build it with Xcode 4.3 install.
+
 ```
 git clone git://github.com/TideSDK/TideSDK
 cd TideSDK
@@ -7,6 +22,8 @@ cd kroll
 git checkout develop
 cd ..
 ```
+
+## Notes
 
 The following changes need to be applied in order to compiled:
 

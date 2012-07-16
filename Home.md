@@ -98,6 +98,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 * Release
   * [Release Pending Tasks](https://github.com/TideSDK/TideSDK/wiki/Release-Pending-Tasks)
+  * [First Release Communications Strategy] (https://github.com/TideSDK/TideSDK/wiki/First-Release-Communications-Strategy)
 
 * References
   * [Apple Application Sandboxing](https://github.com/TideSDK/TideSDK/wiki/Apple-Application-Sandboxing)

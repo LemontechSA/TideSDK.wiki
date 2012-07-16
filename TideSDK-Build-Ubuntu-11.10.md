@@ -23,7 +23,7 @@ git checkout develop
 cd ..
 ```
 
-## Notes
+## Modify Kroll
 
 The following changes need to be applied:
 
@@ -74,4 +74,10 @@ scons debug=1 sdkinstaller run=1
 
 ```
 scons debug=1 drillbit run=1
+```
+
+## Notes/Tracebacks
+
+```
+Include tracebacks here.
 ```

@@ -1,4 +1,4 @@
-Paratron: well, its all on appc's side
+```
 [6:21pm] Paratron: they should tweet
 [6:21pm] Paratron: they should send a mailing
 [6:21pm] Paratron: they should post on their blog
@@ -31,3 +31,4 @@ Paratron: well, its all on appc's side
 [6:28pm] Paratron: bbl, taking a quick walk with the dog
 [6:29pm] fairwinds: we need to bring that into our blog templates, twitter site and installers
 [6:29pm] fairwinds: and doc templates
+```

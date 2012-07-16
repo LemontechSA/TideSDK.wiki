@@ -63,3 +63,15 @@ After changes it should look like this:
         this->message.c_str(),
         iconPath.c_str());
 ```
+
+## Build with Installer
+
+```
+scons debug=1 sdkinstaller run=1
+```
+
+## Build and Run Unit Tests
+
+```
+scons debug=1 drillbit run=1
+```

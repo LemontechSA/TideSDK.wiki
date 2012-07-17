@@ -79,6 +79,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 * Build
   * [Building TideSDK](https://github.com/TideSDK/TideSDK/wiki/Building-TideSDK)
   * [Building WebKit](https://github.com/TideSDK/TideSDK/wiki/Building-WebKit)
+  * [Building PHP Language Support](https://github.com/TideSDK/TideSDK/wiki/Building-PHP-Language-Support)
   * [Continuous Integration (CI) with Jenkins](https://github.com/TideSDK/TideSDK/wiki/Continuous-Integration-With-Jenkins)
       * [OSX 10.6.8 (Xcode 3.x) Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/OSX-10.6.x-Xcode-3.x-Slave-Preparation)
       * [OSX 10.7.2 (Xcode 4.x) Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/OSX-10.7.x-Xcode-4.x-Slave-Preparation)

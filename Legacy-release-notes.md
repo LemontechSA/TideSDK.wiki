@@ -138,3 +138,14 @@ apidocs have been updated for addTray to be more specific on URL location which 
 
 0.4 (Beta) - 06/08/09
 * This was the first release of Beta.
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 Appcelerator Inc. All rights reserved.
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:
+
+* David Pratt

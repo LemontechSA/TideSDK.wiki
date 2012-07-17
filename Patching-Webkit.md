@@ -4,7 +4,7 @@ TideSDK's core is Webkit. The web language support accessible in the DOM (python
 
 This can be observed through the buildbot waterfall report:
 
-* http://build.webkit.org/waterfall
+* [buildbot waterfall](http://build.webkit.org/waterfall)
 
 Webkit is forked and then patched. Appcelerator's history reveals that this forking was done very infrequently and with the fast pace of the WebKit trunk, this can exacerbate the maintenance of the software. There are two repositories for the Webkit forks. These are located within the TideSDK github in the following repos:
 

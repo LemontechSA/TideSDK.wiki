@@ -10,9 +10,9 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [User API Documentation](http://tidesdk.readthedocs.org/en/latest)
   * [TideSDK Tutorials](https://github.com/TideSDK/TideSDK/wiki/TideSDK Tutorials)
   * [TideSDK Samples](https://github.com/TideSDK/TideSDK/wiki/TideSDK Samples)
-  * [Titanium Desktop Legacy Release Notes](https://github.com/TideSDK/TideSDK/wiki/Legacy-Release-Notes)
 
 * Develop
+  * [Titanium Desktop Legacy Release Notes](https://github.com/TideSDK/TideSDK/wiki/Legacy-Release-Notes)
   * [Full Page CSS3 Layouts](https://github.com/TideSDK/TideSDK/wiki/Full-Page-CSS3-Layouts)
   * Language Support
      * [Using TideSDK with PHP](https://github.com/TideSDK/TideSDK/wiki/Using-TideSDK-with-PHP)

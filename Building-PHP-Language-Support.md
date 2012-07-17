@@ -2,6 +2,7 @@
 
 The file structure for php in the third party bundle compiled by appcelerator is as follows:
 
+```
 ├── include
 │   ├── TSRM
 │   ├── Zend
@@ -48,6 +49,7 @@ The file structure for php in the third party bundle compiled by appcelerator is
 │   ├── libtissl.0.dylib -> libtissl.0.9.8.dylib
 │   └── libtissl.dylib -> libtissl.0.9.8.dylib
 └── libtiz.1.2.3.dylib
+```
 
 ## Compile Options
 

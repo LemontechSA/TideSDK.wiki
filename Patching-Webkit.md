@@ -21,9 +21,18 @@ The repository for v 1.2.x was inherited in a undocumented condition. A README.m
 
 ## Description of the Patches
 
+TBD
 
 ## Strategy and Frequency of Patching
 
+TBD
 
+## Copyright and Attribution
 
+The following copyright and attribution applies to this document:
 
+Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:
+
+* David Pratt

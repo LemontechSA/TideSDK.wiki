@@ -1,5 +1,5 @@
 ## Titanium Desktop SDK Release Notes
-Titanium Desktop SDK, Titanium Mobile SDK and Titanium Developer (the GUI) products are versioned independent of each other so we can release them separately as required. The following are the major changes for each release of the Desktop SDK.
+The following are the major changes for each release of the Desktop SDK.
 
 1.2.0-RC4 - September 14, 2011
 * Fix local storage on OSX 10.7

@@ -67,14 +67,14 @@ After changes it should look like this:
 * Remove the unused variable on line 64
 
 * Older Code:
-...
+```
                PyGILState_STATE gstate;
                gstate = PyGILState_Ensure();
-...
+```
 * After changes code should look like below:
-...
+```
                PyGILState_Ensure();
-...
+```
 
 ## Build with Installer
 

@@ -2,6 +2,7 @@
 
 * Only one extra thing which we need to do is as below:
 * remove all the glib headers from "kroll/thirdparty-linux-i386-r41/webkit/include/g*" Use all the system headers.
+* remove all the glib libraries from "kroll/thirdparty-linux-i386-r41/webkit/lib/g*" Use all the system headers.
 
 
 ## Copyright and Attribution

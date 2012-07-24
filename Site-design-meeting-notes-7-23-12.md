@@ -37,7 +37,7 @@ The feature area would also include a link to get the release.
 In the main section below the featured area, we will talk about why you would consider choosing _TideSDK_ and list some main features and benefits of the SDK (TODO: need a prioritized list of what these could be - maybe top 3?).
 
 1. Develop applications quickly using HTML5, CSS3 and JavaScript.
-2. Use a simple and familiar API that is accessible in the DOM to reach into the system and native desktop UI's.
+2. Use a simple and familiar API (accessible in the DOM) to reach the system and native desktop UI's.
 3. Extend the functionality of your app with the flexibility of using python, php, or ruby.
 
 This would be followed by a section on **how to get started**. Both these section would essentially cover ease-of-use.

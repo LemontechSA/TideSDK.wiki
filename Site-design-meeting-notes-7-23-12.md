@@ -45,8 +45,9 @@ This would be followed by a section on **how to get started**. Both these sectio
 Getting Started:
 
 1. Download and run the SDK Installer.
-2. Download and launch TideSDK Builder, a simple app created using TideSDK to you help create, package, and distribute your apps. Other options to work with TideSDK include working through the mature the Aptana Studio IDE. If minimalism is your style, work with no more than an editor and a project template.
-3. Create your first app and work through a self guided tutorial. You can also launch a KitchenSink app to illustrate each element of the API and to view complete code examples. We have a few small sample apps for inspiration.
+2. Download and launch TideSDK Builder, a simple app created using TideSDK to you help create, package, and distribute your apps. Other options include developing through the mature the Aptana Studio IDE. If  minimalism is your style; develop with no more than an editor and a project template.
+3. Create your first app and work through a self guided tutorial. A KitchenSink app illustrates each element of the API and provides complete code examples. Run the small sample apps for inspiration. API docs and guides are available to assist you.
+4. If you need help, there is a growing community of support including a mailing list, Q & A through http://stackoverflow.com and vibrant irc channel on freenode. Professional support through the dedicated TideSDK.org team will also be available in the near future.
 
 Also include a list of folks that are helping out/contributing to the project along with contact options for the project as a whole. This would, at least in part, cover support.
 
@@ -71,6 +72,7 @@ Also include a list of folks that are helping out/contributing to the project al
    * "put the web on your desk[top]"
    * "use your web dev skills to create desktop apps"
    * "web dev powered desktop apps"
+   * "Desktop app development powered by web developers"
    * "Build desktop apps using web technologies you already know - TideSDK"
 
 ## Action Items

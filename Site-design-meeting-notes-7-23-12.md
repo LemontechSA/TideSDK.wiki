@@ -81,3 +81,7 @@ Also include a list of folks that are helping out/contributing to the project al
 1. David P. to expand and narrow down options for tagline; also look at TODO's in this document :)
 2. David M. and Christian B. to create mocks for discussion by Wednesday, July 25th (meet @ 3:30pm CST - roughly)
 3. David M. to look at options for visual elements for the different sections.
+
+## Suggestions/Recommendations
+
+Please document feedback here without making alterations to the documentation above.

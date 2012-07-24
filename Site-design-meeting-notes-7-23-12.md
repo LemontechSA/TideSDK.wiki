@@ -75,7 +75,6 @@ Also include a list of folks that are helping out/contributing to the project al
    * "web dev powered desktop apps"
    * "Desktop app development powered by web developers"
    * "Build desktop apps using web technologies you already know - TideSDK"
-   * "Bringing desktop back."
 
 ## Action Items
 1. David P. to expand and narrow down options for tagline; also look at TODO's in this document :)
@@ -85,3 +84,6 @@ Also include a list of folks that are helping out/contributing to the project al
 ## Feedback
 
 Please document feedback here without making alterations to the documentation above.
+
+###Taglines
+   * "Bringing desktop back."

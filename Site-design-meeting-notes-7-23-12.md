@@ -1,7 +1,7 @@
 ## Attendees
 David P., David M., Christian B.
 
-## Short Summary
+## Summary
 Talked mostly about needs for the site design and messaging. We arrived at creating the following sections on the site, all to be contained in a one-page-layout:
 
 * What is it/Where to get

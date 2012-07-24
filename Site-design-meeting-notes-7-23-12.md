@@ -41,25 +41,27 @@ This would be followed by a section on **how to get started**. Both these sectio
 Also include a list of folks that are helping out/contributing to the project along with contact options for the project as a whole. This would, at least in part, cover support.
 
 ### Miscellaneous
-1. To add to the notion of support and we should add sense of activity. Hence, it was suggested to include maybe last twitter update, last update from Jenkins feed (TODO: what is the URL for this?) and blog post updates. It seems stale when you look at current site despite the plethora of activity.
+* To add to the notion of support and we should add sense of activity. Hence, it was suggested to include maybe last twitter update, last update from Jenkins feed (TODO: what is the URL for this?) and blog post updates. It seems stale when you look at current site despite the plethora of activity.
 
-* https://github.com/TideSDK/TideSDK/commits/master.atom (tidesdk commits feed)
-* https://github.com/TideSDK/kroll/commits/master.atom (kroll commits feed)
-* http://www.tidesdk.org/atom.xml (blog feed)
-* http://tidesdk.cloudapp.net:81/rssLatest (jenkins feed)
-* http://twitter.com/statuses/user_timeline/tidesdk.rss (twitter feed)
+   * https://github.com/TideSDK/TideSDK/commits/master.atom (tidesdk commits feed)
+   * https://github.com/TideSDK/kroll/commits/master.atom (kroll commits feed)
+   * http://www.tidesdk.org/atom.xml (blog feed)
+   * http://tidesdk.cloudapp.net:81/rssLatest (jenkins feed)
+   * http://twitter.com/statuses/user_timeline/tidesdk.rss (twitter feed)
 
-2. Perhaps showcase/highlight some apps and include some testimonials on the site as well
-3. Briefly discussed need for short tagline for 'normal' people - in a brief braindump session, came up with the following:
- * "easily create desktop apps"
- * "desktop apps made easy"
- * "creating desktop apps the easy way"
- * "desktop apps for humans"
- * "Hey web developers start building desktop apps now"
- * "put the web on your desk[top]"
- * "use your web dev skills to create desktop apps"
- * "web dev powered desktop apps"
- * "Build desktop apps using web technologies you already know - TideSDK"
+* Perhaps showcase/highlight some apps and include some testimonials on the site as well
+
+* Briefly discussed need for short tagline for 'normal' people - in a brief braindump session, came up with the following:
+
+   * "easily create desktop apps"
+   * "desktop apps made easy"
+   * "creating desktop apps the easy way"
+   * "desktop apps for humans"
+   * "Hey web developers start building desktop apps now"
+   * "put the web on your desk[top]"
+   * "use your web dev skills to create desktop apps"
+   * "web dev powered desktop apps"
+   * "Build desktop apps using web technologies you already know - TideSDK"
 
 ## Action Items
 1. David P. to expand and narrow down options for tagline; also look at TODO's in this document :)

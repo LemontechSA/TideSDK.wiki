@@ -1,0 +1,59 @@
+## Attendees
+David P., David M., Christian B.
+
+## Short Summary
+Talked mostly about needs for the site design and messaging. We arrived at creating the following sections on the site, all to be contained in a one-page-layout:
+
+* What is it/Where to get
+* Features/Why
+* How to get started
+* Community
+* Contact/Help/Support
+* Folks helping or contributing
+* Showing activity (twitter stream)
+* News (Blogstream)
+
+Also discussed some tenets for the site, mostly focusing on:
+* Flexibility
+* Ease-of-use
+* Support
+
+### General Comments
+Discussed that the site needs to balance out more with visuals. Mentioned examples of [Gabi](http://gogogabi.com/) or [SpritePad](http://wearekiss.com/spritepad) in regards to mixing in graphic elements. Also referenced was [Cordova](http://incubator.apache.org/cordova/) as a reference.
+
+### Feature Area
+For **What is it**, we discussed making that part of a feature area near the top of the page and possibly integrating and idea where we allude to the flexibility of the SDK a bit. Have a templated text like:
+> Create \<Mac\> apps with \<HTML5/CSS3/Javascript\>!
+
+and it would randomly switch out the copy in the brackets. Another version of it, could then be:
+
+> Create \<Windows 7\> apps with \<Python & Javascript\>!
+
+In essence, we'd randomly rotate in and out all the possible combinations within <...>
+
+The feature area would also include a link to get the release.
+
+### Main Area
+In the main section below the featured area, we will talk about why you would consider choosing _TideSDK_ and list some main features and benefits of the SDK (TODO: need a prioritized list of what these could be - maybe top 3?).
+
+This would be followed by a section on **how to get started**. Both these section would essentially cover ease-of-use.
+
+Also include a list of folks that are helping out/contributing to the project along with contact options for the project as a whole. This would, at least in part, cover support.
+
+### Miscellaneous
+1. To add to the notion of support and we should add sense of activity. Hence, it was suggested to include maybe last twitter update, last update from Jenkins feed (TODO: what is the URL for this?) and blog post updates. It seems stale when you look at current site despite the plethora of activity.
+2. Perhaps showcase/highlight some apps and include some testimonials on the site as well
+3. Briefly discussed need for short tagline for 'normal' people - in a brief braindump session, came up with the following:
+ * "easily create desktop apps"
+ * "desktop apps made easy"
+ * "creating desktop apps the easy way"
+ * "desktop apps for humans"
+ * "Hey web developers start building desktop apps now"
+ * "put the web on your desk[top]"
+ * "use your web dev skills to create desktop apps"
+ * "web dev powered desktop apps"
+
+## Action Items
+1. David P. to expand and narrow down options for tagline; also look at TODO's in this document :)
+2. David M. and Christian B. to create mocks for discussion by Wednesday, July 25th (meet @ 3:30pm CST - roughly)
+3. David M. to look at options for visual elements for the different sections.

@@ -19,7 +19,7 @@ Also discussed some tenets for the site, mostly focusing on:
 * Support
 
 ### General Comments
-Discussed that the site needs to balance out more with visuals. Mentioned examples of [Gabi](http://gogogabi.com/) or [SpritePad](http://wearekiss.com/spritepad) in regards to mixing in graphic elements. Also referenced was [Cordova](http://incubator.apache.org/cordova/) as a reference.
+Discussed that the site needs to balance out more with visuals. Mentioned examples of [Gabi](http://gogogabi.com/) or [SpritePad](http://wearekiss.com/spritepad) in regards to mixing in graphic elements. Also referenced was [Cordova](http://incubator.apache.org/cordova/) as a source for overall inspiration.
 
 ### Feature Area
 For **What is it**, we discussed making that part of a feature area near the top of the page and possibly integrating and idea where we allude to the flexibility of the SDK a bit. Have a templated text like:

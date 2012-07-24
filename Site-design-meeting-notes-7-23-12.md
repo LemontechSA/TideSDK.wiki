@@ -48,7 +48,7 @@ Getting Started:
 1. Download and run the SDK Installer.
 2. Download and launch TideSDK Builder, a simple app created using TideSDK to you help create, package, and distribute your apps. Other options include developing through the mature the Aptana Studio IDE. If  minimalism is your style; develop with no more than an editor and a project template.
 3. Create your first app and work through a self guided tutorial. A KitchenSink app illustrates each element of the API and provides complete code examples. Run the small sample apps for inspiration. API docs and guides are available to assist you.
-4. If you need help, there is a growing community of support including a mailing list, Q & A through http://stackoverflow.com and vibrant irc channel on freenode. Professional support through the dedicated TideSDK.org team will also be available in the near future.
+4. If you need help, there is a growing community of support including a mailing list, Q & A through http://stackoverflow.com and vibrant irc channel on freenode. Professional services through the dedicated TideSDK.org team will also be available in the near future.
 
 Also include a list of folks that are helping out/contributing to the project along with contact options for the project as a whole. This would, at least in part, cover support.
 

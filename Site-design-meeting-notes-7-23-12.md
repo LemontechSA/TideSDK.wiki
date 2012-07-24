@@ -38,7 +38,7 @@ In the main section below the featured area, we will talk about why you would co
 
 1. Develop applications quickly using HTML5, CSS3 and JavaScript.
 2. Use a simple and familiar API (accessible in the DOM) to reach the system and native desktop UI's.
-3. Extend the functionality of your app with the flexibility of using python, php, or ruby.
+3. Extend the functionality of your app with a scripting language you are comfortable with. Choose from python, php, or ruby.
 
 This would be followed by a section on **how to get started**. Both these section would essentially cover ease-of-use.
 

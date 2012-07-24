@@ -36,7 +36,17 @@ The feature area would also include a link to get the release.
 ### Main Area
 In the main section below the featured area, we will talk about why you would consider choosing _TideSDK_ and list some main features and benefits of the SDK (TODO: need a prioritized list of what these could be - maybe top 3?).
 
+1. Develop applications quickly using HTML5, CSS3 and JavaScript.
+2. Use a simple and familiar API that is accessible in the DOM to reach into the system and native desktop UI's.
+3. Extend the functionality of your app using mature web languages and libraries (python, php, or ruby).
+
 This would be followed by a section on **how to get started**. Both these section would essentially cover ease-of-use.
+
+Getting Started:
+
+1. Download and run the SDK Installer.
+2. Download and launch TideSDK Builder, a simple app the helps create, package, bundle and distribute your app. Other options to work with TideSDK include working through the mature the Aptana Studio IDE. If minimalism is your style, work with no more than an editor and a project template.
+3. Create your first app and work through a self guided tutorial. You can also launch a KitchenSink app that illustrates each element of the API to see complete code examples.
 
 Also include a list of folks that are helping out/contributing to the project along with contact options for the project as a whole. This would, at least in part, cover support.
 

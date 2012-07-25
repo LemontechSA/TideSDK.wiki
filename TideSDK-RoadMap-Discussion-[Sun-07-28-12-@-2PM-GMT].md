@@ -1,4 +1,13 @@
-July 28, 2012 at 2PM GMT will be date for discussion to formalize a Road Map to plan for the next 4 quarters. The agenda will focus on core initiatives and setting of milestone. This will ensure that we can gather appropriate human, financial and material resources to achieve these.
+## Meeting Plan
 
-This will start with a collection of aspirations, an short assessment of what we are and have to offer, as well as indentifiable short, medium and long range goals. Following our discussion, a table will be prepared and the elements of the roadmap will be put on a timeline and into JIRA so that future individual actions can be prioritized. We will have a second meeting that will include the developers of Appjs to determine to discuss the possibility of their 3 developers joining our org and how this works into our longer term goals.
+July 28, 2012 at 2PM GMT is the tentative date for Team discussion to formalize a Road Map. We will attempt to plan for the next 4 quarters. The agenda will focus on core initiatives and setting of milestones. This will ensure we are able can gather appropriate human, financial and material resources to achieve these and plan specific actions.
+
+This will start with a collection of aspirations and a short assessment of what we are and have to offer and vision of what we might become. In a practical sense we will identify short, medium and long range goals for our projects and our organization. Following the discussion, a table will be prepared identifying the elements of the roadmap on a timeline. These will be entered into JIRA so each future actions can be prioritized.
+
+Prior to finalizing our Roadmap, we will have a second meeting that will include the developers of Appjs. We will be discussing the possibility of their 3 developers joining our org and how this fits into our longer term goals and benefits for collaborative efforts. Any adjustments to the Roadmap will be made to finalize. Following each quarter, there will be a formal review and meeting to discuss progress and make necessary adjustments as we move forward.
+
+## Agenda
+
+
+
 

@@ -11,8 +11,41 @@ Prior to finalizing our Roadmap, we will have a second meeting that will include
 ## Organization
 
 1. Assessment of Strengths, Weaknesses and Opportunities
+
 2. Vision of TideSDK Foundation (non-profit)
+  * Our mission / aspiration 
+      + TBD
+  * Avenues to reach non-profit status
+      + Apache Software Foundation
+      + Free Software Conservancy (best prospect)
+          - Critical Deadline - Sept 1, 2012
+          - Project Review by Board of Directors
+          - Application criteria and submission
+              + Website
+              + Project
+              + Documentation
+              + Community
+              + Viability
+       + more
+
 3. Monetizing the Open Source Effort under a Non Profit Scenario
+  * Revenue Streams
+      + Professional support contracts
+      + Team application development
+      + Sponsorship bug fixes
+      + Sponsored feature development
+      + Donations
+      + Advertising
+      + open core (free core, paid extensions)
+      + brandware (mugs, teeshirts)
+      + printed documentation (book)
+  * Benefits  
+      + Paid time / development
+      + Paid materials, equipment and software
+      + Paid travel for events and promotion
+      + Financial, legal administration and reporting
+      + Free hosting (ie Dreamhost and others - as US-based non-profit)
+
 4. Analysis of Competition
 
 * Goals

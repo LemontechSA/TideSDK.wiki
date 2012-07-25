@@ -1,0 +1,4 @@
+July 28, 2012 at 2PM GMT will be date for discussion to formalize a Road Map to plan for the next 4 quarters. The agenda will focus on core initiatives and setting of milestone. This will ensure that we can gather appropriate human, financial and material resources to achieve these.
+
+This will start with a collection of aspirations, an short assessment of what we are and have to offer, as well as indentifiable short, medium and long range goals. Following our discussion, a table will be prepared and the elements of the roadmap will be put on a timeline and into JIRA so that future individual actions can be prioritized. We will have a second meeting that will include the developers of Appjs to determine to discuss the possibility of their 3 developers joining our org and how this works into our longer term goals.
+

@@ -29,6 +29,7 @@ Features:
 Release Cycle:
 
 ## Marketing
+### Communications
 * Goals
 * Requirements
 * Actions

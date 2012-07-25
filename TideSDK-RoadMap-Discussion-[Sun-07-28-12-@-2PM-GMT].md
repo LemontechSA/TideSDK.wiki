@@ -7,7 +7,7 @@ This will start with a collection of aspirations and a short assessment of what 
 Prior to finalizing our Roadmap, we will have a second meeting that will include the developers of Appjs. We will be discussing the possibility of their 3 developers joining our org and how this fits into our longer term goals and benefits for collaborative efforts. Any adjustments to the Roadmap will be made to finalize. Following each quarter, there will be a formal review and meeting to discuss progress and make necessary adjustments as we move forward.
 
 # Agenda
-
+ 
 ## Organization
 
 1. Assessment of Strengths, Weaknesses and Opportunities
@@ -22,15 +22,43 @@ Prior to finalizing our Roadmap, we will have a second meeting that will include
 ## Development
 
 ### Projects
-1. TideSDK (Appc legacy)
-Goals:
-Requirements:
-Features:
-Release Cycle:
+1. TideSDK Classic
+
+  * Goals:
+      + Windows v1.2 branch merge
+      + Mital's branch merge
+      + Define NodeJS Integration (nowjs?)
+      + Dependencies upgrade
+          - Lion
+          - Windows 8
+          - Ubuntu 12
+      + Update Service
+  * Requirements:  
+  * Features:  
+  * Release Cycle:  
+
+2. TideSDK Standalone API (AppJS)
+  * Goals:  
+     * Define the integration level with AppJS
+     * Modules to get first
+     * Window module
+     * Packaging module
+     * FileSystem module
+     * Database module(?)  
+  * Requirements:  
+  * Features:  
+  * Release Cycle:  
+
+3. TideSDK.NET
+  + Goals:  
+    - NodeJS Integration
+  * Requirements:  
+  * Features:  
+  * Release Cycle:  
 
 ## Marketing
 ### Communications
-* Goals
+* Goals  
 * Requirements
 * Actions
 

@@ -11,7 +11,7 @@ Prior to finalizing our Roadmap, we will have a second meeting that will include
 ## Organization
 
 1. Assessment of Strengths, Weaknesses and Opportunities
-2. Vision of TideSDK Foundation
+2. Vision of TideSDK Foundation (non-profit)
 3. Monetizing the Open Source Effort under a Non Profit Scenario
 4. Analysis of Competition
 
@@ -27,12 +27,21 @@ Prior to finalizing our Roadmap, we will have a second meeting that will include
   * Goals:
       + Windows v1.2 branch merge
       + Mital's branch merge
+      + Kitchen Sink
+      + Samples
+         - SimpLess
+         - Wunderlist?
+         - Titanium Dev ?
       + Define NodeJS Integration (nowjs?)
       + Dependencies upgrade
           - Lion
           - Windows 8
           - Ubuntu 12
       + Update Service
+      + Tooling
+          - Titanium Studio / Aptana
+          - Titanium Builder
+          - Titanium Dev
   * Requirements:  
   * Features:  
   * Release Cycle:  

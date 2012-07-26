@@ -32,8 +32,9 @@ Prior to finalizing our Roadmap, we will have a second meeting that will include
 3. Monetizing the Open Source Effort under a Non Profit Scenario
   * Revenue Streams
       + Professional support contracts
+      + Support membership
       + Team application development
-      + Sponsorship bug fixes
+      + Sponsored bug fixes
       + Sponsored feature development
       + Donations
       + Advertising

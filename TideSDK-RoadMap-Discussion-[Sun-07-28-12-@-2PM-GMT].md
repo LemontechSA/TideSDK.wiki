@@ -41,6 +41,10 @@ Prior to finalizing our Roadmap, we will have a second meeting that will include
       + open core (free core, paid extensions)
       + brandware (mugs, teeshirts)
       + printed documentation (book)
+      + training
+      + e-courses (modular facilitated electronic courses on desktop application development)
+      + app store
+      + professional version (aptana plugin)
   * Benefits  
       + Paid time / development
       + Paid materials, equipment and software

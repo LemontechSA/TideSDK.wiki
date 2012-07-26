@@ -16,8 +16,8 @@ Prior to finalizing our Roadmap, we will have a second meeting that will include
   * Our mission / aspiration 
       + TBD
   * Avenues to reach non-profit status
-      + Apache Software Foundation
-      + Free Software Conservancy (best prospect)
+      + [Apache Software Foundation](http://www.apache.org)
+      + [Free Software Conservancy](http://sfconservancy.org) (best prospect)
           - Critical Deadline - Sept 1, 2012
           - Project Review by Board of Directors
           - Application criteria and submission
@@ -26,7 +26,8 @@ Prior to finalizing our Roadmap, we will have a second meeting that will include
               + Documentation
               + Community
               + Viability
-       + more
+       + [Software in the Public Interest](http://www.spi-inc.org)
+       + [Software Freedom Law Center](http://www.softwarefreedom.org)
 
 3. Monetizing the Open Source Effort under a Non Profit Scenario
   * Revenue Streams

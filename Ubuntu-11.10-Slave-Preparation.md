@@ -1,7 +1,6 @@
 ## VM Preparation
 
 ```
-vmware tools
 sudo apt-get install --no-install-recommends open-vm-dkms
 sudo apt-get install open-vm-tools
 ```

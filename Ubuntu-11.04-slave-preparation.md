@@ -29,9 +29,7 @@ sudo apt-get install sun-java6-jdk sun-java6-plugin
 The following copyright and attribution applies to this document:
 
 * Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
-* Original sources of drillbit documentation copyright (c) Appcelerator Inc.
 
 CONTRIBUTORS:
 
 * David Pratt
-* Francisco Zarate

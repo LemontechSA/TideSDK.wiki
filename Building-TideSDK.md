@@ -7,8 +7,8 @@ This document describes how to build TideSDK on MacOS, Windows and Linux.
   * [10.6.8 - Xcode 3](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-OSX-10.6.8-Xcode3) (kroll 0.1.1)
 * Linux Builds
   * [Ubuntu 12.04](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-12.04) (builds with modifications)
-  * [Ubuntu 11.10](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.10) (builds with modifications)
-  * [Ubuntu 11.04](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.04) (current)
+  * [Ubuntu 11.10](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.10) (current)
+  * [Ubuntu 11.04](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.04)
   * [Ubuntu 10.10](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-10.10)
 * Windows Builds
   * [Windows 7 (x86) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows7-x86-2010-Express)  (current)

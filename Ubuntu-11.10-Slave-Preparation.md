@@ -1,4 +1,4 @@
-## VMWare Preparation
+## VM Preparation
 
 ```
 vmware tools

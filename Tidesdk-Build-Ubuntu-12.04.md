@@ -23,11 +23,6 @@ git checkout develop
 cd ..
 ```
 
-## Kroll Modifications
-
-* Remove all the glib headers from "kroll/thirdparty-linux-i386-r41/webkit/include/g*". Use all the system headers.
-* Remove all the glib libraries from "kroll/thirdparty-linux-i386-r41/webkit/lib/g*". Use all the system headers.
-
 ## Build with Installer
 
 ```

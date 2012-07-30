@@ -31,13 +31,9 @@ cd TideSDK
 git checkout develop
 git submodule update --init
 cd kroll
-git checkout develop
+git checkout 0.1.9
 cd ..
 ```
-
-## Modify Kroll if using 10.7 SDK since develop uses 10.6:
-
-In the Kroll.py above, change 10.6 to 10.7 on lines 135-137 wherever you see it.
 
 ## Build with Installer
 

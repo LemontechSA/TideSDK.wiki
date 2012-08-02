@@ -93,8 +93,10 @@ TideSDK is the community driven initiative to see this great open source softwar
       * [Ubuntu 12.04 Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/Ubuntu-12.04-Slave-Preparation)
       * [Windows XP (VC 2005 Express) Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/Windows-XP-VC-2005-Express-Slave-Preparation)
       * [Windows 7 (VC 2005 Express) Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/Windows-7-VC-2005-Express-Slave-Preparation)
+      * [Windows 8 (VC 2005 Express) Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/Windows-8-VC-2005-Express-Slave-Preparation)
       * [Windows 2008 Server (VC 2005 Express) Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/Windows-Server-2008-VC-2005-Express-Slave-Preparation)
       * [Windows XP (VC 2010 Express) Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/Windows-XP-VC-2010-Express-Slave-Preparation)
+      * [Windows 7 (VC 2010 Express) Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/Windows-7-VC-2010-Express-Slave-Preparation)
       * [Windows 7 (VC 2010 Express) Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/Windows-7-VC-2010-Express-Slave-Preparation)
       * [Windows 2008 Server (VC2010 Express) Slave Preparation] (https://github.com/TideSDK/TideSDK/wiki/Windows-Server-2008-VC-2010-Express-Slave-Preparation)
     

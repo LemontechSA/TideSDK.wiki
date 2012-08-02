@@ -3,7 +3,10 @@ Please install python 2.5, Scons and all the visual studio dependencies
 
 Add c:\python25; c:\python25\Scripts\ and c:\program files(86)\git\bin to path. Please check the git path to ensure it exists.
 
+
+
 # Jenkins considerations
+* Install Java 7 for jenkins connection
 * Add git credentials
 * When you make a PATH change, you have to disconnect the JNPL agent and reconnect it
 

@@ -14,19 +14,19 @@
 
 * pkgconfig — install via ports:
   * Get mac ports:
-    * [mac ports](https://distfiles.macports.org/MacPorts/MacPorts-2.1.2-10.7-Lion.pkg)
+      * [mac ports](https://distfiles.macports.org/MacPorts/MacPorts-2.1.2-10.7-Lion.pkg)
   * Install packages
-    ```
-    $ sudo port install git pkgconfig
-    ```
+       ```
+       $ sudo port install git pkgconfig
+       ```
 * or homebrew
 
   * get homebrew:
-    * [homebrew](http://mxcl.github.com/homebrew)
+      * [homebrew](http://mxcl.github.com/homebrew)
   * install packages
-    ```
-    $ brew install git pkgconfig
-    ```
+      ```
+      $ brew install git pkgconfig
+      ```
 
 ## Ensure Developer Directory is Set
 ```

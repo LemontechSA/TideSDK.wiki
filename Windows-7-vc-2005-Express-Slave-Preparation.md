@@ -20,7 +20,7 @@ Add the following to your path:
 c:\python25;c:\python25\Scripts\;c:\Program Files\Git\bin;c:\Program Files\7-Zip
 ```
 
-## Jenkins considerations
+## Jenkins Considerations
 
 * For Windows you connect using a JNLP connection
 * Your git globals must be set or the git plugin to Jenkins will fail:
@@ -33,9 +33,13 @@ Note: If you make a PATH change, disconnect the JNPL agent and reconnect it
 
 # Troubleshooting
 
-If there is a git error. On the scripts the git should be called git (no .exe) Please check your path includes the git\bin folder (and restart the agent after that) and finally check where it is pointing to on your slave configuration, on tools section. The best way is to add the full filename there e.g. c:/git/bin/git.exe
+* git error
 
-If there is a cl error, please ensure the IDE and bin directories from Visual C++ are included in the path and you are using python 2.5. There is a patch for scons on python 2.7 but we have still to document it.
+  On the scripts the git should be called git (no .exe) Please check your path includes the git\bin folder (and restart the agent after that) and finally check where it is pointing to on your slave configuration, on tools section. The best way is to add the full filename there e.g. c:/git/bin/git.exe
+
+* cl error
+
+  Please ensure the IDE and bin directories from Visual C++ are included in the path and that you are using python 2.5. There is a patch for scons on python 2.7 but we have still to document it.
 
 ## Copyright and Attribution
 

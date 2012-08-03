@@ -1,7 +1,7 @@
 ## Prerequisites
 
 * Xcode 4.3.3 (Download app from Apple App Store)
-* Command Line Tools (Lion) (https://developer.apple.com/downloads)
+* [Command Line Tools (Lion)](https://developer.apple.com/downloads)
 * [scons 2.1.0](http://downloads.sourceforge.net/project/scons/scons/2.1.0/scons-2.1.0.tar.gz?r=http%3A%2F%2Fwww.scons.org%2F&ts=1344017299&use_mirror=voxel)
 * git
 * pkgconfig

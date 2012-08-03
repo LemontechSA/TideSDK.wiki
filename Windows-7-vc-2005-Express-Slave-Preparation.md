@@ -6,7 +6,7 @@
 * [Windows Server 2003 Platform SDK 2003 R2](http://www.microsoft.com/en-us/download/details.aspx?id=6510)
 * [Python 2.5.4 32-bit](http://www.python.org/download/releases/2.5.4/)
 * [Git](http://git-scm.com/download/win)
-* [Scons 1.2.0](http://www.scons.org/download.php)
+* [Scons 1.2.0](http://sourceforge.net/projects/scons/files/scons/1.2.0/scons-1.2.0.win32.exe/download)
 * [Java 7](http://javadl.sun.com/webapps/download/AutoDL?BundleId=65699)
 * [7zip](http://downloads.sourceforge.net/sevenzip/7z920.exe)
 
@@ -36,3 +36,14 @@ Note: If you make a PATH change, disconnect the JNPL agent and reconnect it
 If there is a git error. On the scripts the git should be called git (no .exe) Please check your path includes the git\bin folder (and restart the agent after that) and finally check where it is pointing to on your slave configuration, on tools section. The best way is to add the full filename there e.g. c:/git/bin/git.exe
 
 If there is a cl error, please ensure the IDE and bin directories from Visual C++ are included in the path and you are using python 2.5. There is a patch for scons on python 2.7 but we have still to document it.
+
+## Copyright and Attribution
+
+The following copyright and attribution applies to this document:
+
+* Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+
+CONTRIBUTORS:
+
+* David Pratt
+* Francisco Zarate

@@ -7,6 +7,8 @@
 * [Python 2.5.4 32-bit](http://www.python.org/download/releases/2.5.4/)
 * [Git](http://git-scm.com/download/win)
 * [Scons 1.2.0](http://www.scons.org/download.php)
+* [Java 7](http://javadl.sun.com/webapps/download/AutoDL?BundleId=65699)
+* [7zip](http://downloads.sourceforge.net/sevenzip/7z920.exe)
 
 ## Install Prerequisites
 
@@ -15,14 +17,17 @@ When installing scons, if you get the error: "No Python installation found in me
 ## Configure Path
 Add the following to your path:
 ```
-c:\python25;c:\python25\Scripts\;c:\Program Files\Git\bin;
+c:\python25;c:\python25\Scripts\;c:\Program Files\Git\bin;c:\Program Files\7-Zip
 ```
 
 ## Jenkins considerations
 
-* Install Java 7 for jenkins JPPL connection
-* Add your git gobals:
-    
+* For Windows you connect using a JNLP connection
+* Your git globals must be set or the git plugin to Jenkins will fail:
+```
+git config --global user.name "Your Name"
+git config --global user.email youremail@example.com.
+```
 
 Note: If you make a PATH change, disconnect the JNPL agent and reconnect it
 

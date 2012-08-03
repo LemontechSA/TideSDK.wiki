@@ -6,8 +6,9 @@
 * git
 * pkgconfig
 
-[mac ports](https://distfiles.macports.org/MacPorts/MacPorts-2.1.2-10.7-Lion.pkg)
-[homebrew](http://mxcl.github.com/homebrew)
+
+* [mac ports](https://distfiles.macports.org/MacPorts/MacPorts-2.1.2-10.7-Lion.pkg)
+* [homebrew](http://mxcl.github.com/homebrew)
 
 ## Install Prerequisites (install either mac ports or homebrew to satisfy requirements)
 

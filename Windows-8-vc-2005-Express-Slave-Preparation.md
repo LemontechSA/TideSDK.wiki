@@ -1,11 +1,11 @@
 ## Prerequisites
-* [.NET Framework 3.5]()
+* [.NET Framework 3.5](http://download.microsoft.com/download/6/0/f/60fc5854-3cb8-4892-b6db-bd4f42510f28/dotnetfx35.exe)
 * [Visual C++ 2005 Express](http://go.microsoft.com/fwlink/?LinkId=51410)
 * [Microsoft Visual C++ Express 2005 Service Pack 1](http://download.microsoft.com/download/7/7/3/7737290f-98e8-45bf-9075-85cc6ae34bf1/VS80sp1-KB926748-X86-INTL.exe)
 * [Visual Studio 2005 Service Pack 1 ATL Security Update](http://www.microsoft.com/downloads/details.aspx?FamilyID=7c8729dc-06a2-4538-a90d-ff9464dc0197&displaylang=en)
 * [Windows Server 2003 Platform SDK 2003 R2](http://www.microsoft.com/en-us/download/details.aspx?id=6510)
 * [Python 2.5.4 32-bit](http://www.python.org/download/releases/2.5.4/)
-* [Git](http://git-scm.com/download/win)
+* [Git](http://cloud.github.com/downloads/msysgit/git/Git-1.7.11-preview20120620.exe)
 * [Scons 1.2.0](http://sourceforge.net/projects/scons/files/scons/1.2.0/scons-1.2.0.win32.exe/download)
 * [Java 7](http://javadl.sun.com/webapps/download/AutoDL?BundleId=65699)
 * [7zip](http://downloads.sourceforge.net/sevenzip/7z920.exe)

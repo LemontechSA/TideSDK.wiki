@@ -31,8 +31,7 @@ cd TideSDK
 git checkout develop
 git submodule update --init
 cd kroll
-git checkout osx-10.7.x-sdk-10.7-xcode4
-git pull
+git checkout 0.1.11
 cd ..
 ```
 

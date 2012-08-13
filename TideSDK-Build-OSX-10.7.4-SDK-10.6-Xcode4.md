@@ -28,7 +28,7 @@ Note that developmental sources are up to date on the develop branch. The master
 ```
 git clone git://github.com/TideSDK/TideSDK
 cd TideSDK
-git checkout develop
+git checkout 1.2.1.RC1
 git submodule update --init
 cd kroll
 git checkout 0.1.9

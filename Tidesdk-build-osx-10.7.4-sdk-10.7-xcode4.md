@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* Xcode 4.3.3
+* Xcode 4.x
 * scons 2.1.0
 * git
 * pkgconfig

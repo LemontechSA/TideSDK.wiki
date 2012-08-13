@@ -23,7 +23,7 @@ We always work from the development branch. MacOSX 10.6 is not the current build
 ```
 git clone git://github.com/TideSDK/TideSDK
 cd TideSDK
-git checkout develop
+git checkout 1.2.1.RC1
 git submodule update --init
 cd kroll
 git checkout 0.1.3

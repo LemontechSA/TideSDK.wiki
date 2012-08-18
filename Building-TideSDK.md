@@ -10,9 +10,10 @@ This document describes how to build TideSDK on MacOS, Windows and Linux.
   * [10.6.8 sdk 10.5 Xcode 3 Legacy](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-OSX-10.6.8-Xcode3-Legacy)
 * Linux Builds
   * [Ubuntu 12.04](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-12.04) (current)
-  * [Ubuntu 11.10](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.10)
-  * [Ubuntu 11.04](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.04)
-  * [Ubuntu 10.10](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-10.10)
+  * [Ubuntu 12.04 legacy](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-12.04-Legacy)
+  * [Ubuntu 11.10 legacy](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.10-Legacy)
+  * [Ubuntu 11.04 legacy](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.04-Legacy)
+  * [Ubuntu 10.10 legacy](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-10.10-Legacy)
 * Windows Builds
   * [Windows 7 (x86) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows7-x86-2010-Express)  (current)
   * [Windows Server 2008 (x64) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows-Server-2008-x64-2010-Express) (current)

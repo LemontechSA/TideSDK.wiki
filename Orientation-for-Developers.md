@@ -1,6 +1,6 @@
 ## Introduction
 
-The following is a formal orientation to acquaint interns and new developers with TideSDK, its history, structure of the codebase, languages we use, and SCM practices. You will also receive a brief introduction to using TideSDK to create applications. You should know how to use TideSDK before you begin any work. All developers that work in our code base are expected to participate in the orientation to prepare themselves for work.
+The following is a formal orientation to acquaint interns and new developers with TideSDK, its history, structure of the codebase, languages we use, SCM practices, and issue tracking. You will also receive a brief introduction to using TideSDK to create applications. You should know how to use TideSDK before you begin any work. All developers that work in our code base are expected to participate in the orientation to prepare themselves for work.
 
 Once you have completed orientation, please contact the Project Lead for an introduction and the assignment of tasks. In the TideSDK organization, we have among us team members with specific leadership roles. Depending on the skill set you bring to the project, you will be directed to a Lead that has primary responsibility for a particular aspect of the project. The tasks assigned to will be based on your level of knowledge and experience. For our code development, each programmer or developer on our Team has a role of committer, reviewer, committer/reviewer, and release manager.
 

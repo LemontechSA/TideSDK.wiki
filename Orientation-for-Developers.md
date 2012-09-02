@@ -24,7 +24,7 @@ The TideSDK team is a truly awesome group of talented individuals. We sincerely 
 Please review the following resources, this includes reading material, video and an audio podcast that should will generally acquaint you with what the software, its features and capability for desktop application development.
 
 * http://tidesdk.org
-* [What is TideSDK?](What-is-TideSDK)
+* [What is TideSDK?](https://github.com/TideSDK/TideSDK/wiki/What-is-TideSDK%3F)
 
 ## The History of TideSDK
 

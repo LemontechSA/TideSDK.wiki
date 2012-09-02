@@ -40,7 +40,7 @@ Please review the following resources:
 
 ## Programming Languages of TideSDK (with tutorials)
 
-The core languages used in TideSDK include C++, ObjC, Python, Ruby, PHP and JavaScript. The following are recommended tutorials or sites that we recommend for language review:
+The core languages used in TideSDK include C++, ObjC, Python, Ruby, PHP and JavaScript. The following are tutorials or sites that we recommend for language review:
 
 ### C++ 
 ### ObjC

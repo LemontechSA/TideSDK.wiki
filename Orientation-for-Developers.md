@@ -2,15 +2,15 @@
 
 Welcome and thank you for your interest in the TideSDK project.
 
-The following is a formal orientation to acquaint interns and new developers with TideSDK, its history, structure of the codebase, languages we use, SCM practices, and issue tracking. You will also receive a brief introduction to using TideSDK to create applications. You should know how to use TideSDK before you begin any work. Finally, we've included a small section on teamwork and communication to set expectations of cooperation and respect among the team. All developers that work in our code base are expected to participate in the orientation. Questions and small exercises follow each section. You may be asked a few questions to verify understanding that you have gained through the orientation.
+The following is a formal orientation to acquaint interns and new developers with TideSDK, its history, structure of the codebase, languages we use, SCM practices, and issue tracking. You will also receive a brief introduction to using TideSDK to create applications. You should know how to use TideSDK before you begin any work. Finally, we've included a small section on teamwork and communication to set expectations for cooperation and respect among the team. All developers that work in our code base are expected to participate in the orientation. Questions and small exercises follow each section. You may be asked a few questions to verify understanding that you have gained through the orientation.
 
 Once you have completed orientation, you can begin working with TideSDK. We use JIRA for issue tracking. You can choose issues to work on including features of fixes. All new developers will start by forking code from our repositories and issuing pull requests for review and merging (if the code is accepted).
 
 If you need further guidance, please introduce yourself to the Project Lead. Within the TideSDK Team, members have specific leadership roles. Depending on the skill set you bring to the project, you may be directed to a Lead that has primary responsibility for an aspect of the project. Tasks may be suggested that fit with your level of knowledge and experience. For code development, each programmer or developer that works on our code has a role of Contributor, Committer, Reviewer, Committer/Reviewer, or Release Manager.
 
-* Contributor: A contributor has public read only permission TideSDK repositories. Code must be forked from a TideSDK repository to perform work. To work on a feature of fix, a Contributor checks out the develop branch of a repository and create their own branch for the work from this. When work is complete on their feature of fix, a pull request is issued for the work to be reviewed. If it is accepted, a Reviewer will merge the code back to the develop branch).
+* Contributor: A contributor has public read only permission TideSDK repositories. Code must be forked from a TideSDK repository to perform work. To work on a feature of fix, a Contributor checks out the develop branch of a repository and creates their own branch for the work from this. When work is complete on their feature or fix, a pull request is issued for the work to be reviewed. If it is accepted, a Reviewer will merge the code back to the develop branch.
 
-* Committer: A committer has read/write authorization to one or more repositories for TideSDK. Authorization for repositories is established based on assignment to one or more Team(s). Examples of Teams used for authorization include Admin, App, Development, Marketing, and Documentation. A committer branches from the development branch of a repository to commit a feature or fix branch. An experienced Committer is authorized to branch from the master to create a hot fix for a bug that has been identified in a release. When work is complete on a branch, a Committer communicates with a Team Reviewer for the work to be reviewed. If a feature or fix is accepted, it will be merged back to the develop branch. If a hot fix, it will be merged to the master.
+* Committer: A committer has read/write authorization to one or more repositories for TideSDK. Authorization for repositories is established based on assignment to one or more Team(s). Examples of Teams used for authorization include Admin, App, Development, Marketing, and Documentation. A committer branches from the development branch of a repository to work on a new feature or fix. An experienced Committer is authorized to branch from the master to create a hot fix for a bug that has been identified in a release. When work is complete on a branch, a Committer communicates with a Reviewer for the work to be reviewed. If a feature or fix is accepted, it will be merged back to the develop branch. If the commits are for a hot fix, it will be merged to the master.
 
 * Reviewer: A Reviewer has read/write authorization to one or more repositories for TideSDK. Authorization for repositories is established based on assignment to one or more Team(s). Examples of Teams used for authorization include Admin, App, Development, Marketing, and Documentation. A reviewer may not be a writer of code but has authorization to review code for quality and to merge to our sources. A reviews is a seasoned programmer with skills to provide oversight for code being committed to the project. A Committer may be given a Reviewer role if they demonstrate the skill, practices and personality to review the code of others. A Reviewer has authorization to merge to develop or master.
 
@@ -25,18 +25,29 @@ The TideSDK team is a truly awesome group of talented individuals. We sincerely 
 
 ## What is TideSDK?
 
-Please review the following resources, this includes reading material, video and an audio podcast that should will generally acquaint you with what the software, its features and capability for desktop application development.
+Please review the following resources:
 
 * http://tidesdk.org
 * [What is TideSDK?](https://github.com/TideSDK/TideSDK/wiki/What-is-TideSDK%3F)
 
 ## The History of TideSDK
 
+Please review the following resources:
+
 * [Interview Marshall Culpepper on Titanium Desktop (Video)](http://www.ebaumsworld.com/video/watch/80715027)
 * [Titanium for New Developers](http://www.slideshare.net/kwhinnery/titanium-for-new-developers)
 * [Titanium Desktop Intro (Slideshare)](http://www.slideshare.net/marshall_law/titanium-desktop-intro)
 
-## Programming Languages of TideSDK (with Language Tutorials)
+## Programming Languages of TideSDK (with tutorials)
+
+The core languages used in TideSDK include C++, ObjC, Python, Ruby, PHP and JavaScript. The following are recommended tutorials or sites that we recommend for language review:
+
+### C++ 
+### ObjC
+### Python
+### Ruby
+### PHP
+### JavaScript
 
 ## TideSDK's Code Structure 
 ### General Structure

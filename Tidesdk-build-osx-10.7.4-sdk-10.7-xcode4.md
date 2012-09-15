@@ -28,7 +28,7 @@ Note that developmental sources are up to date on the develop branch. The master
 ```
 git clone git://github.com/TideSDK/TideSDK
 cd TideSDK
-git checkout develop
+git checkout -b develop remotes/origin/develop
 ```
 
 ## Build with Installer

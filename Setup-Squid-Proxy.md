@@ -27,6 +27,7 @@ $ sudo service squid3 restart
 
 ### create squid_passwd file and add the test user
 * A nice guide to [setup squid with NCSA](http://www.linuxhomenetworking.com/wiki/index.php/Quick_HOWTO_:_Ch32_:_Controlling_Web_Access_with_Squid#Squid_Configuration_Files)
+
 ```
 # Create squid_passwd file
 $ touch /etc/squid3/squid_passwd

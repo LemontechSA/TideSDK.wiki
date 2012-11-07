@@ -9,7 +9,7 @@
 
 * pkgconfig — install via ports:
   ```
-  $ sudo port install git pkgconfig
+  $ sudo port install git-core pkgconfig
   ```
 * or homebrew
   ```

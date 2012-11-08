@@ -1,7 +1,7 @@
 ## Prerequisites
 
 * OS and Compiler
-  * Windows 7 x86
+  * Windows 7 x86 (Windows XP instructions redirect here since they are identical)
   * Visual Studio 2010 Express (MSVC) SDK 7.0A
 
 * Python 2.7 32-bit
@@ -20,11 +20,7 @@ Fill this in please.
 ```
 git clone git://github.com/TideSDK/TideSDK
 cd TideSDK
-git checkout v1.2-windows
-git submodule update --init
-cd kroll
-git checkout v1.2-windows
-cd ..
+git checkout develop
 ```
 
 ## Build with Installer
@@ -62,3 +58,4 @@ CONTRIBUTORS:
 * Francisco Zarate
 * Daegalus
 * Dubcanada
+* Fredrik Wollsén

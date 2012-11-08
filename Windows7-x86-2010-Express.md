@@ -13,7 +13,7 @@
 Fill this in please.
 
 ## Extra Steps
-* Add the following to your PATH environment variable: C:\Python27;C:\Python27\Scripts
+* Add the following to your PATH environment variable: C:\Python27;C:\Python27\Scripts;C:\Program Files\Microsoft Visual Studio 10.0\VC\bin
 
 ## Checkout the Sources
 

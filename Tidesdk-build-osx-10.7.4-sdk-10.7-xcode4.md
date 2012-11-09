@@ -45,13 +45,17 @@ scons -s debug=1 drillbit run=1
 
 ## Manual install after build without using the installer (which may be broken)
 
+```
 unzip build/osx/dist/sdk-1.3.0-beta.zip -d ~/Library/Application\ Support/Titanium/
+```
 
 ## Manual uninstall
 
+```
 rm -r ~/Library/Application\ Support/Titanium/sdk/osx/1.3.0-beta
 rm -r ~/Library/Application\ Support/Titanium/runtime/osx/1.3.0-beta
 rm -r ~/Library/Application\ Support/Titanium/modules/osx/*/1.3.0-beta
+```
 
 ## Tracebacks/Notes
 

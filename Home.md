@@ -45,6 +45,9 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Offer a Bounty for a Bug]()
   * [Tweet and Blog about TideSDK]()
  
+* Releases
+  * [TideSDK-1.3.0-beta](https://github.com/TideSDK/TideSDK/wiki/TideSDK-1.3.0-beta-release)
+
 * References
   * [Competitive Frameworks](https://github.com/TideSDK/TideSDK/wiki/Competitive-Frameworks)
 

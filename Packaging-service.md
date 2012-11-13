@@ -114,3 +114,9 @@ But notice that you should put this code after Tide modules loaded, otherwise Ap
 
 Cheers,
 burak
+
+	Motin
+
+I have now tried overriding Ti.App.getStreamURL and it works for app-updates does not affect analytics since it's native. Even after PAGE_LOADED, analytics requests will use the hard-coded appcelerator url. A pull request regarding configuration override of the built in api endpoint url is available here: https://github.com/TideSDK/TideSDK/pull/50 but it is not being accepted at this time (13 nov 2012).
+
+For discussion regarding restoring automatic updates, see https://github.com/TideSDK/TideSDK/issues/46

@@ -1,3 +1,5 @@
+Note: [TideSDK Developer](https://github.com/TideSDK/TideSDK-Developer) is about to be released (together with 1.3.0-beta), which makes it possible to package locally through a graphical user interface. To package from command line, use tidebuilder.py in the SDK:
+
 ```
 tidebuilder.py --help
 ```
@@ -61,7 +63,7 @@ mkdir "packages/win32/run"
 ```
 # use the one that correspond to the sdk you want to use
 export path_to_sdk=~/Library/Application\ Support/Titanium/sdk/osx/1.2.0.RC4/
-export path_to_sdk=~/Library/Application\ Support/Titanium/sdk/osx/1.3.0-beta/
+export path_to_sdk=~/Library/Application\ Support/TideSDK/sdk/osx/1.3.0-beta/
 
 # make sure directories exist
 mkdir -p "packages/osx/network"

@@ -69,7 +69,6 @@ ie. Ti.Codec is now codec
 - Script evaluators and PHP, Python and Ruby language support has reverted to the previous 1.1.0 approach as illustrated in the following examples:
 
   * PHP embedding and inclusion:
-
     ```
     <script type="text/php">
         // php code
@@ -81,7 +80,6 @@ ie. Ti.Codec is now codec
     ```   
 
   * Python embedding and inclusion:
-
     ```
     <script type="text/python">
         // python code
@@ -93,7 +91,6 @@ ie. Ti.Codec is now codec
     ```
     
   * Ruby embedding and inclusion:
-
     ```
     <script type="text/ruby">
         // ruby code
@@ -121,7 +118,7 @@ TideSDK is a project with substantial scope that requires significant effort to 
 **Q. Why did it take so long to deliver a first release ?**<br/>
 **A.** The road to the first release was challenging. TideSDK is a complex project that requires a large team including deep programming talent. When it was inherited from the previous maintainer, there were several significant issues. To put this in perspective, the commit graph displays interesting time periods:
 
-![TideSDK Commits](/images/TideSDK-Commits.png)(TideSDK Commits)
+![TideSDK Commits](http://www.tidesdk.org/images/TideSDK-Commits.png)(TideSDK Commits)
 
 
   * **End of Lifecyle (Jan 2012):** The legacy code faces the end of its lifecycle for support and any further updates for the code. At the time of the announcement, support for the scripting languages (PHP, Python, Ruby) was in a transition. How the languages worked in the DOM was moving to a different approach that used Titanium.Include. This was only partially implemented and not supported on Windows. Thus, a Windows branch in the repository was growing apart from the master for several months. The TideSDK project inherited the code with two major unmerged branches, a master that had more than 100 failing tests, where the testing framwork could not be run on Linux, and in a state where the core WebKit library and other libraries were in serious need of attention. Candidates released by the previous maintainer had no corresponding tags in the repository.

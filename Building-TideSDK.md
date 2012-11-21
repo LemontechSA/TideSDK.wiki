@@ -15,11 +15,11 @@ This document describes how to build TideSDK on MacOS, Windows and Linux.
   * [Ubuntu 11.10 Legacy](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.10-Legacy)
   * [Ubuntu 11.04 Legacy](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-11.04-Legacy)
   * [Ubuntu 10.10 Legacy](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Build-Ubuntu-10.10-Legacy)
-* Windows Builds (Note: 2008 Express is currently used to build 1.3.x)
-  * [Windows 7 (x86) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows7-x86-2010-Express)  (current)
-  * [Windows Server 2008 (x64) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows-Server-2008-x64-2010-Express) (current)
-  * [Windows XP (x86) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows7-x86-2010-Express)  (current)
-  * [Windows XP, Vista, Windows 7 - 2005 (x86)](https://github.com/TideSDK/TideSDK/wiki/Windows7-x86-2005)
+* Windows Builds
+  * [Windows 7 (x86) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows7-x86-2010-Express)
+  * [Windows Server 2008 (x64) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows-Server-2008-x64-2010-Express)
+  * [Windows XP (x86) - 2010 Express](https://github.com/TideSDK/TideSDK/wiki/Windows7-x86-2010-Express)
+  * [Windows XP, Vista, Windows 7 - 2005 (x86)](https://github.com/TideSDK/TideSDK/wiki/Windows7-x86-2005) (current)
 
 ## Copyright and Attribution
 

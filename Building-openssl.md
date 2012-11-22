@@ -11,3 +11,9 @@ $ make install
 ```
 Note: Don't use a relative path for the prefix
 
+## Copyright and Attribution
+The following copyright and attribution applies to this document:
+
+Copyright © 2012 David Pratt. All rights reserved.
+
+CONTRIBUTORS:

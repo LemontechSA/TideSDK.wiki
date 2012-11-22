@@ -9,7 +9,7 @@ cd boost_1.52_0
 ./bjam --prefix=../boost threading=multi --layout=tagged address-model=32_64 architecture=x86 install
 ```
 
-Copyright and Attribution
+## Copyright and Attribution
 The following copyright and attribution applies to this document:
 
 Copyright © 2012 David Pratt. All rights reserved.

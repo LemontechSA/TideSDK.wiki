@@ -84,6 +84,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 
 * Build
   * [Building Boost](https://github.com/TideSDK/TideSDK/wiki/Building-Boost)
+  * [Building OpenSSL](https://github.com/TideSDK/TideSDK/wiki/Building-OpenSSL)
   * [Building TideSDK](https://github.com/TideSDK/TideSDK/wiki/Building-TideSDK)
   * [Building WebKit](https://github.com/TideSDK/TideSDK/wiki/Building-WebKit)
   * [Patching WebKit](https://github.com/TideSDK/TideSDK/wiki/Patching-WebKit)

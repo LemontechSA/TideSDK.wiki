@@ -1,22 +1,24 @@
 ## Prerequisites
 
-* OS and Compiler
-  ```
-    * Windows XP SP2 (or greater), Windows Vista, or Windows 7
-    * Visual Studio 2005 with the following:
-    * Microsoft Visual Studio 2005 Team Suite Service Pack 1
-    * Visual Studio 2005 Service Pack 1 ATL Security Update
-  ```
+### OS
+* Windows XP SP2 (or greater), Windows Vista, or Windows 7
+  * If you use Windows Vista then you should download [Service Pack 1 Update for Windows Vista](http://www.microsoft.com/downloads/details.aspx?FamilyID=90e2942d-3ad1-4873-a2ee-4acc0aace5b6&displaylang=en)
+
+### Compiler
+
+* Visual Studio 2005 with the following:
+  * Microsoft Visual Studio 2005 Team Suite Service Pack 1
+  * [Visual Studio 2005 Service Pack 1 ATL Security Update](http://www.microsoft.com/downloads/details.aspx?FamilyID=7c8729dc-06a2-4538-a90d-ff9464dc0197&displaylang=en)
+
   or
 
-  
-    * [Visual C++ 2005 Express](http://go.microsoft.com/fwlink/?LinkId=51410) with the following:
-      * [Microsoft Visual C++ Express 2005 Service Pack 1](http://download.microsoft.com/download/7/7/3/7737290f-98e8-45bf-9075-85cc6ae34bf1/VS80sp1-KB926748-X86-INTL.exe)
-      * [Visual Studio 2005 Service Pack 1 ATL Security Update](http://www.microsoft.com/downloads/details.aspx?FamilyID=7c8729dc-06a2-4538-a90d-ff9464dc0197&displaylang=en)
-    * [Windows Server 2003 Platform SDK 2003 R2](http://www.microsoft.com/en-us/download/details.aspx?id=6510)
-  
+* [Visual C++ 2005 Express](http://go.microsoft.com/fwlink/?LinkId=51410) with the following:
+  * [Microsoft Visual C++ Express 2005 Service Pack 1](http://download.microsoft.com/download/7/7/3/7737290f-98e8-45bf-9075-85cc6ae34bf1/VS80sp1-KB926748-X86-INTL.exe)
+  * [Visual Studio 2005 Service Pack 1 ATL Security Update](http://www.microsoft.com/downloads/details.aspx?FamilyID=7c8729dc-06a2-4538-a90d-ff9464dc0197&displaylang=en)
 
-* If you use Windows Vista then you should download [Service Pack 1 Update for Windows Vista](http://www.microsoft.com/downloads/details.aspx?FamilyID=90e2942d-3ad1-4873-a2ee-4acc0aace5b6&displaylang=en)
+### As well as
+
+* [Windows Server 2003 Platform SDK 2003 R2](http://www.microsoft.com/en-us/download/details.aspx?id=6510)
 * [Python 2.5.4 32-bit](http://www.python.org/download/releases/2.5.4/)
 * [Git](http://git-scm.com/download/win)
 * [Scons 1.2.0](http://sourceforge.net/projects/scons/files/scons/1.2.0/scons-1.2.0.win32.exe/download)

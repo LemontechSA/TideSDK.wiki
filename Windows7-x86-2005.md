@@ -19,7 +19,7 @@
 * If you use Windows Vista then you should download [Service Pack 1 Update for Windows Vista](http://www.microsoft.com/downloads/details.aspx?FamilyID=90e2942d-3ad1-4873-a2ee-4acc0aace5b6&displaylang=en)
 * [Python 2.5.4 32-bit](http://www.python.org/download/releases/2.5.4/)
 * [Git](http://git-scm.com/download/win)
-* [Scons 1.2.0](http://www.scons.org/download.php)
+* [Scons 1.2.0](http://sourceforge.net/projects/scons/files/scons/1.2.0/scons-1.2.0.win32.exe/download)
 
 ## Install Prerequisites
 

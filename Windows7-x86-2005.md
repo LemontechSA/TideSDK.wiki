@@ -40,6 +40,8 @@ cd TideSDK
 
 ## Build with Installer
 
+Start > Programs > Visual C++ 2005 Express Edition -> Visual Studio Tools -> Visual Studio 2005 Command Prompt
+
 ```
 scons debug=1 sdkinstaller run=1
 ```

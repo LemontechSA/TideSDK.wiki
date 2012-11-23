@@ -53,11 +53,7 @@ scons debug=1 drillbit run=1
 
 ## Tracebacks/Notes
 
-* If you get 'rc', 'cl' or 'mt.exe' is not recognized as an internal or external command, operable program or batch file, then something in your tool-chain is not set-up properly. This could be caused by having multiple versions of Visual Studio installed Side-by-side or any other reason. Workaround is to copy the files manually from C:\Program Files\Microsoft Platform SDK\Bin into your TideSDK sources directory.
-
-You may also have luck trying to build in some MS Platform SDK build environment (for instance C:\Documents and Settings\All Users\Start Menu\Programs\Microsoft Platform SDK for Windows Server 2003 SP1\Open Build Environment Window\Windows XP 32-bit Build Environment)
-
-Related:
+* If you get 'rc', 'cl' or 'mt.exe' is not recognized as an internal or external command, operable program or batch file, then something in your tool-chain is not set-up properly. This could be caused by having multiple versions of Visual Studio installed Side-by-side or any other reason. The only real way to solve this is to start from scratch with a clean virtual machine. 
 http://stackoverflow.com/questions/13520563/scons-rc-is-not-recognized-as-an-internal-or-external-command-operable-prog
 
 * Compilation successful Windows 7 x64 on v1.2-windows June 9, 2012: (nazcasistemas)

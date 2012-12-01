@@ -146,9 +146,9 @@ The above are operations you will perform routinely. For more detailed informati
 
 The following copyright and attribution applies to this document:
 
-Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+Copyright © 2012 Software in the Public Interest (SPI). All rights reserved.
+Copyright © 2012 David Pratt. All rights reserved.
 
 CONTRIBUTORS:
-* David Pratt
 * Francisco Zarate
 * Steven Verbeek

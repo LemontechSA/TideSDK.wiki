@@ -54,6 +54,7 @@ TideSDK is the community driven initiative to see this great open source softwar
 ## TideSDK Developers and Contributors
 
 * Learn
+  * [Contributing a Pull Request](https://github.com/TideSDK/TideSDK/wiki/Contributing-pull-request)
   * [Orientation for Developers](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Developers)
   * [Orientation for Documentation or Translation Contributors](https://github.com/TideSDK/TideSDK/wiki/Orientation-for-Documentation-or-Translation-Contributors)
   * [Blogging Using Our TideSDK Blog](https://github.com/TideSDK/TideSDK/wiki/Blog-Use-and-Maintenance)
@@ -142,7 +143,8 @@ We will be making routine reports on progress:
 
 The following copyright and attribution applies to this document:
 
-Copyright © 2012 David Pratt (for TideSDK). All rights reserved.
+Copyright © 2012 Software in the Public Interest (SPI). All rights reserved.
+Copyright © 2012 David Pratt. All rights reserved.
 
 CONTRIBUTORS:
 

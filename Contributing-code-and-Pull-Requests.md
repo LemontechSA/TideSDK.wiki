@@ -11,7 +11,7 @@
 
 The following copyright and attribution applies to this document:
 
-Copyright © 2012 Software in the Public Interest (SPI). All rights reserved.
-Copyright © 2012 Mital Vora. All rights reserved.
+* Copyright © 2012 Software in the Public Interest (SPI). All rights reserved.
+* Copyright © 2012 Mital Vora. All rights reserved.
 
 CONTRIBUTORS:

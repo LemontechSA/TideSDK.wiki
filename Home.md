@@ -54,7 +54,7 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Q & A with Josh Roesslein (joshthecoder) tentative](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Josh-Roesslein)
   * [Q & A with Martin Robinson (mrobinson) tentative](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Martin-Robinson)
 * Contribute
-  * [Contributing a Pull Request](https://github.com/TideSDK/TideSDK/wiki/Contributing-pull-request)
+  * [Contributing Code and Pull Requests](https://github.com/TideSDK/TideSDK/wiki/Contributing-code-and-Pull-Requests)
 * Plan
   * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
   * Road Map

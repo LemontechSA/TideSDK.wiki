@@ -10,7 +10,6 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [User API Documentation](http://tidesdk.multipart.net/docs/user/generated)
   * [TideSDK Tutorials](https://github.com/TideSDK/TideSDK/wiki/TideSDK Tutorials)
   * [TideSDK Samples](https://github.com/TideSDK/TideSDK/wiki/TideSDK Samples)
-
 * Develop
   * [Titanium Desktop Legacy Release Notes](https://github.com/TideSDK/TideSDK/wiki/Legacy-Release-Notes)
   * [Full Page CSS3 Layouts](https://github.com/TideSDK/TideSDK/wiki/Full-Page-CSS3-Layouts)
@@ -21,33 +20,25 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Enabling Web Inspector for MacOSX Apps](https://github.com/TideSDK/TideSDK/wiki/Enabling-Web-Inspector)
   * [CoffeeScript for Desktop Projects (video)](http://www.youtube.com/watch?v=2ikb-4tdygg)
   * [Titanium Developer 1.3.0](http://api.appcelerator.net/p/pages/app_page?token=m4rZLSv6)
-
 * Package
   * [How to Package TideSDK apps](https://github.com/TideSDK/TideSDK/wiki/Packaging-TideSDK-apps)
-
 * Deploy
   * [Submitting Your TideSDK App to the Apple App Store](https://github.com/TideSDK/TideSDK/wiki/Submitting-Your-TideSDK-App-to-the-Apple-App-Store)
-
 * Getting Help
   * [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)
   * [How to File an Issue](https://github.com/TideSDK/TideSDK/wiki/How-to-File-an-Issue)
-
 * Application Examples
   * [Applications using TideSDK](https://github.com/TideSDK/TideSDK/wiki/Applications-Using-TideSDK)
-
 * Helping Others
   * [Ways you Can Help or Mentor]()
-
 * Helping the Project
   * [Offer Programming, Documentation, or Translation Help]()
   * [Expand the Wiki]()
   * [Offer a Service or Equipment]()
   * [Offer a Bounty for a Bug]()
-  * [Tweet and Blog about TideSDK]()
- 
+  * [Tweet and Blog about TideSDK]() 
 * Releases
   * [TideSDK-1.3.0-beta](https://github.com/TideSDK/TideSDK/wiki/TideSDK-1.3.0-beta-release)
-
 * References
   * [Competitive Frameworks](https://github.com/TideSDK/TideSDK/wiki/Competitive-Frameworks)
 
@@ -64,8 +55,6 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Q & A with Martin Robinson (mrobinson) tentative](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Martin-Robinson)
 * Contribute
   * [Contributing a Pull Request](https://github.com/TideSDK/TideSDK/wiki/Contributing-pull-request)
-  * [Contributor Agreements](https://github.com/TideSDK/TideSDK/wiki/Contributor-Agreements)
-
 * Plan
   * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
   * Road Map
@@ -76,13 +65,11 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Project Communications Strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
   * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
   * [Changes Discussion for SDK](https://github.com/TideSDK/TideSDK/wiki/Changes-Discussion-for-SDK)
-
 * Develop
   * [Git Guide for TideSDK Devs](https://github.com/TideSDK/TideSDK/wiki/Git-Guide-for-TideSDK-Devs)
   * [Issue Tracking with Git and JIRA](https://github.com/TideSDK/TideSDK/wiki/Issue-Tracking-with-Git-and-JIRA)
   * [Extending the TideSDK API](https://github.com/TideSDK/TideSDK/wiki/Extending-the-TideSDK-API)
   * [Extending OS Native User Interfaces](https://github.com/TideSDK/TideSDK/wiki/Extending-OS-Native-User Interfaces)
-
 * Build
   * [Building Boost](https://github.com/TideSDK/TideSDK/wiki/Building-Boost)
   * [Building OpenSSL](https://github.com/TideSDK/TideSDK/wiki/Building-OpenSSL)
@@ -108,11 +95,9 @@ TideSDK is the community driven initiative to see this great open source softwar
     
   * [Drillbit Test Framework](https://github.com/TideSDK/TideSDK/wiki/Drillbit-Test-Framework)
   * [How to Write a Drillbit Test](https://github.com/TideSDK/TideSDK/wiki/How-to-Write-a-Drill-Bit-Test)
-
 * Release
   * [Release Pending Tasks](https://github.com/TideSDK/TideSDK/wiki/Release-Pending-Tasks)
   * [First Release Communications Strategy] (https://github.com/TideSDK/TideSDK/wiki/First-Release-Communications-Strategy)
-
 * References
   * [Apple Application Sandboxing](https://github.com/TideSDK/TideSDK/wiki/Apple-Application-Sandboxing)
 

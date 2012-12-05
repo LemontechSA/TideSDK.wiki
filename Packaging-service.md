@@ -117,6 +117,10 @@ burak
 
 	Motin
 
+13 Nov:
 I have now tried overriding Ti.App.getStreamURL and it works for app-updates does not affect analytics since it's native. Even after PAGE_LOADED, analytics requests will use the hard-coded appcelerator url. A pull request regarding configuration override of the built in api endpoint url is available here: https://github.com/TideSDK/TideSDK/pull/50 but it is not being accepted at this time (13 nov 2012).
 
 For discussion regarding restoring automatic updates, see https://github.com/TideSDK/TideSDK/issues/46
+
+24 Nov:
+The above pr was not enough to actually set a custom api throughout the whole update process since the installer did not respect anything else than hard-coded values. Fork, change the hard-coded DISTRIBUTION_URL constant and the version number to something like 1.3.1-foo so that the forked version can be installed side by side with your existing installation, then host your api using a script like above (enhanced and built-in on https://github.com/neam/TideSDK-Server)

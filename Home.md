@@ -20,7 +20,6 @@ TideSDK is the community driven initiative to see this great open source softwar
      * [Language FAQ](https://github.com/TideSDK/TideSDK/wiki/Language-FAQ)
   * [Enabling Web Inspector for MacOSX Apps](https://github.com/TideSDK/TideSDK/wiki/Enabling-Web-Inspector)
   * [CoffeeScript for Desktop Projects (video)](http://www.youtube.com/watch?v=2ikb-4tdygg)
-  * [Titanium Developer 1.3.0](http://api.appcelerator.net/p/pages/app_page?token=m4rZLSv6)
 * Package
   * [How to Package TideSDK apps](https://github.com/TideSDK/TideSDK/wiki/Packaging-TideSDK-apps)
 * Deploy

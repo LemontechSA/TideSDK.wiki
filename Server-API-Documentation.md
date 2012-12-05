@@ -3,6 +3,7 @@ Note: All server API:s are being re-designed for 1.4.x series. This document is 
 # TideSDK 1.3.1 Server API Documentation
 
 For anyone looking to set up a server backend from which their app can query updates, track analytics etc.
+Some initial server code can be found on https://github.com/neam/TideSDK-Server
 
 **The common request url format is:**
 ```

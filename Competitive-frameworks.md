@@ -24,9 +24,9 @@ Other solutions:
 * [node-webkit](https://github.com/rogerwang/node-webkit)
 
 ## Sources
-http://stackoverflow.com/questions/11215454/is-there-a-production-ready-cross-os-desktop-html5-runtime/13571554
-http://stackoverflow.com/questions/11015811/html5-desktop-wrapper-framework/13563325
-http://blog.neamlabs.com/post/36584972328/2012-11-26-web-app-cross-platform-desktop-distribution
+* http://stackoverflow.com/questions/11215454/is-there-a-production-ready-cross-os-desktop-html5-runtime/13571554
+* http://stackoverflow.com/questions/11015811/html5-desktop-wrapper-framework/13563325
+* http://blog.neamlabs.com/post/36584972328/2012-11-26-web-app-cross-platform-desktop-distribution
 
 ## Copyright and Attribution
 

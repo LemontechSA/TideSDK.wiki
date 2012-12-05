@@ -25,6 +25,7 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [How to Package TideSDK apps](https://github.com/TideSDK/TideSDK/wiki/Packaging-TideSDK-apps)
 * Deploy
   * [Submitting Your TideSDK App to the Apple App Store](https://github.com/TideSDK/TideSDK/wiki/Submitting-Your-TideSDK-App-to-the-Apple-App-Store)
+  * [Server API Documentation](https://github.com/TideSDK/TideSDK/wiki/Server-API-Documentation)
 * Getting Help
   * [Mailing List / User Forum](https://groups.google.com/d/forum/tidesdk)
   * [How to File an Issue](https://github.com/TideSDK/TideSDK/wiki/How-to-File-an-Issue)

@@ -4,7 +4,7 @@ The following applications use Titanium Desktop and will run on TideSDK once off
   
 * [SimpLESS](http://wearekiss.com/simpless) / source: https://github.com/Paratron/SimpLESS  
 
-* Titanium Developer Community Edition / source: https://github.com/adrianopaladini/titanium_developer
+* TideSDK-Developer / source: https://github.com/TideSDK/TideSDK-Developer
 
 * Example of Menu App for OSX / source: https://github.com/meeech/Menu-App
 

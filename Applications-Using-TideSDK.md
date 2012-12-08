@@ -19,10 +19,9 @@ The following applications use Titanium Desktop and will run on TideSDK once off
 ## Copyright and Attribution
 
 The following copyright and attribution applies to this document:
-
+* Copyright © 2012 Software in the Public Interest (SPI). All rights reserved.
 * Copyright © 2012 David Pratt. All rights reserved.
 
 CONTRIBUTORS:
-
 * David Pratt
 * Mitchell Amihod

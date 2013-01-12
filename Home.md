@@ -61,9 +61,6 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Issue Tracking with Git and JIRA](https://github.com/TideSDK/TideSDK/wiki/Issue-Tracking-with-Git-and-JIRA)
   * [Extending the TideSDK API](https://github.com/TideSDK/TideSDK/wiki/Extending-the-TideSDK-API)
   * [Extending OS Native User Interfaces](https://github.com/TideSDK/TideSDK/wiki/Extending-OS-Native-User Interfaces)
-* Release
-  * [Release Pending Tasks](https://github.com/TideSDK/TideSDK/wiki/Release-Pending-Tasks)
-  * [First Release Communications Strategy] (https://github.com/TideSDK/TideSDK/wiki/First-Release-Communications-Strategy)
 * References
   * [Apple Application Sandboxing](https://github.com/TideSDK/TideSDK/wiki/Apple-Application-Sandboxing)
 

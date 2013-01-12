@@ -56,16 +56,6 @@ TideSDK is the community driven initiative to see this great open source softwar
   * [Q & A with Martin Robinson (mrobinson) tentative](https://github.com/TideSDK/TideSDK/wiki/Q-&-A-with-Martin-Robinson)
 * Contribute
   * [Contributing Code and Pull Requests](https://github.com/TideSDK/TideSDK/wiki/Contributing-code-and-Pull-Requests)
-* Plan
-  * [Work plan](https://github.com/TideSDK/TideSDK/wiki/Work-Plan)
-  * Road Map
-     * [Short Term Road map](https://github.com/TideSDK/TideSDK/wiki/Short-Term-Road-Map)
-     * [Assessment of Strengths, Weaknesses and Opportunities (Planning)](https://github.com/TideSDK/TideSDK/wiki/Assessment-of-Strengths%2C-Weaknesses-and-Opportunities)
-     * [TideSDK Project Feature Comparison (Planning)](https://github.com/TideSDK/TideSDK/wiki/TideSDK-Project-Feature-Comparison)
-     * [TideSDK vs B2G API Comparison (Planning)](https://github.com/TideSDK/TideSDK/wiki/TideSDK-vs-B2G-API-Feature-Comparison)
-  * [Project Communications Strategy](https://github.com/TideSDK/TideSDK/wiki/Communications-Strategy)
-  * [Appcelerator Requests](https://github.com/TideSDK/TideSDK/wiki/Appcelerator-requests)
-  * [Changes Discussion for SDK](https://github.com/TideSDK/TideSDK/wiki/Changes-Discussion-for-SDK)
 * Develop
   * [Git Guide for TideSDK Devs](https://github.com/TideSDK/TideSDK/wiki/Git-Guide-for-TideSDK-Devs)
   * [Issue Tracking with Git and JIRA](https://github.com/TideSDK/TideSDK/wiki/Issue-Tracking-with-Git-and-JIRA)

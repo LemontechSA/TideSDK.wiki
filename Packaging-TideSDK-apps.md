@@ -34,7 +34,7 @@ Options:
 
 # Example build commands
 
-Assuming your project is in a folder called "ti-project". These instructions are for SDK 1.3.1-beta, where the build script is named "tidebuilder.py". Use "tibuild.py" for Legacy Titanium SDK versions. 
+Assuming your project is in a folder called "ti-project". These instructions are for SDK 1.3.1-beta, where the build script is named "tidebuilder.py".
 
 ## Windows
 

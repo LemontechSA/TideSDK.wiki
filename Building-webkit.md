@@ -33,3 +33,12 @@ I replaced the scm.find_checkout_root() with "c:/cygwin/home/_user_/webkit/Sourc
 * This are some useful links we will be trying for compiling wincairo and VS 2010
 * [http://blog.ashodnakashian.com/2012/01/building-webkit-on-windows-7-with-vs2010/](http://blog.ashodnakashian.com/2012/01/building-webkit-on-windows-7-with-vs2010/)
 * [Patch for using vs2010 on WebKit: http://whtconstruct.blogspot.mx/2012/06/updates-galore-after-extremely-long.html](http://whtconstruct.blogspot.mx/2012/06/updates-galore-after-extremely-long.html)
+
+
+## Building WebKitGTK+
+
+* Follow instructions on http://trac.webkit.org/wiki/BuildingGtk
+* Install following packages on top of the list given in above link
+```
+sudo apt-get install libxtst-dev gtk-doc-tools
+```

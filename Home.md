@@ -1,8 +1,12 @@
 # What is TideSDK
 
-TideSDK (formerly Titanium Desktop) is a remarkable project inherited from Appcelerator. The ability to deploy a Webkit-based desktop application across all three major desktop operating systems, with privileged access to native APIs, has empowered web developers to escape the browser and deliver rich, “always on” desktop apps. Users create applications using familiar HTML5, JavaScript and CSS technologies. The unique support for Python, PHP and Ruby extend the capabilities of TideSDK beyond the realm of any competitive framework. Further, capabilities exist to expand and extend TideSDK's for even better and more complex user experiences on the desktop as we move forward.
+Create multi-platform desktop apps with HTML5, CSS3 and JavaScript. TideSDK is the best way to create beautiful, unique desktop apps using your web development skills. TideSDK is open source and driven by a collaborative, world wide effort involving a skilled team together with variety of open source contributors.
 
-TideSDK is the community driven initiative to see this great open source software survive and compete well into the future. TideSDK will continue to complement Appcelerator's Mobile SDK offering in its open source incarnation. Tide SDK is offered with an unencumbered Apache 2 license.
+TideSDK supports the use of Python, PHP and Ruby. This provides capabilities beyond the realm of any competitive framework. Our plans include the expansion and extension TideSDK's API's for even better, more complex, and reliable user experiences on the desktop as we move forward.
+
+TideSDK is a significant and substantial software project and became an 'Affiliate Project' of SPI (Software in the Public Interest) as of September 2012. As an 'Affiliate Project' TideSDK in the company of other important open source projects such as Postgres, Debian, ArchLinux, Drupal, and Jenkins CI that are also non profit. Beyond recogition and credibility, our affiliation also allows us to raise funds through donations for the viability and long term future of the project.
+
+TideSDK is the community driven initiative to see this great open source software survive and compete well into the future. TideSDK is offered with an unencumbered Apache 2 license.
 
 ## TideSDK Users
 * Learn

@@ -1,6 +1,6 @@
 By default python2.6-dev is not included in the base repo.
 
-`sudo add-apt-repository ppa:fkrull/deadsnakes`
+`sudo add-apt-repository ppa:deadsnakes`
 
 `sudo apt-get update`
 
